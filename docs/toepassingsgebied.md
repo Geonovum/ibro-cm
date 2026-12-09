@@ -67,7 +67,7 @@ basisregistraties zijn.
 Dit informatiemodel betreft een prototype van de IBRO.
 
 <figure>
-    <img src="media/basisproces_IBRO.jpg">
+    <img src="media/basisproces_IBRO.jpg" alt="Basisproces IBRO">
     <figcaption>Basisproces IBRO (bron: VNG)</figcaption>
 </figure>
 

@@ -26,7 +26,7 @@ Het informatiemodel is gebaseerd op de richtlijnen die door [[MIM12]] worden ges
 De begrippen die in het conceptueel informatiemodel worden genoemd, zijn beschreven in het begrippenmodel
 
 <figure>
-    <img src="media/conceptueel_informatiemodel.jpg">
+    <img src="media/conceptueel_informatiemodel.jpg" alt="Diagram van het conceptueel informatiemodel IBRO">
     <figcaption>Conceptueel informatiemodel</figcaption>
 </figure>
 
