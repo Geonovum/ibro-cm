@@ -140,11 +140,11 @@ let respecConfig = {
       href: "https://www.crow.nl/imbor",
       publisher: "CROW",
     },
-    "IMSOR-BG" : {
-      id: "IMSOR-BG",
-      title: "Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden",
-      href: "https://docs.geostandaarden.nl/disgeo/basis-im-imsor-20250516/",
-      date: "2025-05-16",
+    "CIM-BG" : {
+      id: "CIM-BG",
+      title: "Conceptueel Informatiemodel Bestuurlijke Gebieden",
+      href: "https://docs.geostandaarden.nl/bg/def-im-cim-bg-20260324/",
+      date: "2026-03-24",
       publisher: "Geonovum"
     },
     "INSPIRE-D2.10.1": {

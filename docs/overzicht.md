@@ -272,7 +272,7 @@ In het domein registratieve ruimten worden registratieve ruimten binnen een geme
 
 ![Registratieve ruimten](data/model/registratieve-ruimten/package-view.svg "Overzicht registratieve ruimten")
 
-Gemeentegebieden en andere bestuurlijke gebieden zijn geen onderdeel van IMIBRO. Voor bestuurlijke gebieden wordt gewerkt aan een apart conceptueel informatiemodel [[IMSOR-BG]].
+Gemeentegebieden en andere bestuurlijke gebieden zijn geen onderdeel van IMIBRO. Voor bestuurlijke gebieden bestaat een apart conceptueel informatiemodel [[CIM-BG]].
 
 #### Geografische ruimten
 
