@@ -1,0 +1,388 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2902 1015" width="2902" height="1015" role="group" aria-label="Package View (NEN 3610:2022 - Basismodel geo-informatie)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="2902" height="1015" fill="#ffffff"/>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M2036.5 203L 2036.5,130Q 2036.5,125 2031.5,125L 1372.5,125Q 1367.5,125 1367.5,120L1367.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M2036.5 203L 2036.5,130Q 2036.5,125 2031.5,125L 1372.5,125Q 1367.5,125 1367.5,120L1367.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="6751119d-ad67-40e7-9234-1ae230effcd6">
+    <title>⁨«Generalisatie»⁩ (⁨Wegverkeerruimte⁩ → ⁨Verkeerruimte⁩)</title>
+    <path d="M774.5 930L774.5 813" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M774.5 930L774.5 813" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="eed26504-d821-432a-afc4-b07b7deba6b7">
+    <title>⁨«Generalisatie»⁩ (⁨Spoorverkeerruimte⁩ → ⁨Verkeerruimte⁩)</title>
+    <path d="M1035.5 930L1035.5 813" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1035.5 930L1035.5 813" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b6fe1614-5103-47be-96db-e0d7d0f697f1">
+    <title>⁨«Generalisatie»⁩ (⁨Verkeerruimte⁩ → ⁨Transportruimte⁩)</title>
+    <path d="M905.5 748L905.5 643" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M905.5 748L905.5 643" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="bb992e4d-bca9-4cb5-9610-9d48b142061b">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <path d="M905.5 578L905.5 460" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M905.5 578L905.5 460" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="2571f995-1351-4796-a65b-189af45b8898">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <path d="M1269.5 578L 1269.5,505Q 1269.5,500 1274.5,500L 1523.5,500Q 1528.5,500 1528.5,495L1528.5 460" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1269.5 578L 1269.5,505Q 1269.5,500 1274.5,500L 1523.5,500Q 1528.5,500 1528.5,495L1528.5 460" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b7f1057c-da7d-43ff-8aaf-c116b965a619">
+    <title>⁨«Generalisatie»⁩ (⁨Gebouw⁩ → ⁨Constructie⁩)</title>
+    <path d="M1633.5 578L1633.5 460" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1633.5 578L1633.5 460" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="f57c8f9c-1386-4d25-9e8f-c60394a71247">
+    <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+    <path d="M1997.5 578L 1997.5,505Q 1997.5,500 1992.5,500L 1742.5,500Q 1737.5,500 1737.5,495L1737.5 460" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1997.5 578L 1997.5,505Q 1997.5,500 1992.5,500L 1742.5,500Q 1737.5,500 1737.5,495L1737.5 460" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="ceb1ec94-2092-4247-b923-3e861b54acac">
+    <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M177.5 395L 177.5,323Q 177.5,318 182.5,318L 431.5,318Q 436.5,318 436.5,313L436.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M177.5 395L 177.5,323Q 177.5,318 182.5,318L 431.5,318Q 436.5,318 436.5,313L436.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b691ac5d-cd80-4fed-a38e-3836e892793a">
+    <title>⁨«Generalisatie»⁩ (⁨RegistratieveRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M541.5 395L541.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M541.5 395L541.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M905.5 395L 905.5,323Q 905.5,318 900.5,318L 650.5,318Q 645.5,318 645.5,313L645.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M905.5 395L 905.5,323Q 905.5,318 900.5,318L 650.5,318Q 645.5,318 645.5,313L645.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M1633.5 395L 1633.5,323Q 1633.5,318 1638.5,318L 1913.5,318Q 1918.5,318 1918.5,313L1918.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1633.5 395L 1633.5,323Q 1633.5,318 1638.5,318L 1913.5,318Q 1918.5,318 1918.5,313L1918.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="6f727afc-2381-41ee-86ee-7016cf7c21a7">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M1997.5 395L1997.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M1997.5 395L1997.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="0792cd74-de63-43b4-821c-d3629fdc61b2">
+    <title>⁨«Generalisatie»⁩ (⁨Bodem⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M2361.5 395L 2361.5,323Q 2361.5,318 2356.5,318L 2080.5,318Q 2075.5,318 2075.5,313L2075.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M2361.5 395L 2361.5,323Q 2361.5,318 2356.5,318L 2080.5,318Q 2075.5,318 2075.5,313L2075.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="ab1f7818-d291-4a68-89cc-3fdbc458764c">
+    <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M2725.5 395L 2725.5,313Q 2725.5,308 2720.5,308L 2159.5,308Q 2154.5,308 2154.5,303L2154.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M2725.5 395L 2725.5,313Q 2725.5,308 2720.5,308L 2159.5,308Q 2154.5,308 2154.5,303L2154.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <path d="M541.5 203L 541.5,130Q 541.5,125 546.5,125L 1205.5,125Q 1210.5,125 1210.5,120L1210.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2a7a68d0-fa38-3852-b135-1ad69e2a5b2c-triangle-hollow)"/>
+    <path d="M541.5 203L 541.5,130Q 541.5,125 546.5,125L 1205.5,125Q 1210.5,125 1210.5,120L1210.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="1994.75" y="135" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1996.75" y="148" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="6751119d-ad67-40e7-9234-1ae230effcd6">
+    <title>⁨«Generalisatie»⁩ (⁨Wegverkeerruimte⁩ → ⁨Verkeerruimte⁩)</title>
+    <g>
+      <rect x="733.25" y="861.25" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="735.25" y="874.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="eed26504-d821-432a-afc4-b07b7deba6b7">
+    <title>⁨«Generalisatie»⁩ (⁨Spoorverkeerruimte⁩ → ⁨Verkeerruimte⁩)</title>
+    <g>
+      <rect x="993.75" y="861.25" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="995.75" y="874.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6fe1614-5103-47be-96db-e0d7d0f697f1">
+    <title>⁨«Generalisatie»⁩ (⁨Verkeerruimte⁩ → ⁨Transportruimte⁩)</title>
+    <g>
+      <rect x="863.5" y="680" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="865.5" y="693" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="bb992e4d-bca9-4cb5-9610-9d48b142061b">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <g>
+      <rect x="863.5" y="510" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="865.5" y="523" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2571f995-1351-4796-a65b-189af45b8898">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="1227.5" y="510" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1229.5" y="523" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b7f1057c-da7d-43ff-8aaf-c116b965a619">
+    <title>⁨«Generalisatie»⁩ (⁨Gebouw⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="1591.5" y="510" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1593.5" y="523" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="f57c8f9c-1386-4d25-9e8f-c60394a71247">
+    <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="1955.5" y="510" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1957.5" y="523" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="ceb1ec94-2092-4247-b923-3e861b54acac">
+    <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="135.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="137.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b691ac5d-cd80-4fed-a38e-3836e892793a">
+    <title>⁨«Generalisatie»⁩ (⁨RegistratieveRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="499.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="501.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="863.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="865.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="1591.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1593.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="6f727afc-2381-41ee-86ee-7016cf7c21a7">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="1955.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1957.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="0792cd74-de63-43b4-821c-d3629fdc61b2">
+    <title>⁨«Generalisatie»⁩ (⁨Bodem⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="2319.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="2321.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="ab1f7818-d291-4a68-89cc-3fdbc458764c">
+    <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="2683.5" y="327.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="2685.5" y="340.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="499.5" y="135" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="501.5" y="148" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="1879.25" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1879.75" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1880.25" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1999.3" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1984.13" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="1892.36" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="2f345df0-6fd2-4c27-98fe-0f2ef1973f86">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="748" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="748.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="749" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="868.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="825.17" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="761.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="d38495fe-4162-48c3-bd84-ffe9dc0b23b9">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geografische_ruimte">
+      <title>GeografischeRuimte</title>
+      <rect x="20" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="20.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="21" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="140.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="89.2" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="175.59" lengthAdjust="spacingAndGlyphs">GeografischeRuimte</text>
+      <text x="33.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="1131.63" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1132.13" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1132.63" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="1251.67" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1242.89" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="1144.73" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="597b9d59-add3-499d-85e5-1d79424acf4b">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_transportruimte">
+      <title>Transportruimte</title>
+      <rect x="748" y="577.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="748.5" y="578" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="749" y="578.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="868.05" y="594.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="835.7" y="615.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="138.59" lengthAdjust="spacingAndGlyphs">Transportruimte</text>
+      <text x="761.11" y="633" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="077ee695-21c1-4159-a234-a16d4f18cde4">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_wegverkeerruimte">
+      <title>Wegverkeerruimte</title>
+      <rect x="566" y="930" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="566.5" y="930.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="567" y="931" width="312" height="62.5" fill="#00826b"/>
+      <text x="686.05" y="947" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="643.23" y="968" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.53" lengthAdjust="spacingAndGlyphs">Wegverkeerruimte</text>
+      <text x="579.11" y="985.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="850f2580-2086-4b83-9066-5c118eb5c720">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_verkeerruimte">
+      <title>Verkeerruimte</title>
+      <rect x="748" y="747.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="748.5" y="748" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="749" y="748.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="868.05" y="764.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="843.78" y="785.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="122.44" lengthAdjust="spacingAndGlyphs">Verkeerruimte</text>
+      <text x="761.11" y="803" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="97538a53-b06e-4855-800d-f8995d40af17">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_virtuele_ruimte">
+      <title>VirtueleRuimte</title>
+      <rect x="384" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="384.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="385" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="504.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="477.63" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="126.73" lengthAdjust="spacingAndGlyphs">VirtueleRuimte</text>
+      <text x="397.11" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="4936b66d-48a7-43ce-8ec7-6e5d138e0c1b">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_begroeiing">
+      <title>Begroeiing</title>
+      <rect x="1840" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1840.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1841" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="1960.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1950.66" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="92.67" lengthAdjust="spacingAndGlyphs">Begroeiing</text>
+      <text x="1853.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="f060a810-7d0d-482e-b0ee-567f32d87418">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_kunstwerk">
+      <title>Kunstwerk</title>
+      <rect x="1112" y="577.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1112.5" y="578" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1113" y="578.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1232.05" y="594.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1222.97" y="615.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="92.05" lengthAdjust="spacingAndGlyphs">Kunstwerk</text>
+      <text x="1125.11" y="633" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="50512610-75a0-4946-88ea-260ecf19cdd7">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="1476" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1476.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1477" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="1596.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1582.92" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="1489.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="808cf81d-efc1-4a9c-a88d-7e14c86d4f78">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_spoorverkeerruimte">
+      <title>Spoorverkeerruimte</title>
+      <rect x="930" y="930" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="930.5" y="930.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="931" y="931" width="312" height="62.5" fill="#00826b"/>
+      <text x="1050.05" y="947" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1000.8" y="968" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="172.41" lengthAdjust="spacingAndGlyphs">Spoorverkeerruimte</text>
+      <text x="943.11" y="985.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="c5f66158-f38d-4710-9ed7-308f41a037f0">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_verharding">
+      <title>Verharding</title>
+      <rect x="1840" y="577.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1840.5" y="578" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1841" y="578.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1960.05" y="594.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1949.53" y="615.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="94.92" lengthAdjust="spacingAndGlyphs">Verharding</text>
+      <text x="1853.11" y="633" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="b62020d5-7481-437d-b09c-656ee55e2bd9">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_gebouw">
+      <title>Gebouw</title>
+      <rect x="1476" y="577.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1476.5" y="578" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1477" y="578.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1596.05" y="594.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1597.11" y="615.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="71.78" lengthAdjust="spacingAndGlyphs">Gebouw</text>
+      <text x="1489.11" y="633" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="3953a140-e13b-49c3-b811-6e0a152328fb">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_registratieve_ruimte">
+      <title>RegistratieveRuimte</title>
+      <rect x="384" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="384.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="385" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="504.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="455.19" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="171.61" lengthAdjust="spacingAndGlyphs">RegistratieveRuimte</text>
+      <text x="397.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="011f032f-bc22-4fad-9fc9-ae861370e303">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_oppervlaktewater">
+      <title>Oppervlaktewater</title>
+      <rect x="2568" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="2568.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="2569" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="2688.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2648.02" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="153.95" lengthAdjust="spacingAndGlyphs">Oppervlaktewater</text>
+      <text x="2581.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="d46df904-7a53-4485-80a0-4df782e5154a">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_bodem">
+      <title>Bodem</title>
+      <rect x="2204" y="395" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="2204.5" y="395.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="2205" y="396" width="312" height="62.5" fill="#00826b"/>
+      <text x="2324.05" y="412" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2330.8" y="433" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="60.39" lengthAdjust="spacingAndGlyphs">Bodem</text>
+      <text x="2217.11" y="450.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+</svg>

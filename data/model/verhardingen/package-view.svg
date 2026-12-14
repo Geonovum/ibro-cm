@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1364 1145" width="1364" height="1145" role="group" aria-label="Package View (Verhardingen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1364" height="1145" fill="#ffffff"/>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M351.25 203L351.25 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M351.25 203L351.25 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M587.25 203L587.25 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+    <path d="M587.25 203L587.25 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="d2c2c7a7-dd20-4557-98fd-a1c6454b9a07">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_verharding_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+      <path d="M612.25 798L 612.25,778Q 612.25,773 607.25,773L 393.25,773Q 388.25,773 388.25,768L388.25 693" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M612.25 798L 612.25,778Q 612.25,773 607.25,773L 393.25,773Q 388.25,773 388.25,768L388.25 693" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4b9fadc0-1367-476f-94d4-219c359881e0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_verharding_generalisatie_verharding">
+      <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Verharding⁩)</title>
+      <path d="M752.25 798L752.25 693" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M752.25 798L752.25 693" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8da63b79-28db-4305-98fa-bbe2c56ec933">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_onverhard_generalisatie_verharding">
+      <title>⁨«Generalisatie»⁩ (⁨Onverhard⁩ → ⁨Verharding⁩)</title>
+      <path d="M160.25 1076L 160.25,1056Q 160.25,1051 165.25,1051L 677.25,1051Q 682.25,1051 682.25,1046L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M160.25 1076L 160.25,1056Q 160.25,1051 165.25,1051L 677.25,1051Q 682.25,1051 682.25,1046L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cc33f498-17cb-4582-830c-ace58fda2474">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_kunststofverharding_generalisatie_verharding">
+      <title>⁨Kunststofverharding⁩ → ⁨Verharding⁩</title>
+      <path d="M490.25 1076L 490.25,1056Q 490.25,1051 495.25,1051L 677.25,1051Q 682.25,1051 682.25,1046L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M490.25 1076L 490.25,1056Q 490.25,1051 495.25,1051L 677.25,1051Q 682.25,1051 682.25,1046L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e41f44e3-c95a-4f00-9c69-a5e6fd30ac8d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_halfverharding_generalisatie_verharding">
+      <title>⁨Halfverharding⁩ → ⁨Verharding⁩</title>
+      <path d="M874.25 952L 874.25,932Q 874.25,927 869.25,927L 687.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M874.25 952L 874.25,932Q 874.25,927 869.25,927L 687.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fa7e1a6b-3779-4aab-9f0f-29f6660c5054">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_elementenverharding_generalisatie_verharding">
+      <title>⁨Elementenverharding⁩ → ⁨Verharding⁩</title>
+      <path d="M1204.25 952L 1204.25,932Q 1204.25,927 1199.25,927L 687.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M1204.25 952L 1204.25,932Q 1204.25,927 1199.25,927L 687.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1ff28ffb-5c54-4261-9c00-e0cb8d03dfa7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_betonverharding_generalisatie_verharding">
+      <title>⁨Betonverharding⁩ → ⁨Verharding⁩</title>
+      <path d="M160.25 952L 160.25,932Q 160.25,927 165.25,927L 677.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M160.25 952L 160.25,932Q 160.25,927 165.25,927L 677.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7acd1acb-121f-485f-95d2-056066ddb60e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_asfaltverharding_generalisatie_verharding">
+      <title>⁨Asfaltverharding⁩ → ⁨Verharding⁩</title>
+      <path d="M490.25 952L 490.25,932Q 490.25,927 495.25,927L 677.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M490.25 952L 490.25,932Q 490.25,927 495.25,927L 677.25,927Q 682.25,927 682.25,922L682.25 847" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M318.25 628L318.25 523" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M318.25 628L318.25 523" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+      <path d="M458.25 628L 458.25,556Q 458.25,551 463.25,551L 590.25,551Q 595.25,551 595.25,546L595.25 487" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M458.25 628L 458.25,556Q 458.25,551 463.25,551L 590.25,551Q 595.25,551 595.25,546L595.25 487" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f57c8f9c-1386-4d25-9e8f-c60394a71247">
+    <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+    <path d="M752.25 628L752.25 487" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+    <path d="M752.25 628L752.25 487" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M248.25 385L248.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M248.25 385L248.25 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M450.25 385L450.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+      <path d="M450.25 385L450.25 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M673.25 422L673.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-f3177518-f81b-4743-8f01-4f2e8ed1e2c2-triangle-hollow)"/>
+    <path d="M673.25 422L673.25 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="309.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="311.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="545.25" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="547.25" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="d2c2c7a7-dd20-4557-98fd-a1c6454b9a07">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_verharding_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="346.5" y="730.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="348.5" y="743.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4b9fadc0-1367-476f-94d4-219c359881e0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_verharding_generalisatie_verharding">
+      <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Verharding⁩)</title>
+      <g>
+        <rect x="710.5" y="730.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="712.5" y="743.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8da63b79-28db-4305-98fa-bbe2c56ec933">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_onverhard_generalisatie_verharding">
+      <title>⁨«Generalisatie»⁩ (⁨Onverhard⁩ → ⁨Verharding⁩)</title>
+      <g>
+        <rect x="640.5" y="884.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="642.5" y="897.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="276.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="278.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="416.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="418.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f57c8f9c-1386-4d25-9e8f-c60394a71247">
+    <title>⁨«Generalisatie»⁩ (⁨Verharding⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="710.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="712.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="206.5" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="208.5" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="408.5" y="316.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="410.5" y="329.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="632" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="634" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="4606da69-ae80-40ed-8e19-a0e9fb11eefb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_verharding">
+      <title>Verharding</title>
+      <rect x="542" y="798" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="542.5" y="798.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="543" y="799" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="645.05" y="815" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="634.53" y="836" font-size="18" font-weight="500" fill="#ffffff" textLength="94.92" lengthAdjust="spacingAndGlyphs">Verharding</text>
+    </a>
+  </g>
+  <g data-md-element="e7452541-acc2-4cf3-8663-7e7ec3c5a050">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="248" y="628" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="248.5" y="628.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="249" y="629" width="278" height="62.5" fill="#66718b"/>
+      <text x="351.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="337.92" y="666" font-size="18" font-weight="500" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="356.34" y="683.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="c5f66158-f38d-4710-9ed7-308f41a037f0">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_verharding">
+      <title>Verharding</title>
+      <rect x="595" y="628" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="595.5" y="628.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="596" y="629" width="312" height="62.5" fill="#00826b"/>
+      <text x="715.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="704.53" y="666" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="94.92" lengthAdjust="spacingAndGlyphs">Verharding</text>
+      <text x="608.11" y="683.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="178" y="385" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="178.5" y="385.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="179" y="386" width="278" height="63.5" fill="#66718b"/>
+      <line x1="179" y1="449" x2="457" y2="449" stroke="#66718b" stroke-width="1"/>
+      <text x="281.05" y="402" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="265.88" y="423" font-size="18" font-weight="500" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="286.34" y="440.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="187" y="469.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="187" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="228.95" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="237.42" y="488.5" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="187" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="255.98" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="264.45" y="508.5" font-size="14" fill="#000000" textLength="72.34" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+        <text x="340.8" y="508.5" font-size="14" fill="#000000" textLength="31" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="50512610-75a0-4946-88ea-260ecf19cdd7">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="516.5" y="421.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="517" y="422" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="517.5" y="422.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="636.55" y="438.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="623.42" y="459.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="529.61" y="477" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="108" y="202.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="108.5" y="203" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="109" y="203.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="211.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="219.72" y="240.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="216.34" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="438" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="438.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="439" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="558.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="542.88" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="451.11" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="343" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="343.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="344" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="463.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="454.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="356.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="70916ea4-e930-41df-8b98-3f8acaccff5a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_kunststofverharding">
+      <title>Kunststofverharding</title>
+      <rect x="350" y="1076" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1076.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1077" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1093" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="402.22" y="1114" font-size="18" font-weight="500" fill="#ffffff" textLength="175.56" lengthAdjust="spacingAndGlyphs">Kunststofverharding</text>
+    </a>
+  </g>
+  <g data-md-element="291fd6fe-3ce9-4054-bf58-8ce4934c3fe6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_onverhard">
+      <title>Onverhard</title>
+      <rect x="20" y="1076" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1076.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1077" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1093" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="114.52" y="1114" font-size="18" font-weight="500" fill="#ffffff" textLength="90.97" lengthAdjust="spacingAndGlyphs">Onverhard</text>
+    </a>
+  </g>
+  <g data-md-element="4d8dfd94-e721-499f-ad7e-f3b081e8524e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_halfverharding">
+      <title>Halfverharding</title>
+      <rect x="734" y="952" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="734.5" y="952.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="735" y="953" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="837.05" y="969" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="809.94" y="990" font-size="18" font-weight="500" fill="#ffffff" textLength="128.13" lengthAdjust="spacingAndGlyphs">Halfverharding</text>
+    </a>
+  </g>
+  <g data-md-element="71d0d863-2d24-4feb-bb7f-f830bc20b683">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_elementenverharding">
+      <title>Elementenverharding</title>
+      <rect x="1064" y="952" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1064.5" y="952.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1065" y="953" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1167.05" y="969" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1112.22" y="990" font-size="18" font-weight="500" fill="#ffffff" textLength="183.56" lengthAdjust="spacingAndGlyphs">Elementenverharding</text>
+    </a>
+  </g>
+  <g data-md-element="d6770056-102c-4035-a547-0435e59c459d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_betonverharding">
+      <title>Betonverharding</title>
+      <rect x="20" y="952" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="952.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="953" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="969" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="88.55" y="990" font-size="18" font-weight="500" fill="#ffffff" textLength="142.91" lengthAdjust="spacingAndGlyphs">Betonverharding</text>
+    </a>
+  </g>
+  <g data-md-element="8de1b239-9f2c-496b-8fe0-4c05308679b7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_verhardingen_objecttype_asfaltverharding">
+      <title>Asfaltverharding</title>
+      <rect x="350" y="952" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="952.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="953" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="969" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="418.22" y="990" font-size="18" font-weight="500" fill="#ffffff" textLength="143.56" lengthAdjust="spacingAndGlyphs">Asfaltverharding</text>
+    </a>
+  </g>
+</svg>

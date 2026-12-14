@@ -1,0 +1,421 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1364 1450" width="1364" height="1450" role="group" aria-label="Package View (Functiezonetypen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1364" height="1450" fill="#ffffff"/>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M508.25 372.5L508.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+    <path d="M508.25 372.5L508.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <path d="M628.25 202.5L628.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+    <path d="M628.25 202.5L628.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M855.25 372.5L855.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M855.25 372.5L855.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4bce3f8b-0c9b-4285-8d14-76b4dccebc50">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_bijeenkomstfunctie_generalisatie_functiezone">
+      <title>⁨«Generalisatie»⁩ (⁨Bijeenkomstfunctie⁩ → ⁨Functiezone⁩)</title>
+      <path d="M160.25 1008.5L 160.25,988.5Q 160.25,983.5 165.25,983.5L 677.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M160.25 1008.5L 160.25,988.5Q 160.25,983.5 165.25,983.5L 677.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9cb554ea-897a-4d4e-870a-0b3bbb387b87">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_celfunctie_generalisatie_functiezone">
+      <title>⁨Celfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M490.25 1008.5L 490.25,988.5Q 490.25,983.5 495.25,983.5L 677.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M490.25 1008.5L 490.25,988.5Q 490.25,983.5 495.25,983.5L 677.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5c990a16-4e09-4d24-a450-2b38c507e7fa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_gezondheidszorgfunctie_generalisatie_functiezone">
+      <title>⁨Gezondheidszorgfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M874.25 1008.5L 874.25,988.5Q 874.25,983.5 869.25,983.5L 687.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M874.25 1008.5L 874.25,988.5Q 874.25,983.5 869.25,983.5L 687.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1c20bac7-a7ad-4e15-9e28-eb1e8859c6fe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_industriefunctie_generalisatie_functiezone">
+      <title>⁨Industriefunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M1204.25 1008.5L 1204.25,988.5Q 1204.25,983.5 1199.25,983.5L 687.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M1204.25 1008.5L 1204.25,988.5Q 1204.25,983.5 1199.25,983.5L 687.25,983.5Q 682.25,983.5 682.25,978.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="525eec26-856c-4213-9ac1-3cf4a414fc61">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_kantoorfunctie_generalisatie_functiezone">
+      <title>⁨Kantoorfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M160.25 1132.5L 160.25,1112.5Q 160.25,1107.5 165.25,1107.5L 677.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M160.25 1132.5L 160.25,1112.5Q 160.25,1107.5 165.25,1107.5L 677.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c292b03c-7597-4809-ad3e-446201ee7b80">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_logiesfunctie_generalisatie_functiezone">
+      <title>⁨Logiesfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M490.25 1132.5L 490.25,1112.5Q 490.25,1107.5 495.25,1107.5L 677.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M490.25 1132.5L 490.25,1112.5Q 490.25,1107.5 495.25,1107.5L 677.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="6779c0ea-9bb1-488f-810b-ba3442914a9e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_onderwijsfunctie_generalisatie_functiezone">
+      <title>⁨Onderwijsfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M874.25 1132.5L 874.25,1112.5Q 874.25,1107.5 869.25,1107.5L 687.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M874.25 1132.5L 874.25,1112.5Q 874.25,1107.5 869.25,1107.5L 687.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="30af0e8a-35ce-4fe1-a34c-84470fe73937">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_opslagfunctie_generalisatie_functiezone">
+      <title>⁨Opslagfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M1204.25 1132.5L 1204.25,1112.5Q 1204.25,1107.5 1199.25,1107.5L 687.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M1204.25 1132.5L 1204.25,1112.5Q 1204.25,1107.5 1199.25,1107.5L 687.25,1107.5Q 682.25,1107.5 682.25,1102.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d8ded5c2-9496-4290-b5f6-d0b2b20a6e55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_sportfunctie_generalisatie_functiezone">
+      <title>⁨Sportfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M160.25 1256.5L 160.25,1236.5Q 160.25,1231.5 165.25,1231.5L 677.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M160.25 1256.5L 160.25,1236.5Q 160.25,1231.5 165.25,1231.5L 677.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="32e62919-e24b-4522-9fc3-c05626d41597">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_technische_functie_generalisatie_functiezone">
+      <title>⁨TechnischeFunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M490.25 1256.5L 490.25,1236.5Q 490.25,1231.5 495.25,1231.5L 677.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M490.25 1256.5L 490.25,1236.5Q 490.25,1231.5 495.25,1231.5L 677.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9725c488-cc04-4cfc-b61c-1368774589e4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_verkeersfunctie_generalisatie_functiezone">
+      <title>⁨Verkeersfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M874.25 1256.5L 874.25,1236.5Q 874.25,1231.5 869.25,1231.5L 687.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M874.25 1256.5L 874.25,1236.5Q 874.25,1231.5 869.25,1231.5L 687.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b1cdd17c-1210-4d3e-9f30-a18a37ea5209">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_winkelfunctie_generalisatie_functiezone">
+      <title>⁨Winkelfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M1204.25 1256.5L 1204.25,1236.5Q 1204.25,1231.5 1199.25,1231.5L 687.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M1204.25 1256.5L 1204.25,1236.5Q 1204.25,1231.5 1199.25,1231.5L 687.25,1231.5Q 682.25,1231.5 682.25,1226.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="12400de2-b49b-41bb-b904-0a492043f3d3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_woonfunctie_generalisatie_functiezone">
+      <title>⁨Woonfunctie⁩ → ⁨Functiezone⁩</title>
+      <path d="M490.25 1380.5L 490.25,1360.5Q 490.25,1355.5 495.25,1355.5L 677.25,1355.5Q 682.25,1355.5 682.25,1350.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M490.25 1380.5L 490.25,1360.5Q 490.25,1355.5 495.25,1355.5L 677.25,1355.5Q 682.25,1355.5 682.25,1350.5L682.25 903.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="35ac942c-579d-49f6-9c26-9c191c7ebdc1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_functiezone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Functiezone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M682.25 765.5L682.25 660.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M682.25 765.5L682.25 660.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M560.25 542.5L560.25 437.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M560.25 542.5L560.25 437.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M804.25 542.5L804.25 437.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-553aff17-c3c0-4842-898a-126e5aa80175-triangle-hollow)"/>
+      <path d="M804.25 542.5L804.25 437.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="467" y="305" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="469" y="318" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="586.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="588.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="814" y="220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="816" y="233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4bce3f8b-0c9b-4285-8d14-76b4dccebc50">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_bijeenkomstfunctie_generalisatie_functiezone">
+      <title>⁨«Generalisatie»⁩ (⁨Bijeenkomstfunctie⁩ → ⁨Functiezone⁩)</title>
+      <g>
+        <rect x="640.5" y="941" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="642.5" y="954" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="35ac942c-579d-49f6-9c26-9c191c7ebdc1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_functiezone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Functiezone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="640.5" y="698" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="642.5" y="711" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="518.75" y="480" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="520.75" y="493" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="762.25" y="480" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="764.25" y="493" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="52f72cb4-a2c6-41d8-9e69-c91c9e400bda">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_functiezone">
+      <title>Functiezone</title>
+      <rect x="542" y="765.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="542.5" y="766" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="543" y="766.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="543" y1="829.5" x2="821" y2="829.5" stroke="#66718b" stroke-width="1"/>
+      <text x="645.05" y="782.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="629.48" y="803.5" font-size="18" font-weight="500" fill="#ffffff" textLength="105.03" lengthAdjust="spacingAndGlyphs">Functiezone</text>
+      <text x="632.78" y="821" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="98.44" lengthAdjust="spacingAndGlyphs">(from Gebouwen)</text>
+      <text x="551" y="850" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="aa9f5a6e-408e-424b-879a-f85f6b13cc10">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_functiezone_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="551" y="869" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="619.98" y="869" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="628.45" y="869" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+    <g data-md-element="78b158a8-9c84-47fd-a896-5b81997903a4">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_functiezone_attribuutsoort_bruto_vloeroppervlakte">
+        <title>brutoVloeroppervlakte</title>
+        <text x="551" y="889" font-size="14" font-weight="600" fill="#000000" textLength="152.38" lengthAdjust="spacingAndGlyphs">brutoVloeroppervlakte</text>
+        <text x="703.38" y="889" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="711.84" y="889" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="ce0b2b12-0d4b-42d7-9301-26d771e0620d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="542" y="542.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="542.5" y="543" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="543" y="543.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="543" y1="606.5" x2="821" y2="606.5" stroke="#66718b" stroke-width="1"/>
+      <text x="645.05" y="559.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="602.17" y="580.5" font-size="18" font-weight="500" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="650.34" y="598" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="551" y="627" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="77940a35-8917-41b3-97e8-b0b9a8420406">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="551" y="646" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="592.95" y="646" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="601.42" y="646" font-size="14" fill="#000000" textLength="163.98" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2f345df0-6fd2-4c27-98fe-0f2ef1973f86">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="351.5" y="372.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="352" y="373" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="352.5" y="373.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="471.55" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="428.67" y="410.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="364.61" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="715.5" y="372.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="716" y="373" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="716.5" y="373.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="818.55" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="827.22" y="410.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="823.84" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="97538a53-b06e-4855-800d-f8995d40af17">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_virtuele_ruimte">
+      <title>VirtueleRuimte</title>
+      <rect x="351.5" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="352" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="352.5" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="471.55" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="445.13" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="126.73" lengthAdjust="spacingAndGlyphs">VirtueleRuimte</text>
+      <text x="364.61" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="620" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="620.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="621" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="740.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="731.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="633.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="a05c72bf-4ca2-412e-9c56-04a24b5e4026">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_woonfunctie">
+      <title>Woonfunctie</title>
+      <rect x="350" y="1380.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1381" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1381.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1397.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="435.08" y="1418.5" font-size="18" font-weight="500" fill="#ffffff" textLength="109.83" lengthAdjust="spacingAndGlyphs">Woonfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="8a0e2958-ffec-402e-a8f5-6083b8f8e52f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_winkelfunctie">
+      <title>Winkelfunctie</title>
+      <rect x="1064" y="1256.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1064.5" y="1257" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1065" y="1257.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1167.05" y="1273.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1144.84" y="1294.5" font-size="18" font-weight="500" fill="#ffffff" textLength="118.3" lengthAdjust="spacingAndGlyphs">Winkelfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="4d3fe71e-da83-4e72-940b-dd10dfca4f07">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_verkeersfunctie">
+      <title>Verkeersfunctie</title>
+      <rect x="734" y="1256.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="734.5" y="1257" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="735" y="1257.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="837.05" y="1273.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="805.41" y="1294.5" font-size="18" font-weight="500" fill="#ffffff" textLength="137.19" lengthAdjust="spacingAndGlyphs">Verkeersfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="9897a36c-59e2-49a7-bba1-5db7ad08e2cf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_technische_functie">
+      <title>TechnischeFunctie</title>
+      <rect x="350" y="1256.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1257" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1257.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1273.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="408.86" y="1294.5" font-size="18" font-weight="500" fill="#ffffff" textLength="162.27" lengthAdjust="spacingAndGlyphs">TechnischeFunctie</text>
+    </a>
+  </g>
+  <g data-md-element="5c00a6db-48f5-4167-a726-72ea9ca4ddad">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_sportfunctie">
+      <title>Sportfunctie</title>
+      <rect x="20" y="1256.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1257" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1257.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1273.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="106.67" y="1294.5" font-size="18" font-weight="500" fill="#ffffff" textLength="106.64" lengthAdjust="spacingAndGlyphs">Sportfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="c3bead4a-b1d3-4eac-9f33-8313695b1526">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_opslagfunctie">
+      <title>Opslagfunctie</title>
+      <rect x="1064" y="1132.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1064.5" y="1133" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1065" y="1133.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1167.05" y="1149.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1143.67" y="1170.5" font-size="18" font-weight="500" fill="#ffffff" textLength="120.64" lengthAdjust="spacingAndGlyphs">Opslagfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="ee7e457a-b7f8-4830-949b-f34741e43cc2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_onderwijsfunctie">
+      <title>Onderwijsfunctie</title>
+      <rect x="734" y="1132.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="734.5" y="1133" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="735" y="1133.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="837.05" y="1149.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="800.38" y="1170.5" font-size="18" font-weight="500" fill="#ffffff" textLength="147.23" lengthAdjust="spacingAndGlyphs">Onderwijsfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="4eca00b2-00d0-487b-935d-c9b8dca7109e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_logiesfunctie">
+      <title>Logiesfunctie</title>
+      <rect x="350" y="1132.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1133" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1133.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1149.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="431.44" y="1170.5" font-size="18" font-weight="500" fill="#ffffff" textLength="117.13" lengthAdjust="spacingAndGlyphs">Logiesfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="f6a9beff-fb7f-46e7-92fd-9ee36bf77e7e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_kantoorfunctie">
+      <title>Kantoorfunctie</title>
+      <rect x="20" y="1132.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1133" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1133.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1149.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="95.75" y="1170.5" font-size="18" font-weight="500" fill="#ffffff" textLength="128.5" lengthAdjust="spacingAndGlyphs">Kantoorfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="29ef280b-1d29-4acc-8bab-0859547d092c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_bijeenkomstfunctie">
+      <title>Bijeenkomstfunctie</title>
+      <rect x="20" y="1008.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1009" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1009.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1025.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="77.58" y="1046.5" font-size="18" font-weight="500" fill="#ffffff" textLength="164.83" lengthAdjust="spacingAndGlyphs">Bijeenkomstfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="2f0ce5c9-5d7f-4887-a099-91cb434477af">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_celfunctie">
+      <title>Celfunctie</title>
+      <rect x="350" y="1008.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1009" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1009.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1025.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="445.78" y="1046.5" font-size="18" font-weight="500" fill="#ffffff" textLength="88.42" lengthAdjust="spacingAndGlyphs">Celfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="487c5ca0-8186-41b2-9712-3a85e040b660">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_gezondheidszorgfunctie">
+      <title>Gezondheidszorgfunctie</title>
+      <rect x="734" y="1008.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="734.5" y="1009" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="735" y="1009.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="837.05" y="1025.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="768.19" y="1046.5" font-size="18" font-weight="500" fill="#ffffff" textLength="211.61" lengthAdjust="spacingAndGlyphs">Gezondheidszorgfunctie</text>
+    </a>
+  </g>
+  <g data-md-element="4576cc5b-217a-4e59-9841-8680d2518b5c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_functiezonetypen_objecttype_industriefunctie">
+      <title>Industriefunctie</title>
+      <rect x="1064" y="1008.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1064.5" y="1009" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1065" y="1009.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1167.05" y="1025.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1136.08" y="1046.5" font-size="18" font-weight="500" fill="#ffffff" textLength="135.84" lengthAdjust="spacingAndGlyphs">Industriefunctie</text>
+    </a>
+  </g>
+</svg>

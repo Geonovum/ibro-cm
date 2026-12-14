@@ -1,0 +1,918 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2013 2616" width="2013" height="2616" role="group" aria-label="Package View (Geografische ruimten)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="2013" height="2616" fill="#ffffff"/>
+  <g data-md-element="ceb1ec94-2092-4247-b923-3e861b54acac">
+    <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M622.5 373L622.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+    <path d="M622.5 373L622.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <path d="M741.5 203L741.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+    <path d="M741.5 203L741.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M969.5 373L969.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M969.5 373L969.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8a8460b7-ea9d-4766-a4a5-786f1cb6a9cf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_groeve_generalisatie_reliefzone">
+      <title>⁨«Generalisatie»⁩ (⁨Groeve⁩ → ⁨Reliefzone⁩)</title>
+      <path d="M693.5 1591L 693.5,1571Q 693.5,1566 698.5,1566L 880.5,1566Q 885.5,1566 885.5,1561L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1591L 693.5,1571Q 693.5,1566 698.5,1566L 880.5,1566Q 885.5,1566 885.5,1561L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a984764e-6e75-4514-8095-fdf2952a88a5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_holle_weg_generalisatie_reliefzone">
+      <title>⁨HolleWeg⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 1768L 693.5,1748Q 693.5,1743 698.5,1743L 880.5,1743Q 885.5,1743 885.5,1738L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1768L 693.5,1748Q 693.5,1743 698.5,1743L 880.5,1743Q 885.5,1743 885.5,1738L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c818b0cf-09f8-4a9a-b593-f4e4d02fbf11">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_berg_generalisatie_reliefzone">
+      <title>⁨Berg⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 1060L 693.5,1040Q 693.5,1035 698.5,1035L 880.5,1035Q 885.5,1035 885.5,1030L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1060L 693.5,1040Q 693.5,1035 698.5,1035L 880.5,1035Q 885.5,1035 885.5,1030L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ce6b4fac-c8ea-4ac6-9d67-ee1f14f49cb1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_steilrand_generalisatie_reliefzone">
+      <title>⁨Steilrand⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 1945L 693.5,1925Q 693.5,1920 698.5,1920L 880.5,1920Q 885.5,1920 885.5,1915L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1945L 693.5,1925Q 693.5,1920 698.5,1920L 880.5,1920Q 885.5,1920 885.5,1915L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d776f941-c262-4788-b89c-3e2726904378">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_terp_generalisatie_reliefzone">
+      <title>⁨Terp⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 2122L 693.5,2102Q 693.5,2097 698.5,2097L 880.5,2097Q 885.5,2097 885.5,2092L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 2122L 693.5,2102Q 693.5,2097 698.5,2097L 880.5,2097Q 885.5,2097 885.5,2092L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f69fbf04-591e-4306-b55e-150096d6ab29">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_grafheuvel_generalisatie_reliefzone">
+      <title>⁨Grafheuvel⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 1414L 693.5,1394Q 693.5,1389 698.5,1389L 880.5,1389Q 885.5,1389 885.5,1384L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1414L 693.5,1394Q 693.5,1389 698.5,1389L 880.5,1389Q 885.5,1389 885.5,1384L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0c7c0f68-92ce-411d-8572-9f908f385de4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_dal_generalisatie_reliefzone">
+      <title>⁨Dal⁩ → ⁨Reliefzone⁩</title>
+      <path d="M693.5 1237L 693.5,1217Q 693.5,1212 698.5,1212L 880.5,1212Q 885.5,1212 885.5,1207L885.5 945" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M693.5 1237L 693.5,1217Q 693.5,1212 698.5,1212L 880.5,1212Q 885.5,1212 885.5,1207L885.5 945" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="02a58995-8161-4ed3-a474-0eb5c18685a5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Streek⁩ → ⁨GeografischeRuimte⁩)</title>
+      <path d="M163.5 813L 163.5,706Q 163.5,701 168.5,701L 582.5,701Q 587.5,701 587.5,696L587.5 661" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M163.5 813L 163.5,706Q 163.5,701 168.5,701L 582.5,701Q 587.5,701 587.5,696L587.5 661" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9cd23cac-1f13-4d3d-a74c-a5f7e0748fa3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_historische_bebouwingskern_generalisatie_bebouwingskern">
+      <title>⁨«Generalisatie»⁩ (⁨Historische bebouwingskern⁩ → ⁨Bebouwingskern⁩)</title>
+      <path d="M1079.5 1264L 1079.5,1244Q 1079.5,1239 1084.5,1239L 1266.5,1239Q 1271.5,1239 1271.5,1234L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1264L 1079.5,1244Q 1079.5,1239 1084.5,1239L 1266.5,1239Q 1271.5,1239 1271.5,1234L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a44cd21c-9203-4e4d-8d42-6bd5b9d3f3d6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_recreatiekern_generalisatie_bebouwingskern">
+      <title>⁨Recreatiekern⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 1795L 1079.5,1775Q 1079.5,1770 1084.5,1770L 1266.5,1770Q 1271.5,1770 1271.5,1765L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1795L 1079.5,1775Q 1079.5,1770 1084.5,1770L 1266.5,1770Q 1271.5,1770 1271.5,1765L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e4b7a763-ab28-4a4a-8fb2-9b9d1113b594">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_industriekern_generalisatie_bebouwingskern">
+      <title>⁨Industriekern⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 1618L 1079.5,1598Q 1079.5,1593 1084.5,1593L 1266.5,1593Q 1271.5,1593 1271.5,1588L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1618L 1079.5,1598Q 1079.5,1593 1084.5,1593L 1266.5,1593Q 1271.5,1593 1271.5,1588L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="003df06e-b156-4318-b461-3b00f9c09f99">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_buurtschap_generalisatie_bebouwingskern">
+      <title>⁨Buurtschap⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 1087L 1079.5,1067Q 1079.5,1062 1084.5,1062L 1266.5,1062Q 1271.5,1062 1271.5,1057L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1087L 1079.5,1067Q 1079.5,1062 1084.5,1062L 1266.5,1062Q 1271.5,1062 1271.5,1057L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="05b8a87f-4664-491b-a710-d980d2e6aa25">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_stadsdeel_generalisatie_bebouwingskern">
+      <title>⁨Stadsdeel⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 1972L 1079.5,1952Q 1079.5,1947 1084.5,1947L 1266.5,1947Q 1271.5,1947 1271.5,1942L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1972L 1079.5,1952Q 1079.5,1947 1084.5,1947L 1266.5,1947Q 1271.5,1947 1271.5,1942L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="65c79f80-67a0-4110-9a6a-b65061ea44bd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_gehucht_generalisatie_bebouwingskern">
+      <title>⁨Gehucht⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 1441L 1079.5,1421Q 1079.5,1416 1084.5,1416L 1266.5,1416Q 1271.5,1416 1271.5,1411L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 1441L 1079.5,1421Q 1079.5,1416 1084.5,1416L 1266.5,1416Q 1271.5,1416 1271.5,1411L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7d3a0fa8-3c1e-4de0-8d2d-8c1b7acb48cd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_woonkern_generalisatie_bebouwingskern">
+      <title>⁨Woonkern⁩ → ⁨Bebouwingskern⁩</title>
+      <path d="M1079.5 2149L 1079.5,2129Q 1079.5,2124 1084.5,2124L 1266.5,2124Q 1271.5,2124 1271.5,2119L1271.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1079.5 2149L 1079.5,2129Q 1079.5,2124 1084.5,2124L 1266.5,2124Q 1271.5,2124 1271.5,2119L1271.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d40b3a5d-a199-4567-b8f6-3e8cbf8e8d5e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨LandschappelijkGebied⁩ → ⁨GeografischeRuimte⁩)</title>
+      <path d="M499.5 813L 499.5,716Q 499.5,711 504.5,711L 652.5,711Q 657.5,711 657.5,706L657.5 661" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M499.5 813L 499.5,716Q 499.5,711 504.5,711L 652.5,711Q 657.5,711 657.5,706L657.5 661" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9a2b5525-bdc8-40f6-94dc-5fe942ea75c6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landgoed_generalisatie_landschappelijk_gebied">
+      <title>⁨«Generalisatie»⁩ (⁨Landgoed⁩ → ⁨LandschappelijkGebied⁩)</title>
+      <path d="M307.5 1972L 307.5,1940Q 307.5,1935 312.5,1935L 494.5,1935Q 499.5,1935 499.5,1930L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1972L 307.5,1940Q 307.5,1935 312.5,1935L 494.5,1935Q 499.5,1935 499.5,1930L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a4e7e4e5-7def-4b07-bbc9-1d440fc58be7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_zandverstuiving_generalisatie_landschappelijk_gebied">
+      <title>⁨Zandverstuiving⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 2547L 307.5,2527Q 307.5,2522 312.5,2522L 494.5,2522Q 499.5,2522 499.5,2517L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 2547L 307.5,2527Q 307.5,2522 312.5,2522L 494.5,2522Q 499.5,2522 499.5,2517L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a9aacc36-9ddd-43e4-8161-41ca3cb898f6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_strand_generalisatie_landschappelijk_gebied">
+      <title>⁨Strand⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 2299L 307.5,2279Q 307.5,2274 312.5,2274L 494.5,2274Q 499.5,2274 499.5,2269L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 2299L 307.5,2279Q 307.5,2274 312.5,2274L 494.5,2274Q 499.5,2274 499.5,2269L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c4470492-a81b-4646-8c6f-6188785b31d6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_duingebied_generalisatie_landschappelijk_gebied">
+      <title>⁨Duingebied⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 1441L 307.5,1409Q 307.5,1404 312.5,1404L 494.5,1404Q 499.5,1404 499.5,1399L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1441L 307.5,1409Q 307.5,1404 312.5,1404L 494.5,1404Q 499.5,1404 499.5,1399L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fcd6c095-c808-4021-98e6-9fc0e0187664">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_watergebied_generalisatie_landschappelijk_gebied">
+      <title>⁨Watergebied⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 2423L 307.5,2403Q 307.5,2398 312.5,2398L 494.5,2398Q 499.5,2398 499.5,2393L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 2423L 307.5,2403Q 307.5,2398 312.5,2398L 494.5,2398Q 499.5,2398 499.5,2393L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="28c97132-08f7-480e-b1e0-ab751669438e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_polder_generalisatie_landschappelijk_gebied">
+      <title>⁨Polder⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 2149L 307.5,2117Q 307.5,2112 312.5,2112L 494.5,2112Q 499.5,2112 499.5,2107L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 2149L 307.5,2117Q 307.5,2112 312.5,2112L 494.5,2112Q 499.5,2112 499.5,2107L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4076483c-e814-4beb-944d-bcf9a6a62f21">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_eiland_generalisatie_landschappelijk_gebied">
+      <title>⁨Eiland⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 1618L 307.5,1586Q 307.5,1581 312.5,1581L 494.5,1581Q 499.5,1581 499.5,1576L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1618L 307.5,1586Q 307.5,1581 312.5,1581L 494.5,1581Q 499.5,1581 499.5,1576L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5a62df21-598a-4da5-9a20-581bbe02a0bd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_cultuurlandschap_generalisatie_landschappelijk_gebied">
+      <title>⁨Cultuurlandschap⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 1264L 307.5,1232Q 307.5,1227 312.5,1227L 494.5,1227Q 499.5,1227 499.5,1222L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1264L 307.5,1232Q 307.5,1227 312.5,1227L 494.5,1227Q 499.5,1227 499.5,1222L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5ed8af49-ae9f-4346-8dc8-d3a44a017759">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_heidegebied_generalisatie_landschappelijk_gebied">
+      <title>⁨Heidegebied⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 1795L 307.5,1763Q 307.5,1758 312.5,1758L 494.5,1758Q 499.5,1758 499.5,1753L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1795L 307.5,1763Q 307.5,1758 312.5,1758L 494.5,1758Q 499.5,1758 499.5,1753L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="666a3863-29f6-4493-bd07-5fa400785aac">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bosgebied_generalisatie_landschappelijk_gebied">
+      <title>⁨Bosgebied⁩ → ⁨LandschappelijkGebied⁩</title>
+      <path d="M307.5 1087L 307.5,1055Q 307.5,1050 312.5,1050L 494.5,1050Q 499.5,1050 499.5,1045L499.5 955" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M307.5 1087L 307.5,1055Q 307.5,1050 312.5,1050L 494.5,1050Q 499.5,1050 499.5,1045L499.5 955" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="dd2a43a7-27b4-4cb2-83f2-39b896f50939">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_reliefzone_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Reliefzone⁩ → ⁨GeografischeRuimte⁩)</title>
+      <path d="M885.5 823L 885.5,716Q 885.5,711 880.5,711L 732.5,711Q 727.5,711 727.5,706L727.5 661" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M885.5 823L 885.5,716Q 885.5,711 880.5,711L 732.5,711Q 727.5,711 727.5,706L727.5 661" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e383c455-b7b5-4faa-ba50-e0c0389d660c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Bebouwingskern⁩ → ⁨GeografischeRuimte⁩)</title>
+      <path d="M1198.5 813L 1198.5,706Q 1198.5,701 1193.5,701L 802.5,701Q 797.5,701 797.5,696L797.5 661" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M1198.5 813L 1198.5,706Q 1198.5,701 1193.5,701L 802.5,701Q 797.5,701 797.5,696L797.5 661" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2858451c-9e21-4ac9-a900-460c358b81c0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
+      <desc>⁨Bebouwingskern⁩: ⁨0..*⁩; ⁨Gemeentegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M1343.5 813L1343.5 634" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-filled)"/>
+      <path d="M1343.5 813L1343.5 634" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="456dd8fb-8bc6-47e3-98e7-0e75f81b9301">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨GeografischeRuimte⁩)</title>
+      <path d="M622.5 543L622.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M622.5 543L622.5 438" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="6527be4a-aee7-4f58-82aa-ed8aea2ad552">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M762.5 543L 762.5,523Q 762.5,518 767.5,518L 964.5,518Q 969.5,518 969.5,513L969.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-fab6df88-73c1-4fd3-aac9-354e0a0b73a6-triangle-hollow)"/>
+      <path d="M762.5 543L 762.5,523Q 762.5,518 767.5,518L 964.5,518Q 969.5,518 969.5,513L969.5 438" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ceb1ec94-2092-4247-b923-3e861b54acac">
+    <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="580.5" y="305" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="582.5" y="318" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="700" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="702" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="927.5" y="220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="929.5" y="233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8a8460b7-ea9d-4766-a4a5-786f1cb6a9cf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_groeve_generalisatie_reliefzone">
+      <title>⁨«Generalisatie»⁩ (⁨Groeve⁩ → ⁨Reliefzone⁩)</title>
+      <g>
+        <rect x="843.5" y="992.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="845.5" y="1005.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="02a58995-8161-4ed3-a474-0eb5c18685a5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Streek⁩ → ⁨GeografischeRuimte⁩)</title>
+      <g>
+        <rect x="121.5" y="720.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="123.5" y="733.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9cd23cac-1f13-4d3d-a74c-a5f7e0748fa3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_historische_bebouwingskern_generalisatie_bebouwingskern">
+      <title>⁨«Generalisatie»⁩ (⁨Historische bebouwingskern⁩ → ⁨Bebouwingskern⁩)</title>
+      <g>
+        <rect x="1229.5" y="992.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1231.5" y="1005.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="d40b3a5d-a199-4567-b8f6-3e8cbf8e8d5e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨LandschappelijkGebied⁩ → ⁨GeografischeRuimte⁩)</title>
+      <g>
+        <rect x="457.5" y="720.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="459.5" y="733.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9a2b5525-bdc8-40f6-94dc-5fe942ea75c6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landgoed_generalisatie_landschappelijk_gebied">
+      <title>⁨«Generalisatie»⁩ (⁨Landgoed⁩ → ⁨LandschappelijkGebied⁩)</title>
+      <g>
+        <rect x="457.5" y="992.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="459.5" y="1005.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="dd2a43a7-27b4-4cb2-83f2-39b896f50939">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_reliefzone_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Reliefzone⁩ → ⁨GeografischeRuimte⁩)</title>
+      <g>
+        <rect x="843.5" y="720.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="845.5" y="733.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e383c455-b7b5-4faa-ba50-e0c0389d660c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Bebouwingskern⁩ → ⁨GeografischeRuimte⁩)</title>
+      <g>
+        <rect x="1157.25" y="720.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1159.25" y="733.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2858451c-9e21-4ac9-a900-460c358b81c0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
+      <g>
+        <rect x="1304.75" y="712.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="1306.75" y="725.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="1331.02" y="741.69" font-size="10.8" fill="#000000" textLength="24.67" lengthAdjust="spacingAndGlyphs">ligtIn</text>
+      </g>
+      <g>
+        <text x="1353.25" y="646" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="1353.25" y="807" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="1329.25" y="646" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="456dd8fb-8bc6-47e3-98e7-0e75f81b9301">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte_generalisatie_geografische_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨GeografischeRuimte⁩)</title>
+      <g>
+        <rect x="580.5" y="475" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="582.5" y="488" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="6527be4a-aee7-4f58-82aa-ed8aea2ad552">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="927.5" y="475" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="929.5" y="488" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="733.5" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="734" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="734.5" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="853.55" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="844.77" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="746.61" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="97538a53-b06e-4855-800d-f8995d40af17">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_virtuele_ruimte">
+      <title>VirtueleRuimte</title>
+      <rect x="465" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="465.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="466" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="585.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="558.63" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="126.73" lengthAdjust="spacingAndGlyphs">VirtueleRuimte</text>
+      <text x="478.11" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="829" y="372.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="829.5" y="373" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="830" y="373.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="932.05" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="940.72" y="410.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="937.34" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="d38495fe-4162-48c3-bd84-ffe9dc0b23b9">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geografische_ruimte">
+      <title>GeografischeRuimte</title>
+      <rect x="465" y="372.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="465.5" y="373" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="466" y="373.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="585.05" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="534.2" y="410.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="175.59" lengthAdjust="spacingAndGlyphs">GeografischeRuimte</text>
+      <text x="478.11" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="4cea2010-452f-4244-be39-d05a440287de">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte">
+      <title>GeografischeRuimte</title>
+      <rect x="552" y="542.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="552.5" y="543" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="553" y="543.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="553" y1="606.5" x2="831" y2="606.5" stroke="#66718b" stroke-width="1"/>
+      <text x="655.05" y="559.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="604.2" y="580.5" font-size="18" font-weight="500" fill="#ffffff" textLength="175.59" lengthAdjust="spacingAndGlyphs">GeografischeRuimte</text>
+      <text x="660.34" y="598" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="561" y="627" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="87460baa-9752-4650-9b8c-e3989751656d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_geografische_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="561" y="646" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="602.95" y="646" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="611.42" y="646" font-size="14" fill="#000000" textLength="176.42" lengthAdjust="spacingAndGlyphs">StatusGeografischeRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="dafddbaf-9e2a-4eda-88f7-9fae3a47362f">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_gemeentegebied">
+      <title>Gemeentegebied</title>
+      <rect x="1124.25" y="569" width="438.48" height="65" rx="2" fill="#fbf8f2"/>
+      <rect x="1124.75" y="569.5" width="437.48" height="64" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="1125.25" y="570" width="436.48" height="62.5" fill="#8e6800"/>
+      <text x="1306.53" y="586" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1269.69" y="607" font-size="18" font-weight="500" fill="#ffffff" textLength="147.61" lengthAdjust="spacingAndGlyphs">Gemeentegebied</text>
+      <text x="1137.25" y="624.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+    </a>
+  </g>
+  <g data-md-element="7937feb0-47de-4ede-9162-8e605f27b08d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek">
+      <title>Streek</title>
+      <rect x="20" y="813" width="286" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="813.5" width="285" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="814" width="284" height="47.5" fill="#4f73cc"/>
+      <line x1="21" y1="861" x2="305" y2="861" stroke="#4f73cc" stroke-width="1"/>
+      <text x="126.05" y="830" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="135.2" y="851" font-size="18" font-weight="500" fill="#ffffff" textLength="55.59" lengthAdjust="spacingAndGlyphs">Streek</text>
+      <text x="29" y="881.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="1aa83b0c-66da-42ad-b0be-4c01b86ff4ac">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="29" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="66.25" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="74.72" y="900.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="1fc7ab8e-0e36-4c2d-bb16-e3fff2cddb1d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek_attribuutsoort_alternatieve_naam">
+        <title>alternatieveNaam</title>
+        <text x="29" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="119.48" lengthAdjust="spacingAndGlyphs">alternatieveNaam</text>
+        <text x="148.48" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="156.95" y="920.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="265.55" y="920.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="a2e6c9a5-94d3-4d7f-a481-3af2d2e646c8">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_streek_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="29" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="97.98" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="106.45" y="940.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="96f9ca2b-95ea-4358-8dad-3d25202d5382">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_reliefzone">
+      <title>Reliefzone</title>
+      <rect x="742" y="823" width="286" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="742.5" y="823.5" width="285" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="743" y="824" width="284" height="47.5" fill="#4f73cc"/>
+      <line x1="743" y1="871" x2="1027" y2="871" stroke="#4f73cc" stroke-width="1"/>
+      <text x="848.05" y="840" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="839.73" y="861" font-size="18" font-weight="500" fill="#ffffff" textLength="90.52" lengthAdjust="spacingAndGlyphs">Reliefzone</text>
+      <text x="751" y="891.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="80480b34-f057-469d-b4a9-4f92deb47a20">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_reliefzone_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="751" y="910.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="788.25" y="910.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="796.72" y="910.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="8368743a-d282-40aa-8bfd-53d8a81759be">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_reliefzone_attribuutsoort_alternatieve_naam">
+        <title>alternatieveNaam</title>
+        <text x="751" y="930.5" font-size="14" font-weight="600" fill="#000000" textLength="119.48" lengthAdjust="spacingAndGlyphs">alternatieveNaam</text>
+        <text x="870.48" y="930.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="878.95" y="930.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="987.55" y="930.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="75620803-0457-466e-a42d-271906444207">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied">
+      <title>LandschappelijkGebied</title>
+      <rect x="356" y="813" width="286" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="356.5" y="813.5" width="285" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="357" y="814" width="284" height="47.5" fill="#4f73cc"/>
+      <line x1="357" y1="861" x2="641" y2="861" stroke="#4f73cc" stroke-width="1"/>
+      <text x="462.05" y="830" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="398.31" y="851" font-size="18" font-weight="500" fill="#ffffff" textLength="201.38" lengthAdjust="spacingAndGlyphs">LandschappelijkGebied</text>
+      <text x="365" y="881.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="545acbe8-9a34-4011-8e68-0bfda085e1fa">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="365" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="402.25" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="410.72" y="900.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="e753de6d-876f-4aab-9bb4-8c3bd32415b8">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied_attribuutsoort_alternatieve_naam">
+        <title>alternatieveNaam</title>
+        <text x="365" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="119.48" lengthAdjust="spacingAndGlyphs">alternatieveNaam</text>
+        <text x="484.48" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="492.95" y="920.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="601.55" y="920.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="a187040e-d840-4798-9ecb-9374d61abc6a">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landschappelijk_gebied_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="365" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="433.98" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="442.45" y="940.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="f168ab59-e256-44c5-b70c-242131afe209">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern">
+      <title>Bebouwingskern</title>
+      <rect x="1128" y="813" width="286" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="1128.5" y="813.5" width="285" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1129" y="814" width="284" height="47.5" fill="#4f73cc"/>
+      <line x1="1129" y1="861" x2="1413" y2="861" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1234.05" y="830" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1198.69" y="851" font-size="18" font-weight="500" fill="#ffffff" textLength="144.61" lengthAdjust="spacingAndGlyphs">Bebouwingskern</text>
+      <text x="1137" y="881.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="f41fddd0-27df-4cfd-9cde-b122e16d0cbf">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="1137" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="1174.25" y="900.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1182.72" y="900.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="728d82ac-4fc9-4a04-b759-35cf0f82b353">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_alternatieve_naam">
+        <title>alternatieveNaam</title>
+        <text x="1137" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="119.48" lengthAdjust="spacingAndGlyphs">alternatieveNaam</text>
+        <text x="1256.48" y="920.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1264.95" y="920.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="1373.55" y="920.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="efb00e65-5d68-4f12-ae1a-e0338b719575">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="1137" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="1205.98" y="940.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1214.45" y="940.5" font-size="14" fill="#000000" textLength="103.86" lengthAdjust="spacingAndGlyphs">VlakOfMultivlak</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="53f7a05b-3783-4bcb-b0c6-36d5f153bdd0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_woonkern">
+      <title>Woonkern</title>
+      <rect x="939" y="2148.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="2149" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="2149.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="2165.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1035" y="2186.5" font-size="18" font-weight="500" fill="#ffffff" textLength="87.98" lengthAdjust="spacingAndGlyphs">Woonkern</text>
+    </a>
+  </g>
+  <g data-md-element="a0288207-4fe3-4003-b0e2-d3af000165b2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_stadsdeel">
+      <title>Stadsdeel</title>
+      <rect x="939" y="1971.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1972" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1972.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1988.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1036.14" y="2009.5" font-size="18" font-weight="500" fill="#ffffff" textLength="85.7" lengthAdjust="spacingAndGlyphs">Stadsdeel</text>
+    </a>
+  </g>
+  <g data-md-element="9880796a-ac08-4191-ad23-2bd91922c7e3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_recreatiekern">
+      <title>Recreatiekern</title>
+      <rect x="939" y="1794.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1795" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1795.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1811.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1019.27" y="1832.5" font-size="18" font-weight="500" fill="#ffffff" textLength="119.45" lengthAdjust="spacingAndGlyphs">Recreatiekern</text>
+    </a>
+  </g>
+  <g data-md-element="d123d57f-bedf-4714-9e63-8d13de2ef8be">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_industriekern">
+      <title>Industriekern</title>
+      <rect x="939" y="1617.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1618" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1618.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1634.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1022" y="1655.5" font-size="18" font-weight="500" fill="#ffffff" textLength="113.98" lengthAdjust="spacingAndGlyphs">Industriekern</text>
+    </a>
+  </g>
+  <g data-md-element="aeac6db5-ac5e-4b2c-a1e7-4abdd02ec6bc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_gehucht">
+      <title>Gehucht</title>
+      <rect x="939" y="1440.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1441" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1441.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1457.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1042.48" y="1478.5" font-size="18" font-weight="500" fill="#ffffff" textLength="73.03" lengthAdjust="spacingAndGlyphs">Gehucht</text>
+    </a>
+  </g>
+  <g data-md-element="b323db59-1c4f-45ef-9309-f56acefe05d1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_historische_bebouwingskern">
+      <title>Historische bebouwingskern</title>
+      <rect x="939" y="1263.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1264" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1264.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1280.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="955.84" y="1301.5" font-size="18" font-weight="500" fill="#ffffff" textLength="246.3" lengthAdjust="spacingAndGlyphs">Historische bebouwingskern</text>
+    </a>
+  </g>
+  <g data-md-element="bc439479-d2cc-4926-8147-d3ff2cd75c17">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_buurtschap">
+      <title>Buurtschap</title>
+      <rect x="939" y="1086.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="939.5" y="1087" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="940" y="1087.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1042.05" y="1103.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1029.52" y="1124.5" font-size="18" font-weight="500" fill="#ffffff" textLength="98.97" lengthAdjust="spacingAndGlyphs">Buurtschap</text>
+    </a>
+  </g>
+  <g data-md-element="d7b2ae6b-2b79-4aeb-b99f-c7e76ec3877c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_zandverstuiving">
+      <title>Zandverstuiving</title>
+      <rect x="167" y="2547" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="2547.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="2548" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="2564" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="237.28" y="2585" font-size="18" font-weight="500" fill="#ffffff" textLength="139.42" lengthAdjust="spacingAndGlyphs">Zandverstuiving</text>
+    </a>
+  </g>
+  <g data-md-element="f98a758f-554e-48e4-adc1-e2c5209815c6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_watergebied">
+      <title>Watergebied</title>
+      <rect x="167" y="2423" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="2423.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="2424" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="2440" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="252.22" y="2461" font-size="18" font-weight="500" fill="#ffffff" textLength="109.55" lengthAdjust="spacingAndGlyphs">Watergebied</text>
+    </a>
+  </g>
+  <g data-md-element="4c8ecc4e-c6ea-4d94-9f07-39539395ebfb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_strand">
+      <title>Strand</title>
+      <rect x="167" y="2299" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="2299.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="2300" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="2316" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="278.59" y="2337" font-size="18" font-weight="500" fill="#ffffff" textLength="56.81" lengthAdjust="spacingAndGlyphs">Strand</text>
+    </a>
+  </g>
+  <g data-md-element="58fadcc8-5d23-48ab-8839-5a20283cb7cd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_polder">
+      <title>Polder</title>
+      <rect x="167" y="2148.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="2149" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="2149.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="2165.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="279.23" y="2186.5" font-size="18" font-weight="500" fill="#ffffff" textLength="55.52" lengthAdjust="spacingAndGlyphs">Polder</text>
+    </a>
+  </g>
+  <g data-md-element="b07f4cdc-135d-4b88-9803-5b0c250dfad3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_landgoed">
+      <title>Landgoed</title>
+      <rect x="167" y="1971.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1972" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1972.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1988.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="263.95" y="2009.5" font-size="18" font-weight="500" fill="#ffffff" textLength="86.09" lengthAdjust="spacingAndGlyphs">Landgoed</text>
+    </a>
+  </g>
+  <g data-md-element="106a33de-4805-457c-8525-e20aa09b5f0a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_heidegebied">
+      <title>Heidegebied</title>
+      <rect x="167" y="1794.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1795" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1795.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1811.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="252.34" y="1832.5" font-size="18" font-weight="500" fill="#ffffff" textLength="109.31" lengthAdjust="spacingAndGlyphs">Heidegebied</text>
+    </a>
+  </g>
+  <g data-md-element="9ad72b6f-bdef-4ef9-90e6-746adae63fdb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_eiland">
+      <title>Eiland</title>
+      <rect x="167" y="1617.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1618" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1618.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1634.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="280.94" y="1655.5" font-size="18" font-weight="500" fill="#ffffff" textLength="52.11" lengthAdjust="spacingAndGlyphs">Eiland</text>
+    </a>
+  </g>
+  <g data-md-element="9faf7f1e-7291-482b-8c05-a008dca56f89">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_duingebied">
+      <title>Duingebied</title>
+      <rect x="167" y="1440.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1441" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1441.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1457.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="257.86" y="1478.5" font-size="18" font-weight="500" fill="#ffffff" textLength="98.28" lengthAdjust="spacingAndGlyphs">Duingebied</text>
+    </a>
+  </g>
+  <g data-md-element="dea83f5b-5f0c-4ade-acce-97ff39315e0e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_cultuurlandschap">
+      <title>Cultuurlandschap</title>
+      <rect x="167" y="1263.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1264" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1264.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1280.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="230.58" y="1301.5" font-size="18" font-weight="500" fill="#ffffff" textLength="152.83" lengthAdjust="spacingAndGlyphs">Cultuurlandschap</text>
+    </a>
+  </g>
+  <g data-md-element="3b25858a-3ffc-4d36-a9af-e97db685e381">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_bosgebied">
+      <title>Bosgebied</title>
+      <rect x="167" y="1086.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="167.5" y="1087" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="168" y="1087.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="270.05" y="1103.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="261.25" y="1124.5" font-size="18" font-weight="500" fill="#ffffff" textLength="91.48" lengthAdjust="spacingAndGlyphs">Bosgebied</text>
+    </a>
+  </g>
+  <g data-md-element="7282d8f7-48ac-4ad2-954a-9467b04e1c68">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_terp">
+      <title>Terp</title>
+      <rect x="553" y="2122" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="2122.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="2123" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="2170" x2="832" y2="2170" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="2139" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="673.38" y="2160" font-size="18" font-weight="500" fill="#ffffff" textLength="39.25" lengthAdjust="spacingAndGlyphs">Terp</text>
+      <text x="562" y="2190.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="98a82fd3-be9a-4519-9948-2a1166eb9bda">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_terp_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="2209.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="2209.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="2209.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="4d7d66f8-5ba8-4531-be45-a453bf0dea39">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_steilrand">
+      <title>Steilrand</title>
+      <rect x="553" y="1945" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1945.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1946" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1993" x2="832" y2="1993" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1962" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="654.86" y="1983" font-size="18" font-weight="500" fill="#ffffff" textLength="76.28" lengthAdjust="spacingAndGlyphs">Steilrand</text>
+      <text x="562" y="2013.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="c3d0b91c-c0dc-4d09-9b10-ae5e847a7bfd">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_steilrand_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="2032.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="2032.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="2032.5" font-size="14" fill="#000000" textLength="96.91" lengthAdjust="spacingAndGlyphs">GM_LineString</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2b1db479-397d-4c24-9d24-83ddaed47485">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_holle_weg">
+      <title>HolleWeg</title>
+      <rect x="553" y="1768" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1768.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1769" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1816" x2="832" y2="1816" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1785" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="652.05" y="1806" font-size="18" font-weight="500" fill="#ffffff" textLength="81.89" lengthAdjust="spacingAndGlyphs">HolleWeg</text>
+      <text x="562" y="1836.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="655fea93-7a30-4c42-8f8f-99dab3f7470d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_holle_weg_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="1855.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="1855.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="1855.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="16752958-ea87-4087-95a3-a63302b4ee7b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_groeve">
+      <title>Groeve</title>
+      <rect x="553" y="1591" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1591.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1592" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1639" x2="832" y2="1639" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1608" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="662.13" y="1629" font-size="18" font-weight="500" fill="#ffffff" textLength="61.75" lengthAdjust="spacingAndGlyphs">Groeve</text>
+      <text x="562" y="1659.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="c0198612-a65d-4203-9e53-2740fe88b0c9">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_groeve_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="1678.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="1678.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="1678.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="15ca0f03-6229-4638-acd1-c269bafc7dd8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_grafheuvel">
+      <title>Grafheuvel</title>
+      <rect x="553" y="1414" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1414.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1415" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1462" x2="832" y2="1462" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1431" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="645.63" y="1452" font-size="18" font-weight="500" fill="#ffffff" textLength="94.73" lengthAdjust="spacingAndGlyphs">Grafheuvel</text>
+      <text x="562" y="1482.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="8f0db124-9e22-4e90-90ce-78046528133b">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_grafheuvel_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="1501.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="1501.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="1501.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="c782ec12-d588-48de-8932-ded1160c402a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_dal">
+      <title>Dal</title>
+      <rect x="553" y="1237" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1237.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1238" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1285" x2="832" y2="1285" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1254" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="679.13" y="1275" font-size="18" font-weight="500" fill="#ffffff" textLength="27.75" lengthAdjust="spacingAndGlyphs">Dal</text>
+      <text x="562" y="1305.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="7576d45c-c77a-48bc-ba3f-db6b2b255bd9">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_dal_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="1324.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="1324.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="1324.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="6d898a2d-69e0-4b20-946b-2cef9c458977">
+    <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_berg">
+      <title>Berg</title>
+      <rect x="553" y="1060" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="553.5" y="1060.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="554" y="1061" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="554" y1="1108" x2="832" y2="1108" stroke="#4f73cc" stroke-width="1"/>
+      <text x="656.05" y="1077" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="672.91" y="1098" font-size="18" font-weight="500" fill="#ffffff" textLength="40.17" lengthAdjust="spacingAndGlyphs">Berg</text>
+      <text x="562" y="1128.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="76b71232-37f7-4b10-95f2-686e2a32ce2a">
+      <a href="#informatiemodel_imibro_conceptueel_domein_geografische_ruimten_objecttype_berg_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="562" y="1147.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="630.98" y="1147.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="639.45" y="1147.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="526d67b6-eab8-4cbc-9272-e7a10be4512d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_keuze_datatype__vlak_of_multivlak">
+      <title>VlakOfMultivlak</title>
+      <rect x="1712.25" y="20" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="1712.75" y="20.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1713.25" y="21" width="278" height="63.5" fill="#66718b"/>
+      <line x1="1713.25" y1="84" x2="1991.25" y2="84" stroke="#66718b" stroke-width="1"/>
+      <text x="1828.53" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="47.44" lengthAdjust="spacingAndGlyphs">«Keuze»</text>
+      <text x="1784.16" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="136.17" lengthAdjust="spacingAndGlyphs">VlakOfMultivlak</text>
+      <text x="1820.59" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="1721.25" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="63" lengthAdjust="spacingAndGlyphs">«Datatype»</text>
+    </a>
+    <g data-md-element="26d5ef36-40af-462b-b754-7ec785be44e3">
+      <title>GM_MultiSurface</title>
+      <text x="1721.25" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="117.73" lengthAdjust="spacingAndGlyphs">GM_MultiSurface</text>
+    </g>
+    <g data-md-element="8467112e-d4f6-497b-b0ff-8a3b0849d14d">
+      <title>GM_Surface</title>
+      <text x="1721.25" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="83.3" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1034 1223" width="1034" height="1223" role="group" aria-label="Overzicht groen" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1034" height="1223" fill="#ffffff"/>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+    <path d="M220.25 203L220.25 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M456.25 203L456.25 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="62181aea-2030-4264-ac24-ac49bf458f31">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M282.25 628L282.25 523" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="e6b9558e-34d7-4e9d-b9c8-3254f5fb1bed">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨Begroeiing⁩)</title>
+    <path d="M422.25 628L 422.25,608Q 422.25,603 427.25,603L 632.25,603Q 637.25,603 637.25,598L637.25 487" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="837850c3-e035-4da1-a879-a0f835a72a43">
+    <title>⁨«Generalisatie»⁩ (⁨Struiken⁩ → ⁨Begroeiing⁩)</title>
+    <path d="M160.25 782L 160.25,762Q 160.25,757 165.25,757L 347.25,757Q 352.25,757 352.25,752L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="af18486f-6a67-4aee-a8ae-a164856fa327">
+    <title>⁨Houtsingel⁩ → ⁨Begroeiing⁩</title>
+    <path d="M544.25 782L 544.25,762Q 544.25,757 539.25,757L 357.25,757Q 352.25,757 352.25,752L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="7ac7ff91-e3d4-4373-97a1-26af1ea6590b">
+    <title>⁨GrasEnKruidachtigen⁩ → ⁨Begroeiing⁩</title>
+    <path d="M544.25 1030L 544.25,1010Q 544.25,1005 539.25,1005L 357.25,1005Q 352.25,1005 352.25,1000L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="2d586e88-dfc8-4c31-b47a-06d37fdf9395">
+    <title>⁨Rietland⁩ → ⁨Begroeiing⁩</title>
+    <path d="M544.25 1154L 544.25,1134Q 544.25,1129 539.25,1129L 357.25,1129Q 352.25,1129 352.25,1124L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="1630aa41-516e-48a0-b114-1849b7ee62aa">
+    <title>⁨Moeras⁩ → ⁨Begroeiing⁩</title>
+    <path d="M544.25 906L 544.25,886Q 544.25,881 539.25,881L 357.25,881Q 352.25,881 352.25,876L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="25ae1cde-ff44-42eb-90fb-903cd17b6e6e">
+    <title>⁨Bos⁩ → ⁨Begroeiing⁩</title>
+    <path d="M160.25 1030L 160.25,1010Q 160.25,1005 165.25,1005L 347.25,1005Q 352.25,1005 352.25,1000L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="b12eaee1-d88e-42a7-a8fb-ee2d23421362">
+    <title>⁨FruitOfKweekbomen⁩ → ⁨Begroeiing⁩</title>
+    <path d="M874.25 1030L 874.25,1010Q 874.25,1005 869.25,1005L 357.25,1005Q 352.25,1005 352.25,1000L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="09ebc86d-639f-4d96-9837-0b6286f4e734">
+    <title>⁨Boom⁩ → ⁨Begroeiing⁩</title>
+    <path d="M160.25 1154L 160.25,1134Q 160.25,1129 165.25,1129L 347.25,1129Q 352.25,1129 352.25,1124L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="4521c03e-1fc2-4c44-a064-6a1ca909a4b8">
+    <title>⁨Haag⁩ → ⁨Begroeiing⁩</title>
+    <path d="M160.25 906L 160.25,886Q 160.25,881 165.25,881L 347.25,881Q 352.25,881 352.25,876L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="b9014286-661f-499b-a046-263bb14e2906">
+    <title>⁨Heide⁩ → ⁨Begroeiing⁩</title>
+    <path d="M874.25 906L 874.25,886Q 874.25,881 869.25,881L 357.25,881Q 352.25,881 352.25,876L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="fba178f8-224c-4593-a981-af665ef5ec48">
+    <title>⁨Bouwland⁩ → ⁨Begroeiing⁩</title>
+    <path d="M874.25 782L 874.25,762Q 874.25,757 869.25,757L 357.25,757Q 352.25,757 352.25,752L352.25 677" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+    <path d="M212.25 385L212.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M414.25 385L414.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="6f727afc-2381-41ee-86ee-7016cf7c21a7">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M637.25 422L637.25 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-06402ccd-aaf0-4400-b57c-4ff36b7684f4-triangle-hollow)"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="178.75" y="133.75" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="180.75" y="147.85" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="414.5" y="133.75" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="416.5" y="147.85" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="62181aea-2030-4264-ac24-ac49bf458f31">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="240.5" y="560.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="242.5" y="574.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="e6b9558e-34d7-4e9d-b9c8-3254f5fb1bed">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨Begroeiing⁩)</title>
+    <g>
+      <rect x="596" y="560.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="598" y="574.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="837850c3-e035-4da1-a879-a0f835a72a43">
+    <title>⁨«Generalisatie»⁩ (⁨Struiken⁩ → ⁨Begroeiing⁩)</title>
+    <g>
+      <rect x="310.5" y="714.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="312.5" y="728.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+    <g>
+      <rect x="170.5" y="317.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="172.5" y="331.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="372.5" y="316.25" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="374.5" y="330.35" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="6f727afc-2381-41ee-86ee-7016cf7c21a7">
+    <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="596" y="317.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="598" y="331.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="7d98d80f-e4aa-444b-82e4-141bcb8dde27">
+    <title>Begroeiing</title>
+    <rect x="212" y="628" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="212.5" y="628.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="213" y="629" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="315.05" y="645.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="305.68" y="666.75" font-size="18" font-weight="500" fill="#ffffff" textLength="92.63" lengthAdjust="spacingAndGlyphs">Begroeiing</text>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <title>ReeelObject</title>
+    <rect x="142" y="385" width="280" height="138" rx="2" fill="#f5f7fd"/>
+    <rect x="142.5" y="385.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="143" y="386" width="278" height="63.5" fill="#66718b"/>
+    <line x1="143" y1="449" x2="421" y2="449" stroke="#66718b" stroke-width="1"/>
+    <text x="245.05" y="402.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="229.9" y="423.75" font-size="18" font-weight="500" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="250.34" y="441" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    <text x="151" y="470" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <title>status</title>
+      <text x="151" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="41.93" lengthAdjust="spacingAndGlyphs">status</text>
+      <text x="192.93" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="201.4" y="488.5" font-size="14" fill="#000000" textLength="121.83" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <title>geometrie</title>
+      <text x="151" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="219.98" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="228.45" y="508.5" font-size="14" fill="#000000" textLength="72.33" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+      <text x="304.78" y="508.5" font-size="14" fill="#000000" textLength="30.98" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+    </g>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <title>Object</title>
+    <rect x="72" y="202.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+    <rect x="72.5" y="203" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="73" y="203.5" width="278" height="62.5" fill="#66718b"/>
+    <text x="175.05" y="220" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="183.72" y="241.25" font-size="18" font-weight="500" fill="#ffffff" textLength="56.55" lengthAdjust="spacingAndGlyphs">Object</text>
+    <text x="180.34" y="258.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+  </g>
+  <g data-md-element="4936b66d-48a7-43ce-8ec7-6e5d138e0c1b">
+    <title>Begroeiing</title>
+    <rect x="480.5" y="421.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="481" y="422" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="481.5" y="422.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="600.55" y="439" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="591.18" y="460.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="92.63" lengthAdjust="spacingAndGlyphs">Begroeiing</text>
+    <text x="493.57" y="477.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <title>ReeelObject</title>
+    <rect x="402" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="402.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="403" y="203.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="522.05" y="220" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="506.9" y="241.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="415.07" y="258.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <title>GeoObject</title>
+    <rect x="150" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="150.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="151" y="21" width="312" height="62.5" fill="#00826b"/>
+    <text x="270.05" y="37.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="261.28" y="58.75" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.43" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+    <text x="163.07" y="76" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="c62a4f95-6426-44c6-b84e-c62ba94950bd">
+    <title>Boom</title>
+    <rect x="20" y="1154" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="1154.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="21" y="1155" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="123.05" y="1171.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="135.23" y="1192.75" font-size="18" font-weight="500" fill="#ffffff" textLength="49.53" lengthAdjust="spacingAndGlyphs">Boom</text>
+  </g>
+  <g data-md-element="459f8d5d-c980-4591-8813-b6f735db1151">
+    <title>Rietland</title>
+    <rect x="404" y="1154" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="404.5" y="1154.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="405" y="1155" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="507.05" y="1171.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="509.18" y="1192.75" font-size="18" font-weight="500" fill="#ffffff" textLength="69.63" lengthAdjust="spacingAndGlyphs">Rietland</text>
+  </g>
+  <g data-md-element="72491afe-0056-4a7b-b7fc-c6950e9ce507">
+    <title>FruitOfKweekbomen</title>
+    <rect x="734" y="1030" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="734.5" y="1030.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="735" y="1031" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="837.05" y="1047.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="786.15" y="1068.75" font-size="18" font-weight="500" fill="#ffffff" textLength="175.7" lengthAdjust="spacingAndGlyphs">FruitOfKweekbomen</text>
+  </g>
+  <g data-md-element="6adb8ab1-3e93-43d1-a054-797ac297a334">
+    <title>Bos</title>
+    <rect x="20" y="1030" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="1030.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="21" y="1031" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="123.05" y="1047.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="143.8" y="1068.75" font-size="18" font-weight="500" fill="#ffffff" textLength="32.38" lengthAdjust="spacingAndGlyphs">Bos</text>
+  </g>
+  <g data-md-element="7337524b-6734-424f-8785-584c8cf13948">
+    <title>GrasEnKruidachtigen</title>
+    <rect x="404" y="1030" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="404.5" y="1030.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="405" y="1031" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="507.05" y="1047.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="452.78" y="1068.75" font-size="18" font-weight="500" fill="#ffffff" textLength="182.43" lengthAdjust="spacingAndGlyphs">GrasEnKruidachtigen</text>
+  </g>
+  <g data-md-element="daee9edd-e2da-44f1-bf10-f30574771a81">
+    <title>Heide</title>
+    <rect x="734" y="906" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="734.5" y="906.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="735" y="907" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="837.05" y="923.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="848.9" y="944.75" font-size="18" font-weight="500" fill="#ffffff" textLength="50.2" lengthAdjust="spacingAndGlyphs">Heide</text>
+  </g>
+  <g data-md-element="64a4f701-0595-4a26-8057-ebd9413414c1">
+    <title>Haag</title>
+    <rect x="20" y="906" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="906.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="21" y="907" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="123.05" y="923.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="137.5" y="944.75" font-size="18" font-weight="500" fill="#ffffff" textLength="44.98" lengthAdjust="spacingAndGlyphs">Haag</text>
+  </g>
+  <g data-md-element="de380902-d282-449f-ae22-b117aa3f68c3">
+    <title>Moeras</title>
+    <rect x="404" y="906" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="404.5" y="906.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="405" y="907" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="507.05" y="923.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="511.66" y="944.75" font-size="18" font-weight="500" fill="#ffffff" textLength="64.67" lengthAdjust="spacingAndGlyphs">Moeras</text>
+  </g>
+  <g data-md-element="c1ce2e9e-2b94-40dc-99c8-4bb0ade9681e">
+    <title>Struiken</title>
+    <rect x="20" y="782" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="782.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="21" y="783" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="123.05" y="799.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="124.41" y="820.75" font-size="18" font-weight="500" fill="#ffffff" textLength="71.17" lengthAdjust="spacingAndGlyphs">Struiken</text>
+  </g>
+  <g data-md-element="a4bab531-c2ff-41eb-aab2-e45185bd8905">
+    <title>Houtsingel</title>
+    <rect x="404" y="782" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="404.5" y="782.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="405" y="783" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="507.05" y="799.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="497.8" y="820.75" font-size="18" font-weight="500" fill="#ffffff" textLength="92.38" lengthAdjust="spacingAndGlyphs">Houtsingel</text>
+  </g>
+  <g data-md-element="117a9004-31f6-432b-b762-8550c80f6a49">
+    <title>Bouwland</title>
+    <rect x="734" y="782" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="734.5" y="782.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="735" y="783" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="837.05" y="799.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="831.41" y="820.75" font-size="18" font-weight="500" fill="#ffffff" textLength="85.15" lengthAdjust="spacingAndGlyphs">Bouwland</text>
+  </g>
+</svg>

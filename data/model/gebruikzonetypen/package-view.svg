@@ -1,0 +1,1828 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5643 2926" width="5643" height="2926" role="group" aria-label="Package View (Gebruikzonetypen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="5643" height="2926" fill="#ffffff"/>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M2222 373L2222 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+    <path d="M2222 373L2222 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <path d="M2341 203L2341 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+    <path d="M2341 203L2341 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="d4d07830-bddc-4a2a-8eda-5e04f86763da">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_agrarisch_bedrijf_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨AgrarischBedrijf⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M5097 1091L 5097,959Q 5097,954 5092,954L 2515,954Q 2510,954 2510,949L2510 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M5097 1091L 5097,959Q 5097,954 5092,954L 2515,954Q 2510,954 2510,949L2510 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="951f0d98-15f4-4ab0-bf86-aac8bba0e94c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_veehouderij_generalisatie_agrarisch_bedrijf">
+      <title>⁨«Generalisatie»⁩ (⁨Veehouderij⁩ → ⁨AgrarischBedrijf⁩)</title>
+      <path d="M4905 1493L 4905,1473Q 4905,1468 4910,1468L 5092,1468Q 5097,1468 5097,1463L5097 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4905 1493L 4905,1473Q 4905,1468 4910,1468L 5092,1468Q 5097,1468 5097,1463L5097 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d13a2451-36c9-4e48-947c-7b47d192a828">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_viskwekerij_generalisatie_agrarisch_bedrijf">
+      <title>⁨Viskwekerij⁩ → ⁨AgrarischBedrijf⁩</title>
+      <path d="M4905 1617L 4905,1597Q 4905,1592 4910,1592L 5092,1592Q 5097,1592 5097,1587L5097 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4905 1617L 4905,1597Q 4905,1592 4910,1592L 5092,1592Q 5097,1592 5097,1587L5097 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e9b631c4-7674-4964-825f-af0c01505188">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_akkerbouw_generalisatie_agrarisch_bedrijf">
+      <title>⁨Akkerbouw⁩ → ⁨AgrarischBedrijf⁩</title>
+      <path d="M4905 1245L 4905,1225Q 4905,1220 4910,1220L 5092,1220Q 5097,1220 5097,1215L5097 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4905 1245L 4905,1225Q 4905,1220 4910,1220L 5092,1220Q 5097,1220 5097,1215L5097 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0ebc63cf-526a-441a-b679-00afbca04393">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tuinbouw_generalisatie_agrarisch_bedrijf">
+      <title>⁨Tuinbouw⁩ → ⁨AgrarischBedrijf⁩</title>
+      <path d="M4905 1369L 4905,1349Q 4905,1344 4910,1344L 5092,1344Q 5097,1344 5097,1339L5097 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4905 1369L 4905,1349Q 4905,1344 4910,1344L 5092,1344Q 5097,1344 5097,1339L5097 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0d81eabe-9614-49e0-85d6-fa4d61c18f9d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bijeenkomsten_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Bijeenkomsten⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M2203 1091L 2203,1071Q 2203,1066 2208,1066L 2390,1066Q 2395,1066 2395,1061L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1091L 2203,1071Q 2203,1066 2208,1066L 2390,1066Q 2395,1066 2395,1061L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="dce21c83-7327-4110-9e91-c8d32492c051">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_cellen_generalisatie_gebruikzone">
+      <title>⁨Cellen⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1245L 2203,1225Q 2203,1220 2208,1220L 2390,1220Q 2395,1220 2395,1215L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1245L 2203,1225Q 2203,1220 2208,1220L 2390,1220Q 2395,1220 2395,1215L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="736cb0f8-c1ca-4581-bec7-9b4544d9dec3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_detailhandel_generalisatie_gebruikzone">
+      <title>⁨Detailhandel⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1369L 2203,1349Q 2203,1344 2208,1344L 2390,1344Q 2395,1344 2395,1339L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1369L 2203,1349Q 2203,1344 2208,1344L 2390,1344Q 2395,1344 2395,1339L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="db8e6fed-2f79-4c0d-bce7-a9445f4996b7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_dienstverlening_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Dienstverlening⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M1486 1091L 1486,1009Q 1486,1004 1491,1004L 2339,1004Q 2344,1004 2344,999L2344 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1486 1091L 1486,1009Q 1486,1004 1491,1004L 2339,1004Q 2344,1004 2344,999L2344 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="88f2a5a3-65c9-45f9-aa7f-407cd1da5588">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_buurtgebouw_generalisatie_dienstverlening">
+      <title>⁨«Generalisatie»⁩ (⁨Buurtgebouw⁩ → ⁨Dienstverlening⁩)</title>
+      <path d="M1294 1369L 1294,1349Q 1294,1344 1299,1344L 1481,1344Q 1486,1344 1486,1339L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1369L 1294,1349Q 1294,1344 1299,1344L 1481,1344Q 1486,1344 1486,1339L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8cf6eeb6-bded-4f24-b046-52e2bf566e3a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bibliotheek_generalisatie_dienstverlening">
+      <title>⁨Bibliotheek⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1245L 1294,1225Q 1294,1220 1299,1220L 1481,1220Q 1486,1220 1486,1215L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1245L 1294,1225Q 1294,1220 1299,1220L 1481,1220Q 1486,1220 1486,1215L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9cca7fd2-ac43-4ca5-8af6-2730005a5b05">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_politiebureau_generalisatie_dienstverlening">
+      <title>⁨Politiebureau⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1989L 1294,1969Q 1294,1964 1299,1964L 1481,1964Q 1486,1964 1486,1959L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1989L 1294,1969Q 1294,1964 1299,1964L 1481,1964Q 1486,1964 1486,1959L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="aabd9c27-19ab-4be8-a40e-6db81a777c52">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_gemeentekantoor_generalisatie_dienstverlening">
+      <title>⁨Gemeentekantoor⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1617L 1294,1597Q 1294,1592 1299,1592L 1481,1592Q 1486,1592 1486,1587L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1617L 1294,1597Q 1294,1592 1299,1592L 1481,1592Q 1486,1592 1486,1587L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b7e28e03-4af4-4cf5-8ccc-987d60c99939">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_wasstraat_generalisatie_dienstverlening">
+      <title>⁨Wasstraat⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 2485L 1294,2465Q 1294,2460 1299,2460L 1481,2460Q 1486,2460 1486,2455L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 2485L 1294,2465Q 1294,2460 1299,2460L 1481,2460Q 1486,2460 1486,2455L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f94a97ea-9369-4028-9168-d1888a53a8e1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_crematorium_generalisatie_dienstverlening">
+      <title>⁨Crematorium⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1493L 1294,1473Q 1294,1468 1299,1468L 1481,1468Q 1486,1468 1486,1463L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1493L 1294,1473Q 1294,1468 1299,1468L 1481,1468Q 1486,1468 1486,1463L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="15b65aad-9344-42fc-b810-cdddab514f30">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_laboratorium_generalisatie_dienstverlening">
+      <title>⁨Laboratorium⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1741L 1294,1721Q 1294,1716 1299,1716L 1481,1716Q 1486,1716 1486,1711L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1741L 1294,1721Q 1294,1716 1299,1716L 1481,1716Q 1486,1716 1486,1711L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="48ed0b29-91d1-40d3-8316-599a465d6f90">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tol_generalisatie_dienstverlening">
+      <title>⁨Tol⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 2237L 1294,2217Q 1294,2212 1299,2212L 1481,2212Q 1486,2212 1486,2207L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 2237L 1294,2217Q 1294,2212 1299,2212L 1481,2212Q 1486,2212 1486,2207L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="67e336a4-ec29-43f3-a43b-9f31c17ea905">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_rechtbank_generalisatie_dienstverlening">
+      <title>⁨Rechtbank⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 2113L 1294,2093Q 1294,2088 1299,2088L 1481,2088Q 1486,2088 1486,2083L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 2113L 1294,2093Q 1294,2088 1299,2088L 1481,2088Q 1486,2088 1486,2083L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="690f3552-e5e5-47b4-be3d-c83d23a5bd19">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_paleis_generalisatie_dienstverlening">
+      <title>⁨Paleis⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 1865L 1294,1845Q 1294,1840 1299,1840L 1481,1840Q 1486,1840 1486,1835L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 1865L 1294,1845Q 1294,1840 1299,1840L 1481,1840Q 1486,1840 1486,1835L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="75927de2-ee5c-48c0-a6f8-4b36cfbebea6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_verkeerstoren_generalisatie_dienstverlening">
+      <title>⁨Verkeerstoren⁩ → ⁨Dienstverlening⁩</title>
+      <path d="M1294 2361L 1294,2341Q 1294,2336 1299,2336L 1481,2336Q 1486,2336 1486,2331L1486 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1294 2361L 1294,2341Q 1294,2336 1299,2336L 1481,2336Q 1486,2336 1486,2331L1486 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fd84e5f9-cd5b-4233-bb20-703574e3c3b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_energievoorziening_generalisatie_gebruikzone">
+      <title>⁨Energievoorziening⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1493L 2203,1473Q 2203,1468 2208,1468L 2390,1468Q 2395,1468 2395,1463L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1493L 2203,1473Q 2203,1468 2208,1468L 2390,1468Q 2395,1468 2395,1463L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="16e14a89-25f1-449a-91b4-76500ec7453d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_groothandel_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Groothandel⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M3167 1091L 3167,1009Q 3167,1004 3162,1004L 2433,1004Q 2428,1004 2428,999L2428 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3167 1091L 3167,1009Q 3167,1004 3162,1004L 2433,1004Q 2428,1004 2428,999L2428 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e8725b0a-1753-4b19-996c-468f642e6fc1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_grossier_generalisatie_groothandel">
+      <title>⁨«Generalisatie»⁩ (⁨Grossier⁩ → ⁨Groothandel⁩)</title>
+      <path d="M2975 1245L 2975,1225Q 2975,1220 2980,1220L 3162,1220Q 3167,1220 3167,1215L3167 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2975 1245L 2975,1225Q 2975,1220 2980,1220L 3162,1220Q 3167,1220 3167,1215L3167 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="249246c0-5f51-4bdc-b394-bb11659d57d8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_veiling_generalisatie_groothandel">
+      <title>⁨Veiling⁩ → ⁨Groothandel⁩</title>
+      <path d="M2975 1369L 2975,1349Q 2975,1344 2980,1344L 3162,1344Q 3167,1344 3167,1339L3167 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2975 1369L 2975,1349Q 2975,1344 2980,1344L 3162,1344Q 3167,1344 3167,1339L3167 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="50af59e1-1bc6-4d51-8bb5-09e2fb742c6a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_horeca_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Horeca⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M4325 1091L 4325,979Q 4325,974 4320,974L 2482,974Q 2477,974 2477,969L2477 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4325 1091L 4325,979Q 4325,974 4320,974L 2482,974Q 2477,974 2477,969L2477 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="136c5b1a-b9ce-45ea-bf8e-7c4a02ee3019">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_strandpaviljoen_generalisatie_horeca">
+      <title>⁨«Generalisatie»⁩ (⁨Strandpaviljoen⁩ → ⁨Horeca⁩)</title>
+      <path d="M4133 1369L 4133,1349Q 4133,1344 4138,1344L 4320,1344Q 4325,1344 4325,1339L4325 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4133 1369L 4133,1349Q 4133,1344 4138,1344L 4320,1344Q 4325,1344 4325,1339L4325 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4505fa4a-8239-4bbf-99a8-b725bbb12068">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_hotel_generalisatie_horeca">
+      <title>⁨Hotel⁩ → ⁨Horeca⁩</title>
+      <path d="M4133 1245L 4133,1225Q 4133,1220 4138,1220L 4320,1220Q 4325,1220 4325,1215L4325 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4133 1245L 4133,1225Q 4133,1220 4138,1220L 4320,1220Q 4325,1220 4325,1215L4325 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="427709a1-8a7a-47f1-a127-80a2e6cc3288">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_industrie_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Industrie⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M160 1091L 160,979Q 160,974 165,974L 2263,974Q 2268,974 2268,969L2268 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M160 1091L 160,979Q 160,974 165,974L 2263,974Q 2268,974 2268,969L2268 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fbea4011-7f0d-45dd-b93c-5dfde2eb05ca">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_werf_generalisatie_industrie">
+      <title>⁨«Generalisatie»⁩ (⁨Werf⁩ → ⁨Industrie⁩)</title>
+      <path d="M160 1245L160 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M160 1245L160 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="dd385a91-bc34-4608-8c1d-95f309f20f8c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_kantoor_generalisatie_gebruikzone">
+      <title>⁨Kantoor⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1617L 2203,1597Q 2203,1592 2208,1592L 2390,1592Q 2395,1592 2395,1587L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1617L 2203,1597Q 2203,1592 2208,1592L 2390,1592Q 2395,1592 2395,1587L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="be5dfa58-ad98-469b-b91c-dbbf652faae5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_kunst_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Kunst⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M3939 1091L 3939,989Q 3939,984 3934,984L 2466,984Q 2461,984 2461,979L2461 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3939 1091L 3939,989Q 3939,984 3934,984L 2466,984Q 2461,984 2461,979L2461 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8d0f430d-6939-4469-8d89-ae10a8a9ccfd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_podiumkunst_generalisatie_kunst">
+      <title>⁨«Generalisatie»⁩ (⁨Podiumkunst⁩ → ⁨Kunst⁩)</title>
+      <path d="M3747 1493L 3747,1473Q 3747,1468 3752,1468L 3934,1468Q 3939,1468 3939,1463L3939 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3747 1493L 3747,1473Q 3747,1468 3752,1468L 3934,1468Q 3939,1468 3939,1463L3939 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="309bb948-7695-4afd-b93c-1e1720c0d10a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_museum_generalisatie_kunst">
+      <title>⁨Museum⁩ → ⁨Kunst⁩</title>
+      <path d="M3747 1369L 3747,1349Q 3747,1344 3752,1344L 3934,1344Q 3939,1344 3939,1339L3939 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3747 1369L 3747,1349Q 3747,1344 3752,1344L 3934,1344Q 3939,1344 3939,1339L3939 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7fb9989b-dc66-4a95-bbf3-cb370186120d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bioscoop_generalisatie_kunst">
+      <title>⁨Bioscoop⁩ → ⁨Kunst⁩</title>
+      <path d="M3747 1245L 3747,1225Q 3747,1220 3752,1220L 3934,1220Q 3939,1220 3939,1215L3939 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3747 1245L 3747,1225Q 3747,1220 3752,1220L 3934,1220Q 3939,1220 3939,1215L3939 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="88d23c2f-79aa-4f9e-b03a-e4c4f37364a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_onderwijs_generalisatie_gebruikzone">
+      <title>⁨Onderwijs⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1741L 2203,1721Q 2203,1716 2208,1716L 2390,1716Q 2395,1716 2395,1711L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1741L 2203,1721Q 2203,1716 2208,1716L 2390,1716Q 2395,1716 2395,1711L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3a8d5dc3-d0ea-4696-a389-0e132c8c4a12">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_opslag_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Opslag⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M2781 1091L 2781,1019Q 2781,1014 2776,1014L 2416,1014Q 2411,1014 2411,1009L2411 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2781 1091L 2781,1019Q 2781,1014 2776,1014L 2416,1014Q 2411,1014 2411,1009L2411 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c81febf4-e1ba-43a4-9d5b-9be13fca9503">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_magazijn_generalisatie_opslag">
+      <title>⁨«Generalisatie»⁩ (⁨Magazijn⁩ → ⁨Opslag⁩)</title>
+      <path d="M2589 1493L 2589,1473Q 2589,1468 2594,1468L 2776,1468Q 2781,1468 2781,1463L2781 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2589 1493L 2589,1473Q 2589,1468 2594,1468L 2776,1468Q 2781,1468 2781,1463L2781 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d9d4472d-7bc3-4e95-87b3-997537b59a38">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_koelcel_generalisatie_opslag">
+      <title>⁨Koelcel⁩ → ⁨Opslag⁩</title>
+      <path d="M2589 1369L 2589,1349Q 2589,1344 2594,1344L 2776,1344Q 2781,1344 2781,1339L2781 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2589 1369L 2589,1349Q 2589,1344 2594,1344L 2776,1344Q 2781,1344 2781,1339L2781 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1c7e2df3-58c9-4d2f-8429-610c60e5b4ba">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_munitiedepot_generalisatie_opslag">
+      <title>⁨Munitiedepot⁩ → ⁨Opslag⁩</title>
+      <path d="M2589 1617L 2589,1597Q 2589,1592 2594,1592L 2776,1592Q 2781,1592 2781,1587L2781 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2589 1617L 2589,1597Q 2589,1592 2594,1592L 2776,1592Q 2781,1592 2781,1587L2781 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="34631de0-f29a-4188-9da6-af01af751272">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_distributiecentrum_generalisatie_opslag">
+      <title>⁨Distributiecentrum⁩ → ⁨Opslag⁩</title>
+      <path d="M2589 1245L 2589,1225Q 2589,1220 2594,1220L 2776,1220Q 2781,1220 2781,1215L2781 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2589 1245L 2589,1225Q 2589,1220 2594,1220L 2776,1220Q 2781,1220 2781,1215L2781 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="6ccd58a8-3f92-4596-b726-bc90cd5ceac4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_productverwerking_generalisatie_gebruikzone">
+      <title>⁨Productverwerking⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1865L 2203,1845Q 2203,1840 2208,1840L 2390,1840Q 2395,1840 2395,1835L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1865L 2203,1845Q 2203,1840 2208,1840L 2390,1840Q 2395,1840 2395,1835L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="74d26c4a-6d6a-47f8-81c6-b8be36c38974">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_recreatie_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Recreatie⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M490 1091L 490,989Q 490,984 495,984L 2288,984Q 2293,984 2293,979L2293 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M490 1091L 490,989Q 490,984 495,984L 2288,984Q 2293,984 2293,979L2293 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c511e9b2-88ea-4a76-a479-cc50cd715327">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_clubgebouw_generalisatie_recreatie">
+      <title>⁨«Generalisatie»⁩ (⁨Clubgebouw⁩ → ⁨Recreatie⁩)</title>
+      <path d="M490 1245L490 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M490 1245L490 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2bc713ff-ca64-4cb2-88e7-a86693692eb6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_religie_generalisatie_gebruikzone">
+      <title>⁨Religie⁩ → ⁨Gebruikzone⁩</title>
+      <path d="M2203 1989L 2203,1969Q 2203,1964 2208,1964L 2390,1964Q 2395,1964 2395,1959L2395 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2203 1989L 2203,1969Q 2203,1964 2208,1964L 2390,1964Q 2395,1964 2395,1959L2395 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="38e65834-8782-4a91-af55-f7df3034bfaa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_sport_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Sport⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M4711 1091L 4711,969Q 4711,964 4706,964L 2499,964Q 2494,964 2494,959L2494 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4711 1091L 4711,969Q 4711,964 4706,964L 2499,964Q 2494,964 2494,959L2494 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b50156d3-48ce-49cb-83d7-2bf1543132cb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_manege_generalisatie_sport">
+      <title>⁨«Generalisatie»⁩ (⁨Manege⁩ → ⁨Sport⁩)</title>
+      <path d="M4519 1245L 4519,1225Q 4519,1220 4524,1220L 4706,1220Q 4711,1220 4711,1215L4711 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4519 1245L 4519,1225Q 4519,1220 4524,1220L 4706,1220Q 4711,1220 4711,1215L4711 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c0258c8c-b29b-4bab-b5a8-7de9356ff249">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_zwembadzone_generalisatie_sport">
+      <title>⁨Zwembadzone⁩ → ⁨Sport⁩</title>
+      <path d="M4519 1369L 4519,1349Q 4519,1344 4524,1344L 4706,1344Q 4711,1344 4711,1339L4711 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M4519 1369L 4519,1349Q 4519,1344 4524,1344L 4706,1344Q 4711,1344 4711,1339L4711 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fd4baca4-06a2-43a0-998e-d80dfe0e05c9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_techniek_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Techniek⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M1872 1091L 1872,1019Q 1872,1014 1877,1014L 2365,1014Q 2370,1014 2370,1009L2370 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1872 1091L 1872,1019Q 1872,1014 1877,1014L 2365,1014Q 2370,1014 2370,1009L2370 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="86a5a634-b153-4cf7-bd55-39d23bebcd8d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_peilmeetstation_generalisatie_techniek">
+      <title>⁨«Generalisatie»⁩ (⁨Peilmeetstation⁩ → ⁨Techniek⁩)</title>
+      <path d="M1680 1617L 1680,1597Q 1680,1592 1685,1592L 1867,1592Q 1872,1592 1872,1587L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1617L 1680,1597Q 1680,1592 1685,1592L 1867,1592Q 1872,1592 1872,1587L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a2e6da7f-d958-4d15-8b0e-9844772f0f71">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_rioolgemaal_generalisatie_techniek">
+      <title>⁨Rioolgemaal⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1989L 1680,1969Q 1680,1964 1685,1964L 1867,1964Q 1872,1964 1872,1959L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1989L 1680,1969Q 1680,1964 1685,1964L 1867,1964Q 1872,1964 1872,1959L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a4914dbb-1b13-41bb-b8d2-0f27f87bd650">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_telecommunicatie_generalisatie_techniek">
+      <title>⁨Telecommunicatie⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 2113L 1680,2093Q 1680,2088 1685,2088L 1867,2088Q 1872,2088 1872,2083L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 2113L 1680,2093Q 1680,2088 1685,2088L 1867,2088Q 1872,2088 1872,2083L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cb413603-03b4-4cec-84ca-13dba82edb63">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_radarpost_generalisatie_techniek">
+      <title>⁨Radarpost⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1865L 1680,1845Q 1680,1840 1685,1840L 1867,1840Q 1872,1840 1872,1835L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1865L 1680,1845Q 1680,1840 1685,1840L 1867,1840Q 1872,1840 1872,1835L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d79babbc-5484-4abf-b4fa-ba67de9f38c5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_observatorium_generalisatie_techniek">
+      <title>⁨Observatorium⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1493L 1680,1473Q 1680,1468 1685,1468L 1867,1468Q 1872,1468 1872,1463L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1493L 1680,1473Q 1680,1468 1685,1468L 1867,1468Q 1872,1468 1872,1463L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e5a77e3e-c8d9-4786-9475-8e1b8f42d905">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_gasverdeelstation_generalisatie_techniek">
+      <title>⁨Gasverdeelstation⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1369L 1680,1349Q 1680,1344 1685,1344L 1867,1344Q 1872,1344 1872,1339L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1369L 1680,1349Q 1680,1344 1685,1344L 1867,1344Q 1872,1344 1872,1339L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="fa02f048-1285-496b-a50a-782d45acddf4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_transformatorstation_generalisatie_techniek">
+      <title>⁨Transformatorstation⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 2237L 1680,2217Q 1680,2212 1685,2212L 1867,2212Q 1872,2212 1872,2207L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 2237L 1680,2217Q 1680,2212 1685,2212L 1867,2212Q 1872,2212 1872,2207L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="23ca7922-f759-4e29-98d8-ba210a764784">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_pompstation_generalisatie_techniek">
+      <title>⁨Pompstation⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1741L 1680,1721Q 1680,1716 1685,1716L 1867,1716Q 1872,1716 1872,1711L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1741L 1680,1721Q 1680,1716 1685,1716L 1867,1716Q 1872,1716 1872,1711L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2dfd254b-f494-4969-abc5-4252d3641eb3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_brugwachtershuis_generalisatie_techniek">
+      <title>⁨Brugwachtershuis⁩ → ⁨Techniek⁩</title>
+      <path d="M1680 1245L 1680,1225Q 1680,1220 1685,1220L 1867,1220Q 1872,1220 1872,1215L1872 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1680 1245L 1680,1225Q 1680,1220 1685,1220L 1867,1220Q 1872,1220 1872,1215L1872 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="42f87324-54f4-4fe6-b00b-07c5e102b59c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_voertuigen_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Voertuigen⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M3553 1091L 3553,999Q 3553,994 3548,994L 2449,994Q 2444,994 2444,989L2444 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3553 1091L 3553,999Q 3553,994 3548,994L 2449,994Q 2444,994 2444,989L2444 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b6323d72-f95f-44d5-962f-748375031946">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_station_generalisatie_voertuigen">
+      <title>⁨«Generalisatie»⁩ (⁨Station⁩ → ⁨Voertuigen⁩)</title>
+      <path d="M3361 1865L 3361,1845Q 3361,1840 3366,1840L 3548,1840Q 3553,1840 3553,1835L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1865L 3361,1845Q 3361,1840 3366,1840L 3548,1840Q 3553,1840 3553,1835L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="bec1359b-b684-4e34-9b6a-995dbc0c55f1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_metrostation_generalisatie_voertuigen">
+      <title>⁨Metrostation⁩ → ⁨Voertuigen⁩</title>
+      <path d="M3361 1493L 3361,1473Q 3361,1468 3366,1468L 3548,1468Q 3553,1468 3553,1463L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1493L 3361,1473Q 3361,1468 3366,1468L 3548,1468Q 3553,1468 3553,1463L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ddbe1ad1-be20-4749-a07c-c9d0eb7609f1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_parkeergaragezone_generalisatie_voertuigen">
+      <title>⁨Parkeergaragezone⁩ → ⁨Voertuigen⁩</title>
+      <path d="M3361 1617L 3361,1597Q 3361,1592 3366,1592L 3548,1592Q 3553,1592 3553,1587L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1617L 3361,1597Q 3361,1592 3366,1592L 3548,1592Q 3553,1592 3553,1587L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ecd27afa-fe8c-4c77-bbaa-69b2da82bcf8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_brandweerkazerne_generalisatie_voertuigen">
+      <title>⁨Brandweerkazerne⁩ → ⁨Voertuigen⁩</title>
+      <path d="M3361 1369L 3361,1349Q 3361,1344 3366,1344L 3548,1344Q 3553,1344 3553,1339L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1369L 3361,1349Q 3361,1344 3366,1344L 3548,1344Q 3553,1344 3553,1339L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2150a8d9-c093-4d90-a45d-68279ef1c154">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_remise_generalisatie_voertuigen">
+      <title>⁨Remise⁩ → ⁨Voertuigen⁩</title>
+      <path d="M3361 1741L 3361,1721Q 3361,1716 3366,1716L 3548,1716Q 3553,1716 3553,1711L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1741L 3361,1721Q 3361,1716 3366,1716L 3548,1716Q 3553,1716 3553,1711L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="455d21fc-7177-4b30-9ddf-dae412364e36">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_ambulancepost_generalisatie_voertuigen">
+      <title>⁨Ambulancepost⁩ → ⁨Voertuigen⁩</title>
+      <path d="M3361 1245L 3361,1225Q 3361,1220 3366,1220L 3548,1220Q 3553,1220 3553,1215L3553 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M3361 1245L 3361,1225Q 3361,1220 3366,1220L 3548,1220Q 3553,1220 3553,1215L3553 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="db5ba6d0-04f4-4978-a5dc-23bf82e0e8bc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_wonen_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Wonen⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M1100 1091L 1100,999Q 1100,994 1105,994L 2314,994Q 2319,994 2319,989L2319 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M1100 1091L 1100,999Q 1100,994 1105,994L 2314,994Q 2319,994 2319,989L2319 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="877dafe0-f558-4d8f-955f-23cdc5f6ee77">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_portiekflatwoning_generalisatie_wonen">
+      <title>⁨«Generalisatie»⁩ (⁨Portiekflatwoning⁩ → ⁨Wonen⁩)</title>
+      <path d="M865 2485L 865,2465Q 865,2460 870,2460L 1095,2460Q 1100,2460 1100,2455L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2485L 865,2465Q 865,2460 870,2460L 1095,2460Q 1100,2460 1100,2455L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8aee5243-2d7f-4a8b-8525-5c9100cbc65f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_portiekwoning_generalisatie_wonen">
+      <title>⁨Portiekwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2609L 865,2589Q 865,2584 870,2584L 1095,2584Q 1100,2584 1100,2579L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2609L 865,2589Q 865,2584 870,2584L 1095,2584Q 1100,2584 1100,2579L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ad018f60-7e1b-427c-bd83-1080c285fe18">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_maisonnette_generalisatie_wonen">
+      <title>⁨Maisonnette⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2237L 865,2217Q 865,2212 870,2212L 1095,2212Q 1100,2212 1100,2207L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2237L 865,2217Q 865,2212 870,2212L 1095,2212Q 1100,2212 1100,2207L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="bfaad694-9082-472d-826a-c14e7ae5380a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bovenwoning_generalisatie_wonen">
+      <title>⁨Bovenwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1493L 865,1473Q 865,1468 870,1468L 1095,1468Q 1100,1468 1100,1463L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1493L 865,1473Q 865,1468 870,1468L 1095,1468Q 1100,1468 1100,1463L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="bff82c50-8f43-4774-8ff6-5ef1e326f29a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_personeelshuisvesting_generalisatie_wonen">
+      <title>⁨Personeelshuisvesting⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2361L 865,2341Q 865,2336 870,2336L 1095,2336Q 1100,2336 1100,2331L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2361L 865,2341Q 865,2336 870,2336L 1095,2336Q 1100,2336 1100,2331L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c128580c-7bb1-4a8c-8486-323166348bb4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_geschakelde_twee_onder_een_kap_woning_generalisatie_wonen">
+      <title>⁨GeschakeldeTweeOnderEenKapWoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2113L 865,2093Q 865,2088 870,2088L 1095,2088Q 1100,2088 1100,2083L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2113L 865,2093Q 865,2088 870,2088L 1095,2088Q 1100,2088 1100,2083L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="caae97bc-0282-4e23-96f6-9d0bfe1957f3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_corridorflatwoning_generalisatie_wonen">
+      <title>⁨Corridorflatwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1617L 865,1597Q 865,1592 870,1592L 1095,1592Q 1100,1592 1100,1587L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1617L 865,1597Q 865,1592 870,1592L 1095,1592Q 1100,1592 1100,1587L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e9843bca-a26d-4b43-94ab-a1a3038b2c30">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_eindwoning_generalisatie_wonen">
+      <title>⁨Eindwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1741L 865,1721Q 865,1716 870,1716L 1095,1716Q 1100,1716 1100,1711L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1741L 865,1721Q 865,1716 870,1716L 1095,1716Q 1100,1716 1100,1711L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="04bcacaf-fb84-4582-9f27-6572de62aabf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_benedenwoning_generalisatie_wonen">
+      <title>⁨Benedenwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1369L 865,1349Q 865,1344 870,1344L 1095,1344Q 1100,1344 1100,1339L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1369L 865,1349Q 865,1344 870,1344L 1095,1344Q 1100,1344 1100,1339L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3db6b889-d3ad-4aae-9c48-17eba44c7fc6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_galerijflatwoning_generalisatie_wonen">
+      <title>⁨Galerijflatwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1865L 865,1845Q 865,1840 870,1840L 1095,1840Q 1100,1840 1100,1835L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1865L 865,1845Q 865,1840 870,1840L 1095,1840Q 1100,1840 1100,1835L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="476b78b8-3a58-4b1e-9959-1b1841e3c9cb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_twee_onder_een_kap_woning_generalisatie_wonen">
+      <title>⁨TweeOnderEenKapWoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1245L 865,1225Q 865,1220 870,1220L 1095,1220Q 1100,1220 1100,1215L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1245L 865,1225Q 865,1220 870,1220L 1095,1220Q 1100,1220 1100,1215L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="64b25466-7f76-4963-8776-c5a4c13dfa24">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_vrijstaande_woning_generalisatie_wonen">
+      <title>⁨VrijstaandeWoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2857L 865,2837Q 865,2832 870,2832L 1095,2832Q 1100,2832 1100,2827L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2857L 865,2837Q 865,2832 870,2832L 1095,2832Q 1100,2832 1100,2827L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="68d61879-6442-4c36-ad41-691c77755ba2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_geschakelde_woning_generalisatie_wonen">
+      <title>⁨GeschakeldeWoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 1989L 865,1969Q 865,1964 870,1964L 1095,1964Q 1100,1964 1100,1959L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 1989L 865,1969Q 865,1964 870,1964L 1095,1964Q 1100,1964 1100,1959L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="71e33a0b-79da-4955-b7d4-c871a7f4f7b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tussenwoning_generalisatie_wonen">
+      <title>⁨Tussenwoning⁩ → ⁨Wonen⁩</title>
+      <path d="M865 2733L 865,2713Q 865,2708 870,2708L 1095,2708Q 1100,2708 1100,2703L1100 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M865 2733L 865,2713Q 865,2708 870,2708L 1095,2708Q 1100,2708 1100,2703L1100 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c8133278-5212-477a-ba49-c99c1980eef8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_zorg_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Zorg⁩ → ⁨Gebruikzone⁩)</title>
+      <path d="M5483 1091L 5483,949Q 5483,944 5478,944L 2532,944Q 2527,944 2527,939L2527 904" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M5483 1091L 5483,949Q 5483,944 5478,944L 2532,944Q 2527,944 2527,939L2527 904" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M2569 373L2569 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2569 373L2569 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="833be394-cf43-483c-aa72-fb8cfdb758ee">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_institutioneel_huishouden_generalisatie_zorg">
+      <title>⁨«Generalisatie»⁩ (⁨InstitutioneelHuishouden⁩ → ⁨Zorg⁩)</title>
+      <path d="M5291 1245L 5291,1225Q 5291,1220 5296,1220L 5478,1220Q 5483,1220 5483,1215L5483 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M5291 1245L 5291,1225Q 5291,1220 5296,1220L 5478,1220Q 5483,1220 5483,1215L5483 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="468bdd25-a7ae-4058-bae0-12354e07e95d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_ziekenhuis_generalisatie_zorg">
+      <title>⁨Ziekenhuis⁩ → ⁨Zorg⁩</title>
+      <path d="M5291 1369L 5291,1349Q 5291,1344 5296,1344L 5478,1344Q 5483,1344 5483,1339L5483 1140" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M5291 1369L 5291,1349Q 5291,1344 5296,1344L 5478,1344Q 5483,1344 5483,1339L5483 1140" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d8d6ff68-300e-4b52-9306-a53ba2968242">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_gebruikzone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Gebruikzone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M2395 766L2395 661" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2395 766L2395 661" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M2273 543L2273 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2273 543L2273 438" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M2517 543L2517 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-bce43342-072f-4e69-92c2-32efa732e866-triangle-hollow)"/>
+      <path d="M2517 543L2517 438" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="2180" y="305" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="2182" y="318" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="2299.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="2301.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="d4d07830-bddc-4a2a-8eda-5e04f86763da">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_agrarisch_bedrijf_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨AgrarischBedrijf⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="5055.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="5057.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="951f0d98-15f4-4ab0-bf86-aac8bba0e94c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_veehouderij_generalisatie_agrarisch_bedrijf">
+      <title>⁨«Generalisatie»⁩ (⁨Veehouderij⁩ → ⁨AgrarischBedrijf⁩)</title>
+      <g>
+        <rect x="5055.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="5057.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0d81eabe-9614-49e0-85d6-fa4d61c18f9d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bijeenkomsten_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Bijeenkomsten⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="2353.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2355.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="db8e6fed-2f79-4c0d-bce7-a9445f4996b7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_dienstverlening_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Dienstverlening⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="1444.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1446.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="88f2a5a3-65c9-45f9-aa7f-407cd1da5588">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_buurtgebouw_generalisatie_dienstverlening">
+      <title>⁨«Generalisatie»⁩ (⁨Buurtgebouw⁩ → ⁨Dienstverlening⁩)</title>
+      <g>
+        <rect x="1444.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1446.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="16e14a89-25f1-449a-91b4-76500ec7453d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_groothandel_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Groothandel⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="3125.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3127.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e8725b0a-1753-4b19-996c-468f642e6fc1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_grossier_generalisatie_groothandel">
+      <title>⁨«Generalisatie»⁩ (⁨Grossier⁩ → ⁨Groothandel⁩)</title>
+      <g>
+        <rect x="3125.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3127.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="50af59e1-1bc6-4d51-8bb5-09e2fb742c6a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_horeca_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Horeca⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="4283.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="4285.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="136c5b1a-b9ce-45ea-bf8e-7c4a02ee3019">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_strandpaviljoen_generalisatie_horeca">
+      <title>⁨«Generalisatie»⁩ (⁨Strandpaviljoen⁩ → ⁨Horeca⁩)</title>
+      <g>
+        <rect x="4283.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="4285.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="427709a1-8a7a-47f1-a127-80a2e6cc3288">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_industrie_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Industrie⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="118.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="fbea4011-7f0d-45dd-b93c-5dfde2eb05ca">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_werf_generalisatie_industrie">
+      <title>⁨«Generalisatie»⁩ (⁨Werf⁩ → ⁨Industrie⁩)</title>
+      <g>
+        <rect x="118.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="be5dfa58-ad98-469b-b91c-dbbf652faae5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_kunst_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Kunst⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="3897.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3899.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8d0f430d-6939-4469-8d89-ae10a8a9ccfd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_podiumkunst_generalisatie_kunst">
+      <title>⁨«Generalisatie»⁩ (⁨Podiumkunst⁩ → ⁨Kunst⁩)</title>
+      <g>
+        <rect x="3897.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3899.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="3a8d5dc3-d0ea-4696-a389-0e132c8c4a12">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_opslag_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Opslag⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="2739.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2741.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c81febf4-e1ba-43a4-9d5b-9be13fca9503">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_magazijn_generalisatie_opslag">
+      <title>⁨«Generalisatie»⁩ (⁨Magazijn⁩ → ⁨Opslag⁩)</title>
+      <g>
+        <rect x="2739.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2741.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="74d26c4a-6d6a-47f8-81c6-b8be36c38974">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_recreatie_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Recreatie⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="448.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="450.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c511e9b2-88ea-4a76-a479-cc50cd715327">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_clubgebouw_generalisatie_recreatie">
+      <title>⁨«Generalisatie»⁩ (⁨Clubgebouw⁩ → ⁨Recreatie⁩)</title>
+      <g>
+        <rect x="448.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="450.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="38e65834-8782-4a91-af55-f7df3034bfaa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_sport_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Sport⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="4669.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="4671.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b50156d3-48ce-49cb-83d7-2bf1543132cb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_manege_generalisatie_sport">
+      <title>⁨«Generalisatie»⁩ (⁨Manege⁩ → ⁨Sport⁩)</title>
+      <g>
+        <rect x="4669.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="4671.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="fd4baca4-06a2-43a0-998e-d80dfe0e05c9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_techniek_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Techniek⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="1830.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1832.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="86a5a634-b153-4cf7-bd55-39d23bebcd8d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_peilmeetstation_generalisatie_techniek">
+      <title>⁨«Generalisatie»⁩ (⁨Peilmeetstation⁩ → ⁨Techniek⁩)</title>
+      <g>
+        <rect x="1830.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1832.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="42f87324-54f4-4fe6-b00b-07c5e102b59c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_voertuigen_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Voertuigen⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="3511.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3513.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b6323d72-f95f-44d5-962f-748375031946">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_station_generalisatie_voertuigen">
+      <title>⁨«Generalisatie»⁩ (⁨Station⁩ → ⁨Voertuigen⁩)</title>
+      <g>
+        <rect x="3511.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3513.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="db5ba6d0-04f4-4978-a5dc-23bf82e0e8bc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_wonen_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Wonen⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="1058.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1060.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="877dafe0-f558-4d8f-955f-23cdc5f6ee77">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_portiekflatwoning_generalisatie_wonen">
+      <title>⁨«Generalisatie»⁩ (⁨Portiekflatwoning⁩ → ⁨Wonen⁩)</title>
+      <g>
+        <rect x="1058.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1060.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c8133278-5212-477a-ba49-c99c1980eef8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_zorg_generalisatie_gebruikzone">
+      <title>⁨«Generalisatie»⁩ (⁨Zorg⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="5441.5" y="1023.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="5443.5" y="1036.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="2527" y="220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2529" y="233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="833be394-cf43-483c-aa72-fb8cfdb758ee">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_institutioneel_huishouden_generalisatie_zorg">
+      <title>⁨«Generalisatie»⁩ (⁨InstitutioneelHuishouden⁩ → ⁨Zorg⁩)</title>
+      <g>
+        <rect x="5441.5" y="1177.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="5443.5" y="1190.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="d8d6ff68-300e-4b52-9306-a53ba2968242">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_gebruikzone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Gebruikzone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="2353.5" y="698" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2355.5" y="711" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="2231.75" y="480" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2233.75" y="493" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="2475.25" y="480" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2477.25" y="493" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="20b44ba1-f1bd-4e66-96bc-6cb9255a8910">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_agrarisch_bedrijf">
+      <title>AgrarischBedrijf</title>
+      <rect x="4957" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4957.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4958" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="5060.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="5027.02" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="139.97" lengthAdjust="spacingAndGlyphs">AgrarischBedrijf</text>
+    </a>
+  </g>
+  <g data-md-element="e99f1479-ed8d-4d89-a89b-d26fcaebe83c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_dienstverlening">
+      <title>Dienstverlening</title>
+      <rect x="1346" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1346.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1347" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1449.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1418.3" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="135.39" lengthAdjust="spacingAndGlyphs">Dienstverlening</text>
+    </a>
+  </g>
+  <g data-md-element="1c627bfd-59d3-451a-8759-7cc04316e2b9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_groothandel">
+      <title>Groothandel</title>
+      <rect x="3027" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3027.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3028" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3130.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3113.95" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="106.08" lengthAdjust="spacingAndGlyphs">Groothandel</text>
+    </a>
+  </g>
+  <g data-md-element="0d52c796-e1a1-45f7-9a21-bc03f3ce52b0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_horeca">
+      <title>Horeca</title>
+      <rect x="4185" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4185.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4186" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4288.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4293.88" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="62.25" lengthAdjust="spacingAndGlyphs">Horeca</text>
+    </a>
+  </g>
+  <g data-md-element="2f34cd53-de01-416c-a00d-5995d7818df2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_industrie">
+      <title>Industrie</title>
+      <rect x="20" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="122.13" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="75.73" lengthAdjust="spacingAndGlyphs">Industrie</text>
+    </a>
+  </g>
+  <g data-md-element="752dd182-d132-475c-b21f-001053c9fd81">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_werf">
+      <title>Werf</title>
+      <rect x="20" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="139.09" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="41.81" lengthAdjust="spacingAndGlyphs">Werf</text>
+    </a>
+  </g>
+  <g data-md-element="5d0ae790-d363-4165-b261-04ea194cdefb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_kunst">
+      <title>Kunst</title>
+      <rect x="3799" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3799.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3800" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3902.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3914.38" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="49.25" lengthAdjust="spacingAndGlyphs">Kunst</text>
+    </a>
+  </g>
+  <g data-md-element="aebdb044-c5a6-410d-9962-ddfd717078b5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_opslag">
+      <title>Opslag</title>
+      <rect x="2641" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2641.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2642" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2744.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2750.73" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="60.53" lengthAdjust="spacingAndGlyphs">Opslag</text>
+    </a>
+  </g>
+  <g data-md-element="3ec828cc-1ac2-484f-a36e-e991d149d73e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_recreatie">
+      <title>Recreatie</title>
+      <rect x="350" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="449.39" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="81.2" lengthAdjust="spacingAndGlyphs">Recreatie</text>
+    </a>
+  </g>
+  <g data-md-element="0a3e4acd-02a0-499d-87ad-e02e94e40dfd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_clubgebouw">
+      <title>Clubgebouw</title>
+      <rect x="350" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="435.41" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="109.17" lengthAdjust="spacingAndGlyphs">Clubgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="070d1cff-71cc-403c-87fb-ce4a5160bd96">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_sport">
+      <title>Sport</title>
+      <rect x="4571" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4571.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4572" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4674.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4687.48" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="47.03" lengthAdjust="spacingAndGlyphs">Sport</text>
+    </a>
+  </g>
+  <g data-md-element="15959637-c508-456f-8b47-f0bceec4fc80">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_techniek">
+      <title>Techniek</title>
+      <rect x="1732" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1732.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1733" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1835.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1832.92" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="78.14" lengthAdjust="spacingAndGlyphs">Techniek</text>
+    </a>
+  </g>
+  <g data-md-element="fa490018-7900-47d6-a4da-d932985df431">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_voertuigen">
+      <title>Voertuigen</title>
+      <rect x="3413" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3413.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3414" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3516.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3505.72" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="94.55" lengthAdjust="spacingAndGlyphs">Voertuigen</text>
+    </a>
+  </g>
+  <g data-md-element="93a22fd2-8e6f-4d8f-90d4-f4bc03cbd83c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_wonen">
+      <title>Wonen</title>
+      <rect x="960" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="960.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="961" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1063.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1069.88" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="60.25" lengthAdjust="spacingAndGlyphs">Wonen</text>
+    </a>
+  </g>
+  <g data-md-element="51141874-ede9-422a-9ecd-c97b6a7334c6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_zorg">
+      <title>Zorg</title>
+      <rect x="5343" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="5343.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="5344" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="5446.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="5462.91" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="40.17" lengthAdjust="spacingAndGlyphs">Zorg</text>
+    </a>
+  </g>
+  <g data-md-element="7dc89991-6592-4ca2-9005-5c389200857e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_gebruikzone">
+      <title>Gebruikzone</title>
+      <rect x="2255" y="765.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="2255.5" y="766" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="2256" y="766.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="2256" y1="829.5" x2="2534" y2="829.5" stroke="#66718b" stroke-width="1"/>
+      <text x="2358.05" y="782.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2340.2" y="803.5" font-size="18" font-weight="500" fill="#ffffff" textLength="109.59" lengthAdjust="spacingAndGlyphs">Gebruikzone</text>
+      <text x="2345.78" y="821" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="98.44" lengthAdjust="spacingAndGlyphs">(from Gebouwen)</text>
+      <text x="2264" y="850" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="7ebcf0ff-94dd-4219-811f-9b4ae2941f6f">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="2264" y="869" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="2332.98" y="869" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="2341.45" y="869" font-size="14" fill="#000000" textLength="114.19" lengthAdjust="spacingAndGlyphs">GM_MultiSurface</text>
+      </a>
+    </g>
+    <g data-md-element="4b994f38-d6b8-4f95-85c8-5d1663a326a3">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_gebruiksoppervlakte">
+        <title>gebruiksoppervlakte</title>
+        <text x="2264" y="889" font-size="14" font-weight="600" fill="#000000" textLength="140.3" lengthAdjust="spacingAndGlyphs">gebruiksoppervlakte</text>
+        <text x="2404.3" y="889" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="2412.77" y="889" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="ce0b2b12-0d4b-42d7-9301-26d771e0620d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="2255" y="542.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="2255.5" y="543" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="2256" y="543.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="2256" y1="606.5" x2="2534" y2="606.5" stroke="#66718b" stroke-width="1"/>
+      <text x="2358.05" y="559.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2315.17" y="580.5" font-size="18" font-weight="500" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="2363.34" y="598" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="2264" y="627" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="77940a35-8917-41b3-97e8-b0b9a8420406">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_functionele_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="2264" y="646" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="2305.95" y="646" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="2314.42" y="646" font-size="14" fill="#000000" textLength="163.98" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2f345df0-6fd2-4c27-98fe-0f2ef1973f86">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="2064.5" y="372.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="2065" y="373" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="2065.5" y="373.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="2184.55" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2141.67" y="410.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="2077.61" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="2428.5" y="372.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="2429" y="373" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="2429.5" y="373.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="2531.55" y="389.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2540.22" y="410.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="2536.84" y="428" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="97538a53-b06e-4855-800d-f8995d40af17">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_virtuele_ruimte">
+      <title>VirtueleRuimte</title>
+      <rect x="2064.5" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="2065" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="2065.5" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="2184.55" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2158.13" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="126.73" lengthAdjust="spacingAndGlyphs">VirtueleRuimte</text>
+      <text x="2077.61" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="2333" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="2333.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="2334" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="2453.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2444.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="2346.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="bf68df19-5772-4f83-894c-30e331c42c06">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_religie">
+      <title>Religie</title>
+      <rect x="2063" y="1989" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1989.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1990" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="2006" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2174.33" y="2027" font-size="18" font-weight="500" fill="#ffffff" textLength="57.33" lengthAdjust="spacingAndGlyphs">Religie</text>
+    </a>
+  </g>
+  <g data-md-element="b28803c5-c9cb-4d23-bc4d-f6b31191e0bc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_productverwerking">
+      <title>Productverwerking</title>
+      <rect x="2063" y="1865" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1865.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1866" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1882" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2120.7" y="1903" font-size="18" font-weight="500" fill="#ffffff" textLength="164.59" lengthAdjust="spacingAndGlyphs">Productverwerking</text>
+    </a>
+  </g>
+  <g data-md-element="d6edb2ae-b30c-40cf-9666-735aaec19717">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_onderwijs">
+      <title>Onderwijs</title>
+      <rect x="2063" y="1741" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1741.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1742" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1758" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2159.42" y="1779" font-size="18" font-weight="500" fill="#ffffff" textLength="87.14" lengthAdjust="spacingAndGlyphs">Onderwijs</text>
+    </a>
+  </g>
+  <g data-md-element="f34c5e79-0463-442d-831f-10140e28d15c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_kantoor">
+      <title>Kantoor</title>
+      <rect x="2063" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2168.95" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="68.09" lengthAdjust="spacingAndGlyphs">Kantoor</text>
+    </a>
+  </g>
+  <g data-md-element="35cddbe2-b5d2-448b-a819-72746a18f6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_energievoorziening">
+      <title>Energievoorziening</title>
+      <rect x="2063" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2119.98" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="166.02" lengthAdjust="spacingAndGlyphs">Energievoorziening</text>
+    </a>
+  </g>
+  <g data-md-element="061ca3f9-4ce4-4d0e-bb51-b5fa00aabbc8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_detailhandel">
+      <title>Detailhandel</title>
+      <rect x="2063" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2149.41" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="107.19" lengthAdjust="spacingAndGlyphs">Detailhandel</text>
+    </a>
+  </g>
+  <g data-md-element="078998c7-fbc2-408c-aed4-1ce6355a7be0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_cellen">
+      <title>Cellen</title>
+      <rect x="2063" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2175.88" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="54.25" lengthAdjust="spacingAndGlyphs">Cellen</text>
+    </a>
+  </g>
+  <g data-md-element="b58c34c9-cb90-4709-a0ed-609d15f5d56c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bijeenkomsten">
+      <title>Bijeenkomsten</title>
+      <rect x="2063" y="1091" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2063.5" y="1091.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2064" y="1092" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2166.05" y="1108" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2139.78" y="1129" font-size="18" font-weight="500" fill="#ffffff" textLength="126.44" lengthAdjust="spacingAndGlyphs">Bijeenkomsten</text>
+    </a>
+  </g>
+  <g data-md-element="fa447565-ebed-47b8-a9f1-53bec4df130c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_ziekenhuis">
+      <title>Ziekenhuis</title>
+      <rect x="5151" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="5151.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="5152" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="5254.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="5244.2" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="93.59" lengthAdjust="spacingAndGlyphs">Ziekenhuis</text>
+    </a>
+  </g>
+  <g data-md-element="7cba5860-0fc5-40f0-856a-77610df18587">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_institutioneel_huishouden">
+      <title>InstitutioneelHuishouden</title>
+      <rect x="5151" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="5151.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="5152" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="5254.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="5183.69" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="214.61" lengthAdjust="spacingAndGlyphs">InstitutioneelHuishouden</text>
+    </a>
+  </g>
+  <g data-md-element="638990dd-eddc-449a-9747-bb5a9c86008a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_vrijstaande_woning">
+      <title>VrijstaandeWoning</title>
+      <rect x="724.5" y="2857" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2857.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2858" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2874" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="783.38" y="2895" font-size="18" font-weight="500" fill="#ffffff" textLength="162.23" lengthAdjust="spacingAndGlyphs">VrijstaandeWoning</text>
+    </a>
+  </g>
+  <g data-md-element="593eeb04-1f04-4f78-8671-8e6d4884c81b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tussenwoning">
+      <title>Tussenwoning</title>
+      <rect x="724.5" y="2733" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2733.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2734" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2750" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="802.05" y="2771" font-size="18" font-weight="500" fill="#ffffff" textLength="124.89" lengthAdjust="spacingAndGlyphs">Tussenwoning</text>
+    </a>
+  </g>
+  <g data-md-element="1ad2f9bc-8734-4edb-bee1-96839b08aa09">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_portiekwoning">
+      <title>Portiekwoning</title>
+      <rect x="724.5" y="2609" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2609.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2610" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2626" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="802.64" y="2647" font-size="18" font-weight="500" fill="#ffffff" textLength="123.72" lengthAdjust="spacingAndGlyphs">Portiekwoning</text>
+    </a>
+  </g>
+  <g data-md-element="1a79fad2-74be-48b7-8c39-e8ec67125eca">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_portiekflatwoning">
+      <title>Portiekflatwoning</title>
+      <rect x="724.5" y="2485" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2485.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2486" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2502" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="788.64" y="2523" font-size="18" font-weight="500" fill="#ffffff" textLength="151.72" lengthAdjust="spacingAndGlyphs">Portiekflatwoning</text>
+    </a>
+  </g>
+  <g data-md-element="57e5b4bb-c638-4cdc-b8b0-cd104f758a14">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_personeelshuisvesting">
+      <title>Personeelshuisvesting</title>
+      <rect x="724.5" y="2361" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2361.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2362" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2378" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="767.22" y="2399" font-size="18" font-weight="500" fill="#ffffff" textLength="194.55" lengthAdjust="spacingAndGlyphs">Personeelshuisvesting</text>
+    </a>
+  </g>
+  <g data-md-element="1daca246-98a1-49a8-b048-9f259af8fd28">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_maisonnette">
+      <title>Maisonnette</title>
+      <rect x="724.5" y="2237" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="2237.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="2238" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2254" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="811.2" y="2275" font-size="18" font-weight="500" fill="#ffffff" textLength="106.58" lengthAdjust="spacingAndGlyphs">Maisonnette</text>
+    </a>
+  </g>
+  <g data-md-element="1e684e29-7b5c-4fd9-9e71-e5aa0e754d48">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_geschakelde_twee_onder_een_kap_woning">
+      <title>GeschakeldeTweeOnderEenKapWoning</title>
+      <rect x="681" y="2113" width="367" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="681.5" y="2113.5" width="366" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="682" y="2114" width="365" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2130" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="694.19" y="2151" font-size="18" font-weight="500" fill="#ffffff" textLength="340.63" lengthAdjust="spacingAndGlyphs">GeschakeldeTweeOnderEenKapWoning</text>
+    </a>
+  </g>
+  <g data-md-element="dca5e196-4eb6-419d-8f26-33bfc00a8aa6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_geschakelde_woning">
+      <title>GeschakeldeWoning</title>
+      <rect x="724.5" y="1989" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1989.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1990" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="2006" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="776.45" y="2027" font-size="18" font-weight="500" fill="#ffffff" textLength="176.09" lengthAdjust="spacingAndGlyphs">GeschakeldeWoning</text>
+    </a>
+  </g>
+  <g data-md-element="ab82db58-18a3-41d1-a1c5-455900330e11">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_galerijflatwoning">
+      <title>Galerijflatwoning</title>
+      <rect x="724.5" y="1865" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1865.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1866" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1882" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="791.59" y="1903" font-size="18" font-weight="500" fill="#ffffff" textLength="145.81" lengthAdjust="spacingAndGlyphs">Galerijflatwoning</text>
+    </a>
+  </g>
+  <g data-md-element="a5016b9a-0305-41c7-94f6-36630ead67a9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_eindwoning">
+      <title>Eindwoning</title>
+      <rect x="724.5" y="1741" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1741.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1742" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1758" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="814.41" y="1779" font-size="18" font-weight="500" fill="#ffffff" textLength="100.19" lengthAdjust="spacingAndGlyphs">Eindwoning</text>
+    </a>
+  </g>
+  <g data-md-element="ae426d02-de3c-475d-818d-e6255c932a61">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_corridorflatwoning">
+      <title>Corridorflatwoning</title>
+      <rect x="724.5" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="782.98" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="163.03" lengthAdjust="spacingAndGlyphs">Corridorflatwoning</text>
+    </a>
+  </g>
+  <g data-md-element="e81d050c-8d7a-4888-bea8-e4edd1d26280">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bovenwoning">
+      <title>Bovenwoning</title>
+      <rect x="724.5" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="806.19" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="116.61" lengthAdjust="spacingAndGlyphs">Bovenwoning</text>
+    </a>
+  </g>
+  <g data-md-element="88e45c42-58bb-49be-aaa3-7e264cec7b80">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_benedenwoning">
+      <title>Benedenwoning</title>
+      <rect x="724.5" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="794.91" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="139.17" lengthAdjust="spacingAndGlyphs">Benedenwoning</text>
+    </a>
+  </g>
+  <g data-md-element="80cea028-9d7f-4f82-9ab6-27ab6555de39">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_twee_onder_een_kap_woning">
+      <title>TweeOnderEenKapWoning</title>
+      <rect x="724.5" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="725" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="725.5" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="827.55" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="749.3" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="230.41" lengthAdjust="spacingAndGlyphs">TweeOnderEenKapWoning</text>
+    </a>
+  </g>
+  <g data-md-element="5561e78d-1b34-4875-9141-32618d54ec5a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_station">
+      <title>Station</title>
+      <rect x="3221" y="1865" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1865.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1866" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1882" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3330.78" y="1903" font-size="18" font-weight="500" fill="#ffffff" textLength="60.44" lengthAdjust="spacingAndGlyphs">Station</text>
+    </a>
+  </g>
+  <g data-md-element="f887cd10-18b9-49f4-b28e-bc2ce4607d37">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_remise">
+      <title>Remise</title>
+      <rect x="3221" y="1741" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1741.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1742" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1758" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3329.61" y="1779" font-size="18" font-weight="500" fill="#ffffff" textLength="62.78" lengthAdjust="spacingAndGlyphs">Remise</text>
+    </a>
+  </g>
+  <g data-md-element="83e131ab-6c12-459d-8c63-f43ee1e6a7bc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_parkeergaragezone">
+      <title>Parkeergaragezone</title>
+      <rect x="3221" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3276.84" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="168.31" lengthAdjust="spacingAndGlyphs">Parkeergaragezone</text>
+    </a>
+  </g>
+  <g data-md-element="cd8d23bb-04c7-47dc-9a05-970587cfbdde">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_metrostation">
+      <title>Metrostation</title>
+      <rect x="3221" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3306.44" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="109.11" lengthAdjust="spacingAndGlyphs">Metrostation</text>
+    </a>
+  </g>
+  <g data-md-element="caa66105-aceb-4c46-81ac-3a42cfe28572">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_brandweerkazerne">
+      <title>Brandweerkazerne</title>
+      <rect x="3221" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3279.44" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="163.13" lengthAdjust="spacingAndGlyphs">Brandweerkazerne</text>
+    </a>
+  </g>
+  <g data-md-element="735a37c8-d4b1-4a75-a73f-080d2a8ae228">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_ambulancepost">
+      <title>Ambulancepost</title>
+      <rect x="3221" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3221.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3222" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3324.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3293.45" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="135.08" lengthAdjust="spacingAndGlyphs">Ambulancepost</text>
+    </a>
+  </g>
+  <g data-md-element="4c8a64f0-157d-4355-8887-67725b6533cd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_transformatorstation">
+      <title>Transformatorstation</title>
+      <rect x="1540" y="2237" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="2237.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="2238" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="2254" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1589.36" y="2275" font-size="18" font-weight="500" fill="#ffffff" textLength="181.27" lengthAdjust="spacingAndGlyphs">Transformatorstation</text>
+    </a>
+  </g>
+  <g data-md-element="0495e0ce-78dc-4127-a03e-984660a4078e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_telecommunicatie">
+      <title>Telecommunicatie</title>
+      <rect x="1540" y="2113" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="2113.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="2114" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="2130" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1601.25" y="2151" font-size="18" font-weight="500" fill="#ffffff" textLength="157.48" lengthAdjust="spacingAndGlyphs">Telecommunicatie</text>
+    </a>
+  </g>
+  <g data-md-element="e59989ac-1fd0-4b38-a2d3-a83d3a3b8edb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_rioolgemaal">
+      <title>Rioolgemaal</title>
+      <rect x="1540" y="1989" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1989.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1990" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="2006" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1627.41" y="2027" font-size="18" font-weight="500" fill="#ffffff" textLength="105.17" lengthAdjust="spacingAndGlyphs">Rioolgemaal</text>
+    </a>
+  </g>
+  <g data-md-element="12f15b9a-8fa8-41dc-a494-ff6b28dbbaff">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_radarpost">
+      <title>Radarpost</title>
+      <rect x="1540" y="1865" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1865.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1866" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1882" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1635.91" y="1903" font-size="18" font-weight="500" fill="#ffffff" textLength="88.17" lengthAdjust="spacingAndGlyphs">Radarpost</text>
+    </a>
+  </g>
+  <g data-md-element="bfad29b9-d78b-4b84-b442-b0b6f7846854">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_pompstation">
+      <title>Pompstation</title>
+      <rect x="1540" y="1741" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1741.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1742" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1758" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1626.03" y="1779" font-size="18" font-weight="500" fill="#ffffff" textLength="107.92" lengthAdjust="spacingAndGlyphs">Pompstation</text>
+    </a>
+  </g>
+  <g data-md-element="ab9c6ebb-498b-4735-96b6-3e2c1f52ba45">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_peilmeetstation">
+      <title>Peilmeetstation</title>
+      <rect x="1540" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1613.66" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="132.67" lengthAdjust="spacingAndGlyphs">Peilmeetstation</text>
+    </a>
+  </g>
+  <g data-md-element="1ae2fd29-807e-42f0-9827-0bc9cf4937ed">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_observatorium">
+      <title>Observatorium</title>
+      <rect x="1540" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1615.91" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="128.17" lengthAdjust="spacingAndGlyphs">Observatorium</text>
+    </a>
+  </g>
+  <g data-md-element="a8384e91-ff89-4dc1-b2c8-be6fb5c1ba90">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_gasverdeelstation">
+      <title>Gasverdeelstation</title>
+      <rect x="1540" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1602.06" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="155.88" lengthAdjust="spacingAndGlyphs">Gasverdeelstation</text>
+    </a>
+  </g>
+  <g data-md-element="487de3dc-0bad-4032-8eab-8c077881f66b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_brugwachtershuis">
+      <title>Brugwachtershuis</title>
+      <rect x="1540" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1540.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1541" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1643.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1601.91" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="156.19" lengthAdjust="spacingAndGlyphs">Brugwachtershuis</text>
+    </a>
+  </g>
+  <g data-md-element="1334acd6-ae81-47f3-a0e6-32af8a8e3e53">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_zwembadzone">
+      <title>Zwembadzone</title>
+      <rect x="4379" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4379.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4380" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4482.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4455.28" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="127.42" lengthAdjust="spacingAndGlyphs">Zwembadzone</text>
+    </a>
+  </g>
+  <g data-md-element="f8277f4d-9734-4638-87d9-53d8e4555e50">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_manege">
+      <title>Manege</title>
+      <rect x="4379" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4379.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4380" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4482.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4484.11" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="69.78" lengthAdjust="spacingAndGlyphs">Manege</text>
+    </a>
+  </g>
+  <g data-md-element="2aa16d3e-e7ed-4234-95f4-759192b66174">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_munitiedepot">
+      <title>Munitiedepot</title>
+      <rect x="2449" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2449.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2450" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2552.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2532.16" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="113.69" lengthAdjust="spacingAndGlyphs">Munitiedepot</text>
+    </a>
+  </g>
+  <g data-md-element="61dcbe48-4c46-46f6-82af-270947cc401a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_magazijn">
+      <title>Magazijn</title>
+      <rect x="2449" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2449.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2450" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2552.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2550" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="78" lengthAdjust="spacingAndGlyphs">Magazijn</text>
+    </a>
+  </g>
+  <g data-md-element="c9fd5a7f-f065-4652-8e8f-5fbdc8b17e27">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_koelcel">
+      <title>Koelcel</title>
+      <rect x="2449" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2449.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2450" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2552.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2557.42" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="63.14" lengthAdjust="spacingAndGlyphs">Koelcel</text>
+    </a>
+  </g>
+  <g data-md-element="d57d9ab1-2d80-4af8-b842-8eee7c4c430e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_distributiecentrum">
+      <title>Distributiecentrum</title>
+      <rect x="2449" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2449.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2450" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2552.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2509.06" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="159.88" lengthAdjust="spacingAndGlyphs">Distributiecentrum</text>
+    </a>
+  </g>
+  <g data-md-element="ff14c319-310f-482a-ba84-f801f31858f6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_podiumkunst">
+      <title>Podiumkunst</title>
+      <rect x="3607" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3607.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3608" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3710.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3690.83" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="112.33" lengthAdjust="spacingAndGlyphs">Podiumkunst</text>
+    </a>
+  </g>
+  <g data-md-element="a80425e2-acd7-4497-9818-0e64831cf470">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_museum">
+      <title>Museum</title>
+      <rect x="3607" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3607.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3608" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3710.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3709.83" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="74.34" lengthAdjust="spacingAndGlyphs">Museum</text>
+    </a>
+  </g>
+  <g data-md-element="b024e23d-7234-4f47-a6f6-d022eae7f1c1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bioscoop">
+      <title>Bioscoop</title>
+      <rect x="3607" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3607.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3608" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3710.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3706.91" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="80.19" lengthAdjust="spacingAndGlyphs">Bioscoop</text>
+    </a>
+  </g>
+  <g data-md-element="e5323326-ec59-4178-a7f2-39cf4cd7ceca">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_strandpaviljoen">
+      <title>Strandpaviljoen</title>
+      <rect x="3993" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3993.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3994" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4096.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4065.86" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="134.28" lengthAdjust="spacingAndGlyphs">Strandpaviljoen</text>
+    </a>
+  </g>
+  <g data-md-element="6a75a9f2-b1e7-4c5f-969d-8a39315c7b8d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_hotel">
+      <title>Hotel</title>
+      <rect x="3993" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3993.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3994" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4096.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4110.33" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="45.34" lengthAdjust="spacingAndGlyphs">Hotel</text>
+    </a>
+  </g>
+  <g data-md-element="eb0fc7bf-fdc4-457e-bf34-6162be4472da">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_veiling">
+      <title>Veiling</title>
+      <rect x="2835" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2835.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2836" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2938.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2946.02" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="57.95" lengthAdjust="spacingAndGlyphs">Veiling</text>
+    </a>
+  </g>
+  <g data-md-element="6fe1eeb9-9634-4f92-8a8c-d1e63cfeee91">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_grossier">
+      <title>Grossier</title>
+      <rect x="2835" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2835.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2836" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2938.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2938.8" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="72.41" lengthAdjust="spacingAndGlyphs">Grossier</text>
+    </a>
+  </g>
+  <g data-md-element="82741bb3-d82a-4d48-8b24-91d82319e53d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_wasstraat">
+      <title>Wasstraat</title>
+      <rect x="1154" y="2485" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="2485.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="2486" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="2502" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1250.84" y="2523" font-size="18" font-weight="500" fill="#ffffff" textLength="86.3" lengthAdjust="spacingAndGlyphs">Wasstraat</text>
+    </a>
+  </g>
+  <g data-md-element="684ebe11-631e-43dd-97ef-57c39a509ab4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_verkeerstoren">
+      <title>Verkeerstoren</title>
+      <rect x="1154" y="2361" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="2361.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="2362" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="2378" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1233.05" y="2399" font-size="18" font-weight="500" fill="#ffffff" textLength="121.91" lengthAdjust="spacingAndGlyphs">Verkeerstoren</text>
+    </a>
+  </g>
+  <g data-md-element="df64a08f-7ecb-4ca8-bfb7-4f593fe7a55c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tol">
+      <title>Tol</title>
+      <rect x="1154" y="2237" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="2237.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="2238" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="2254" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1281.11" y="2275" font-size="18" font-weight="500" fill="#ffffff" textLength="25.77" lengthAdjust="spacingAndGlyphs">Tol</text>
+    </a>
+  </g>
+  <g data-md-element="bcbe5eae-76c4-4bea-81a9-2f4c975d2b1f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_rechtbank">
+      <title>Rechtbank</title>
+      <rect x="1154" y="2113" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="2113.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="2114" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="2130" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1248.11" y="2151" font-size="18" font-weight="500" fill="#ffffff" textLength="91.77" lengthAdjust="spacingAndGlyphs">Rechtbank</text>
+    </a>
+  </g>
+  <g data-md-element="609b294e-2fce-4502-9332-bbfdd5ba93de">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_politiebureau">
+      <title>Politiebureau</title>
+      <rect x="1154" y="1989" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1989.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1990" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="2006" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1237.5" y="2027" font-size="18" font-weight="500" fill="#ffffff" textLength="112.98" lengthAdjust="spacingAndGlyphs">Politiebureau</text>
+    </a>
+  </g>
+  <g data-md-element="16bb73a6-3572-4ba8-8b24-c46aa66b09c3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_paleis">
+      <title>Paleis</title>
+      <rect x="1154" y="1865" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1865.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1866" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1882" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1268.48" y="1903" font-size="18" font-weight="500" fill="#ffffff" textLength="51.03" lengthAdjust="spacingAndGlyphs">Paleis</text>
+    </a>
+  </g>
+  <g data-md-element="493de3b7-f4f3-4c71-beb2-9bd1360862d0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_laboratorium">
+      <title>Laboratorium</title>
+      <rect x="1154" y="1741" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1741.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1742" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1758" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1236.61" y="1779" font-size="18" font-weight="500" fill="#ffffff" textLength="114.78" lengthAdjust="spacingAndGlyphs">Laboratorium</text>
+    </a>
+  </g>
+  <g data-md-element="14719e02-08fc-4bc2-9a95-0db6776f4085">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_gemeentekantoor">
+      <title>Gemeentekantoor</title>
+      <rect x="1154" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1216.84" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="154.3" lengthAdjust="spacingAndGlyphs">Gemeentekantoor</text>
+    </a>
+  </g>
+  <g data-md-element="69dc327b-44a7-4d44-b032-a116dfdb5c32">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_crematorium">
+      <title>Crematorium</title>
+      <rect x="1154" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1238.05" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="111.89" lengthAdjust="spacingAndGlyphs">Crematorium</text>
+    </a>
+  </g>
+  <g data-md-element="b9825f5f-fc23-4881-9806-e14945920bab">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_buurtgebouw">
+      <title>Buurtgebouw</title>
+      <rect x="1154" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1235.91" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="116.17" lengthAdjust="spacingAndGlyphs">Buurtgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="52cd819c-5d01-4e28-8afe-71f4a6ec744b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_bibliotheek">
+      <title>Bibliotheek</title>
+      <rect x="1154" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1155" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1257.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1246.19" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="95.61" lengthAdjust="spacingAndGlyphs">Bibliotheek</text>
+    </a>
+  </g>
+  <g data-md-element="872e281b-a3a9-414f-8bb1-1cd7c334b01c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_viskwekerij">
+      <title>Viskwekerij</title>
+      <rect x="4765" y="1617" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4765.5" y="1617.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4766" y="1618" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4868.05" y="1634" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4855.66" y="1655" font-size="18" font-weight="500" fill="#ffffff" textLength="98.67" lengthAdjust="spacingAndGlyphs">Viskwekerij</text>
+    </a>
+  </g>
+  <g data-md-element="093c1d4d-723e-444d-b185-47eae31ef3ff">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_veehouderij">
+      <title>Veehouderij</title>
+      <rect x="4765" y="1493" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4765.5" y="1493.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4766" y="1494" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4868.05" y="1510" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4853.33" y="1531" font-size="18" font-weight="500" fill="#ffffff" textLength="103.34" lengthAdjust="spacingAndGlyphs">Veehouderij</text>
+    </a>
+  </g>
+  <g data-md-element="80808fc4-a11e-4b06-b388-b2ba7ab87bd3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_tuinbouw">
+      <title>Tuinbouw</title>
+      <rect x="4765" y="1369" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4765.5" y="1369.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4766" y="1370" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4868.05" y="1386" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4862.81" y="1407" font-size="18" font-weight="500" fill="#ffffff" textLength="84.38" lengthAdjust="spacingAndGlyphs">Tuinbouw</text>
+    </a>
+  </g>
+  <g data-md-element="eed8f496-5240-4004-88ae-58712fcaed90">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebruikzonetypen_objecttype_akkerbouw">
+      <title>Akkerbouw</title>
+      <rect x="4765" y="1245" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="4765.5" y="1245.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="4766" y="1246" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="4868.05" y="1262" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="4855.97" y="1283" font-size="18" font-weight="500" fill="#ffffff" textLength="98.06" lengthAdjust="spacingAndGlyphs">Akkerbouw</text>
+    </a>
+  </g>
+</svg>

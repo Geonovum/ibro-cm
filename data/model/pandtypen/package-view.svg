@@ -1,0 +1,1166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3818 2349" width="3818" height="2349" role="group" aria-label="Package View (Pandtypen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="3818" height="2349" fill="#ffffff"/>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M1397.25 202.5L1397.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1397.25 202.5L1397.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M1633.25 202.5L1633.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+    <path d="M1633.25 202.5L1633.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="ccffffe2-27ee-4fa1-8386-4129eceb2b64">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bijgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Bijgebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M2886.25 1133.5L 2886.25,1041.5Q 2886.25,1036.5 2881.25,1036.5L 1809.25,1036.5Q 1804.25,1036.5 1804.25,1031.5L1804.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2886.25 1133.5L 2886.25,1041.5Q 2886.25,1036.5 2881.25,1036.5L 1809.25,1036.5Q 1804.25,1036.5 1804.25,1031.5L1804.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9169ca70-f884-4471-9cab-e5a136428013">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_garage_generalisatie_bijgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Garage⁩ → ⁨Bijgebouw⁩)</title>
+      <path d="M2694.25 1287.5L 2694.25,1267.5Q 2694.25,1262.5 2699.25,1262.5L 2881.25,1262.5Q 2886.25,1262.5 2886.25,1257.5L2886.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2694.25 1287.5L 2694.25,1267.5Q 2694.25,1262.5 2699.25,1262.5L 2881.25,1262.5Q 2886.25,1262.5 2886.25,1257.5L2886.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="667fddad-58e3-45a1-89bd-dd48cdd1a8d9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_schuur_generalisatie_bijgebouw">
+      <title>⁨Schuur⁩ → ⁨Bijgebouw⁩</title>
+      <path d="M2694.25 1411.5L 2694.25,1391.5Q 2694.25,1386.5 2699.25,1386.5L 2881.25,1386.5Q 2886.25,1386.5 2886.25,1381.5L2886.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2694.25 1411.5L 2694.25,1391.5Q 2694.25,1386.5 2699.25,1386.5L 2881.25,1386.5Q 2886.25,1386.5 2886.25,1381.5L2886.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="56ab8544-eaad-4f83-8e43-97bbf6a6c3be">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bedrijfsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Bedrijfsgebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M352.25 1133.5L 352.25,1041.5Q 352.25,1036.5 357.25,1036.5L 1603.25,1036.5Q 1608.25,1036.5 1608.25,1031.5L1608.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M352.25 1133.5L 352.25,1041.5Q 352.25,1036.5 357.25,1036.5L 1603.25,1036.5Q 1608.25,1036.5 1608.25,1031.5L1608.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8be50cd5-02e7-45c7-9c2c-fa5251cced69">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fabriek_generalisatie_bedrijfsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Fabriek⁩ → ⁨Bedrijfsgebouw⁩)</title>
+      <path d="M160.25 1411.5L 160.25,1391.5Q 160.25,1386.5 165.25,1386.5L 347.25,1386.5Q 352.25,1386.5 352.25,1381.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1411.5L 160.25,1391.5Q 160.25,1386.5 165.25,1386.5L 347.25,1386.5Q 352.25,1386.5 352.25,1381.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="91cd3da4-4d9d-433a-b5db-b15ba4b2878e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_loods_generalisatie_bedrijfsgebouw">
+      <title>⁨Loods⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 1783.5L 160.25,1763.5Q 160.25,1758.5 165.25,1758.5L 347.25,1758.5Q 352.25,1758.5 352.25,1753.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1783.5L 160.25,1763.5Q 160.25,1758.5 165.25,1758.5L 347.25,1758.5Q 352.25,1758.5 352.25,1753.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a05203ef-deaf-47b9-8fab-82bdb2965c7e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_stal_generalisatie_bedrijfsgebouw">
+      <title>⁨Stal⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 2155.5L 160.25,2135.5Q 160.25,2130.5 165.25,2130.5L 347.25,2130.5Q 352.25,2130.5 352.25,2125.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 2155.5L 160.25,2135.5Q 160.25,2130.5 165.25,2130.5L 347.25,2130.5Q 352.25,2130.5 352.25,2125.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e777c32e-12da-4fbc-a6b9-5cfd11e5bbe6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_parkeergarage_generalisatie_bedrijfsgebouw">
+      <title>⁨Parkeergarage⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 2031.5L 160.25,2011.5Q 160.25,2006.5 165.25,2006.5L 347.25,2006.5Q 352.25,2006.5 352.25,2001.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 2031.5L 160.25,2011.5Q 160.25,2006.5 165.25,2006.5L 347.25,2006.5Q 352.25,2006.5 352.25,2001.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f1412ce5-f252-456c-b511-203d66abc6c0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_hangar_generalisatie_bedrijfsgebouw">
+      <title>⁨Hangar⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 1535.5L 160.25,1515.5Q 160.25,1510.5 165.25,1510.5L 347.25,1510.5Q 352.25,1510.5 352.25,1505.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1535.5L 160.25,1515.5Q 160.25,1510.5 165.25,1510.5L 347.25,1510.5Q 352.25,1510.5 352.25,1505.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="016c148f-41be-486c-bfa6-13b8c62524d0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij_generalisatie_bedrijfsgebouw">
+      <title>⁨Boerderij⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 1287.5L 160.25,1267.5Q 160.25,1262.5 165.25,1262.5L 347.25,1262.5Q 352.25,1262.5 352.25,1257.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1287.5L 160.25,1267.5Q 160.25,1262.5 165.25,1262.5L 347.25,1262.5Q 352.25,1262.5 352.25,1257.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1a6fc7b6-98a6-4843-81fc-87e87af4b9d4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_molen_generalisatie_bedrijfsgebouw">
+      <title>⁨Molen⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 1907.5L 160.25,1887.5Q 160.25,1882.5 165.25,1882.5L 347.25,1882.5Q 352.25,1882.5 352.25,1877.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1907.5L 160.25,1887.5Q 160.25,1882.5 165.25,1882.5L 347.25,1882.5Q 352.25,1882.5 352.25,1877.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1bc4bed5-b327-4b34-870e-4b619e727e4b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kas_generalisatie_bedrijfsgebouw">
+      <title>⁨Kas⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 1659.5L 160.25,1639.5Q 160.25,1634.5 165.25,1634.5L 347.25,1634.5Q 352.25,1634.5 352.25,1629.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 1659.5L 160.25,1639.5Q 160.25,1634.5 165.25,1634.5L 347.25,1634.5Q 352.25,1634.5 352.25,1629.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3a814ee3-9365-4495-84c1-07d19085b183">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_voertuigenstalling_generalisatie_bedrijfsgebouw">
+      <title>⁨Voertuigenstalling⁩ → ⁨Bedrijfsgebouw⁩</title>
+      <path d="M160.25 2279.5L 160.25,2259.5Q 160.25,2254.5 165.25,2254.5L 347.25,2254.5Q 352.25,2254.5 352.25,2249.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M160.25 2279.5L 160.25,2259.5Q 160.25,2254.5 165.25,2254.5L 347.25,2254.5Q 352.25,2254.5 352.25,2249.5L352.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="545e070b-eb67-4c7e-a75f-4912191eac8f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_doelgroepengebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Doelgroepengebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M2500.25 1133.5L 2500.25,1051.5Q 2500.25,1046.5 2495.25,1046.5L 1784.25,1046.5Q 1779.25,1046.5 1779.25,1041.5L1779.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2500.25 1133.5L 2500.25,1051.5Q 2500.25,1046.5 2495.25,1046.5L 1784.25,1046.5Q 1779.25,1046.5 1779.25,1041.5L1779.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="449b4e55-b5ca-4215-9e67-a9c2fca15a69">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kazerne_generalisatie_doelgroepengebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Kazerne⁩ → ⁨Doelgroepengebouw⁩)</title>
+      <path d="M2308.25 1411.5L 2308.25,1391.5Q 2308.25,1386.5 2313.25,1386.5L 2495.25,1386.5Q 2500.25,1386.5 2500.25,1381.5L2500.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2308.25 1411.5L 2308.25,1391.5Q 2308.25,1386.5 2313.25,1386.5L 2495.25,1386.5Q 2500.25,1386.5 2500.25,1381.5L2500.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="75900e7b-8a8a-40bb-a908-b762ed13bd3c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gevangenis_generalisatie_doelgroepengebouw">
+      <title>⁨Gevangenis⁩ → ⁨Doelgroepengebouw⁩</title>
+      <path d="M2308.25 1287.5L 2308.25,1267.5Q 2308.25,1262.5 2313.25,1262.5L 2495.25,1262.5Q 2500.25,1262.5 2500.25,1257.5L2500.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2308.25 1287.5L 2308.25,1267.5Q 2308.25,1262.5 2313.25,1262.5L 2495.25,1262.5Q 2500.25,1262.5 2500.25,1257.5L2500.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="de35d29c-9b01-4d30-ab72-62e0d49ce1f3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gebedsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Gebedsgebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M1205.25 1133.5L 1205.25,1061.5Q 1205.25,1056.5 1210.25,1056.5L 1683.25,1056.5Q 1688.25,1056.5 1688.25,1051.5L1688.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1205.25 1133.5L 1205.25,1061.5Q 1205.25,1056.5 1210.25,1056.5L 1683.25,1056.5Q 1688.25,1056.5 1688.25,1051.5L1688.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8e831ad2-b291-4c68-9105-8571100811e8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_tempel_generalisatie_gebedsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Tempel⁩ → ⁨Gebedsgebouw⁩)</title>
+      <path d="M1013.25 1907.5L 1013.25,1887.5Q 1013.25,1882.5 1018.25,1882.5L 1200.25,1882.5Q 1205.25,1882.5 1205.25,1877.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1907.5L 1013.25,1887.5Q 1013.25,1882.5 1018.25,1882.5L 1200.25,1882.5Q 1205.25,1882.5 1205.25,1877.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d7ffbb54-7e36-442e-afa5-adae7cb56463">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_klooster_generalisatie_gebedsgebouw">
+      <title>⁨Klooster⁩ → ⁨Gebedsgebouw⁩</title>
+      <path d="M1013.25 1535.5L 1013.25,1515.5Q 1013.25,1510.5 1018.25,1510.5L 1200.25,1510.5Q 1205.25,1510.5 1205.25,1505.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1535.5L 1013.25,1515.5Q 1013.25,1510.5 1018.25,1510.5L 1200.25,1510.5Q 1205.25,1510.5 1205.25,1505.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ecc9f619-b88e-428a-bcc4-60650cd20e2c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_moskee_generalisatie_gebedsgebouw">
+      <title>⁨Moskee⁩ → ⁨Gebedsgebouw⁩</title>
+      <path d="M1013.25 1659.5L 1013.25,1639.5Q 1013.25,1634.5 1018.25,1634.5L 1200.25,1634.5Q 1205.25,1634.5 1205.25,1629.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1659.5L 1013.25,1639.5Q 1013.25,1634.5 1018.25,1634.5L 1200.25,1634.5Q 1205.25,1634.5 1205.25,1629.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="15c9b83d-8d22-4a72-8b08-506760d941d0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kerkgebouw_generalisatie_gebedsgebouw">
+      <title>⁨Kerkgebouw⁩ → ⁨Gebedsgebouw⁩</title>
+      <path d="M1013.25 1411.5L 1013.25,1391.5Q 1013.25,1386.5 1018.25,1386.5L 1200.25,1386.5Q 1205.25,1386.5 1205.25,1381.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1411.5L 1013.25,1391.5Q 1013.25,1386.5 1018.25,1386.5L 1200.25,1386.5Q 1205.25,1386.5 1205.25,1381.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4345775b-79d4-45de-9315-881f44234972">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_synagoge_generalisatie_gebedsgebouw">
+      <title>⁨Synagoge⁩ → ⁨Gebedsgebouw⁩</title>
+      <path d="M1013.25 1783.5L 1013.25,1763.5Q 1013.25,1758.5 1018.25,1758.5L 1200.25,1758.5Q 1205.25,1758.5 1205.25,1753.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1783.5L 1013.25,1763.5Q 1013.25,1758.5 1018.25,1758.5L 1200.25,1758.5Q 1205.25,1758.5 1205.25,1753.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="57bd6afc-e0ab-4a01-a758-5be4dc9340a6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kapel_generalisatie_gebedsgebouw">
+      <title>⁨Kapel⁩ → ⁨Gebedsgebouw⁩</title>
+      <path d="M1013.25 1287.5L 1013.25,1267.5Q 1013.25,1262.5 1018.25,1262.5L 1200.25,1262.5Q 1205.25,1262.5 1205.25,1257.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1013.25 1287.5L 1013.25,1267.5Q 1013.25,1262.5 1018.25,1262.5L 1200.25,1262.5Q 1205.25,1262.5 1205.25,1257.5L1205.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="eb49a22d-500c-49c9-8f2c-9b179f02448e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_installatiegebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Installatiegebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M3658.25 1133.5L 3658.25,1021.5Q 3658.25,1016.5 3653.25,1016.5L 1860.25,1016.5Q 1855.25,1016.5 1855.25,1011.5L1855.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3658.25 1133.5L 3658.25,1021.5Q 3658.25,1016.5 3653.25,1016.5L 1860.25,1016.5Q 1855.25,1016.5 1855.25,1011.5L1855.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cc562a9b-b69c-4e24-a9b3-ef2b8beb2c28">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_energiecentrale_generalisatie_installatiegebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Energiecentrale⁩ → ⁨Installatiegebouw⁩)</title>
+      <path d="M3466.25 1287.5L 3466.25,1267.5Q 3466.25,1262.5 3471.25,1262.5L 3653.25,1262.5Q 3658.25,1262.5 3658.25,1257.5L3658.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3466.25 1287.5L 3466.25,1267.5Q 3466.25,1262.5 3471.25,1262.5L 3653.25,1262.5Q 3658.25,1262.5 3658.25,1257.5L3658.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="47d9c90c-76a6-4967-9f6f-f5f88b1780ab">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gemaalgebouw_generalisatie_installatiegebouw">
+      <title>⁨Gemaalgebouw⁩ → ⁨Installatiegebouw⁩</title>
+      <path d="M3466.25 1411.5L 3466.25,1391.5Q 3466.25,1386.5 3471.25,1386.5L 3653.25,1386.5Q 3658.25,1386.5 3658.25,1381.5L3658.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3466.25 1411.5L 3466.25,1391.5Q 3466.25,1386.5 3471.25,1386.5L 3653.25,1386.5Q 3658.25,1386.5 3658.25,1381.5L3658.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5f9c2b2f-537c-4737-8640-d47eca5858be">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kantoorgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Kantoorgebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M1536.25 1133.5L 1536.25,1113.5Q 1536.25,1108.5 1541.25,1108.5L 1723.25,1108.5Q 1728.25,1108.5 1728.25,1103.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1536.25 1133.5L 1536.25,1113.5Q 1536.25,1108.5 1541.25,1108.5L 1723.25,1108.5Q 1728.25,1108.5 1728.25,1103.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2cddd25a-44fd-481a-ae2c-599c6b3bb62a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_multigebouw_generalisatie_pand">
+      <title>⁨Multigebouw⁩ → ⁨Pand⁩</title>
+      <path d="M1536.25 1287.5L 1536.25,1267.5Q 1536.25,1262.5 1541.25,1262.5L 1723.25,1262.5Q 1728.25,1262.5 1728.25,1257.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1536.25 1287.5L 1536.25,1267.5Q 1536.25,1262.5 1541.25,1262.5L 1723.25,1262.5Q 1728.25,1262.5 1728.25,1257.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d1a54196-519e-45eb-bc1e-a078987fd358">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_overkapping_generalisatie_pand">
+      <title>⁨Overkapping⁩ → ⁨Pand⁩</title>
+      <path d="M1536.25 1411.5L 1536.25,1391.5Q 1536.25,1386.5 1541.25,1386.5L 1723.25,1386.5Q 1728.25,1386.5 1728.25,1381.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1536.25 1411.5L 1536.25,1391.5Q 1536.25,1386.5 1541.25,1386.5L 1723.25,1386.5Q 1728.25,1386.5 1728.25,1381.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="83c6952f-2cfb-4a88-ae60-746049ee256b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_recreatiegebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Recreatiegebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M682.25 1133.5L 682.25,1051.5Q 682.25,1046.5 687.25,1046.5L 1643.25,1046.5Q 1648.25,1046.5 1648.25,1041.5L1648.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M682.25 1133.5L 682.25,1051.5Q 682.25,1046.5 687.25,1046.5L 1643.25,1046.5Q 1648.25,1046.5 1648.25,1041.5L1648.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e367c2b3-fd45-42d0-a9ad-d9a7b332e6b7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_sportgebouw_generalisatie_recreatiegebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Sportgebouw⁩ → ⁨Recreatiegebouw⁩)</title>
+      <path d="M682.25 1287.5L682.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M682.25 1287.5L682.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="279b5fc2-3305-4cef-94c6-778cc19ae731">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_toren_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Toren⁩ → ⁨Pand⁩)</title>
+      <path d="M2114.25 1133.5L 2114.25,1061.5Q 2114.25,1056.5 2109.25,1056.5L 1758.25,1056.5Q 1753.25,1056.5 1753.25,1051.5L1753.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M2114.25 1133.5L 2114.25,1061.5Q 2114.25,1056.5 2109.25,1056.5L 1758.25,1056.5Q 1753.25,1056.5 1753.25,1051.5L1753.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="dcf0a957-5d84-4a4e-83b8-55615021e1ac">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_klokkentoren_generalisatie_toren">
+      <title>⁨«Generalisatie»⁩ (⁨Klokkentoren⁩ → ⁨Toren⁩)</title>
+      <path d="M1922.25 1411.5L 1922.25,1391.5Q 1922.25,1386.5 1927.25,1386.5L 2109.25,1386.5Q 2114.25,1386.5 2114.25,1381.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1922.25 1411.5L 1922.25,1391.5Q 1922.25,1386.5 1927.25,1386.5L 2109.25,1386.5Q 2114.25,1386.5 2114.25,1381.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="39ec9a49-b330-4a4c-8190-7fb5d4baa954">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fabrieksschoorsteen_generalisatie_toren">
+      <title>⁨Fabrieksschoorsteen⁩ → ⁨Toren⁩</title>
+      <path d="M1922.25 1287.5L 1922.25,1267.5Q 1922.25,1262.5 1927.25,1262.5L 2109.25,1262.5Q 2114.25,1262.5 2114.25,1257.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1922.25 1287.5L 1922.25,1267.5Q 1922.25,1262.5 1927.25,1262.5L 2109.25,1262.5Q 2114.25,1262.5 2114.25,1257.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3e94695c-a5d6-4438-b590-a0f7ed01c33d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_uitkijktoren_generalisatie_toren">
+      <title>⁨Uitkijktoren⁩ → ⁨Toren⁩</title>
+      <path d="M1922.25 1535.5L 1922.25,1515.5Q 1922.25,1510.5 1927.25,1510.5L 2109.25,1510.5Q 2114.25,1510.5 2114.25,1505.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1922.25 1535.5L 1922.25,1515.5Q 1922.25,1510.5 1927.25,1510.5L 2109.25,1510.5Q 2114.25,1510.5 2114.25,1505.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="402ce43f-5d4f-4361-a7ac-c0536d815c38">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_vuurtoren_generalisatie_toren">
+      <title>⁨Vuurtoren⁩ → ⁨Toren⁩</title>
+      <path d="M1922.25 1659.5L 1922.25,1639.5Q 1922.25,1634.5 1927.25,1634.5L 2109.25,1634.5Q 2114.25,1634.5 2114.25,1629.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1922.25 1659.5L 1922.25,1639.5Q 1922.25,1634.5 1927.25,1634.5L 2109.25,1634.5Q 2114.25,1634.5 2114.25,1629.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="476ee60a-5d8c-46a0-89bf-f42daa577313">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_watertoren_generalisatie_toren">
+      <title>⁨Watertoren⁩ → ⁨Toren⁩</title>
+      <path d="M1922.25 1783.5L 1922.25,1763.5Q 1922.25,1758.5 1927.25,1758.5L 2109.25,1758.5Q 2114.25,1758.5 2114.25,1753.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1922.25 1783.5L 1922.25,1763.5Q 1922.25,1758.5 1927.25,1758.5L 2109.25,1758.5Q 2114.25,1758.5 2114.25,1753.5L2114.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="d9e670f9-a5cb-4561-b700-a67c942d4256">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_vestingsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Vestingsgebouw⁩ → ⁨Pand⁩)</title>
+      <path d="M3272.25 1133.5L 3272.25,1031.5Q 3272.25,1026.5 3267.25,1026.5L 1835.25,1026.5Q 1830.25,1026.5 1830.25,1021.5L1830.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3272.25 1133.5L 3272.25,1031.5Q 3272.25,1026.5 3267.25,1026.5L 1835.25,1026.5Q 1830.25,1026.5 1830.25,1021.5L1830.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f2927e42-c568-4572-b82d-f84a616c625b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fort_generalisatie_vestingsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Fort⁩ → ⁨Vestingsgebouw⁩)</title>
+      <path d="M3080.25 1411.5L 3080.25,1391.5Q 3080.25,1386.5 3085.25,1386.5L 3267.25,1386.5Q 3272.25,1386.5 3272.25,1381.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3080.25 1411.5L 3080.25,1391.5Q 3080.25,1386.5 3085.25,1386.5L 3267.25,1386.5Q 3272.25,1386.5 3272.25,1381.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="54a987dc-12c0-4167-8dac-185e4adbce30">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bunker_generalisatie_vestingsgebouw">
+      <title>⁨Bunker⁩ → ⁨Vestingsgebouw⁩</title>
+      <path d="M3080.25 1287.5L 3080.25,1267.5Q 3080.25,1262.5 3085.25,1262.5L 3267.25,1262.5Q 3272.25,1262.5 3272.25,1257.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3080.25 1287.5L 3080.25,1267.5Q 3080.25,1262.5 3085.25,1262.5L 3267.25,1262.5Q 3272.25,1262.5 3272.25,1257.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="64b0de08-8e63-4cab-9594-12abf262cdac">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kasteel_generalisatie_vestingsgebouw">
+      <title>⁨Kasteel⁩ → ⁨Vestingsgebouw⁩</title>
+      <path d="M3080.25 1535.5L 3080.25,1515.5Q 3080.25,1510.5 3085.25,1510.5L 3267.25,1510.5Q 3272.25,1510.5 3272.25,1505.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M3080.25 1535.5L 3080.25,1515.5Q 3080.25,1510.5 3085.25,1510.5L 3267.25,1510.5Q 3272.25,1510.5 3272.25,1505.5L3272.25 1182.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a264eaf6-95ef-48ff-844c-e880903e87a2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_woongebouw_generalisatie_pand">
+      <title>⁨Woongebouw⁩ → ⁨Pand⁩</title>
+      <path d="M1536.25 1535.5L 1536.25,1515.5Q 1536.25,1510.5 1541.25,1510.5L 1723.25,1510.5Q 1728.25,1510.5 1728.25,1505.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1536.25 1535.5L 1536.25,1515.5Q 1536.25,1510.5 1541.25,1510.5L 1723.25,1510.5Q 1728.25,1510.5 1728.25,1505.5L1728.25 976.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cf034e2d-2e32-44c2-9c56-fdb76d0a2cbe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Constructie⁩)</title>
+      <path d="M1658.25 798.5L 1658.25,778.5Q 1658.25,773.5 1653.25,773.5L 1439.25,773.5Q 1434.25,773.5 1434.25,768.5L1434.25 693.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1658.25 798.5L 1658.25,778.5Q 1658.25,773.5 1653.25,773.5L 1439.25,773.5Q 1434.25,773.5 1434.25,768.5L1434.25 693.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="614e10d8-7cfd-47aa-b201-16316d8ab846">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_generalisatie_gebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Gebouw⁩)</title>
+      <path d="M1798.25 798.5L1798.25 693.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1798.25 798.5L1798.25 693.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M1364.25 628.5L1364.25 523.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1364.25 628.5L1364.25 523.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+      <path d="M1504.25 628.5L 1504.25,555.5Q 1504.25,550.5 1509.25,550.5L 1636.25,550.5Q 1641.25,550.5 1641.25,545.5L1641.25 486.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1504.25 628.5L 1504.25,555.5Q 1504.25,550.5 1509.25,550.5L 1636.25,550.5Q 1641.25,550.5 1641.25,545.5L1641.25 486.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b7f1057c-da7d-43ff-8aaf-c116b965a619">
+    <title>⁨«Generalisatie»⁩ (⁨Gebouw⁩ → ⁨Constructie⁩)</title>
+    <path d="M1798.25 628.5L1798.25 486.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+    <path d="M1798.25 628.5L1798.25 486.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M1294.25 385.5L1294.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1294.25 385.5L1294.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M1496.25 385.5L1496.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+      <path d="M1496.25 385.5L1496.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M1719.25 421.5L1719.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ddc5909e-6924-4683-9ac3-9fa30b611812-triangle-hollow)"/>
+    <path d="M1719.25 421.5L1719.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="1355.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1357.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="1591.25" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1593.25" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="ccffffe2-27ee-4fa1-8386-4129eceb2b64">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bijgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Bijgebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="2844.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2846.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9169ca70-f884-4471-9cab-e5a136428013">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_garage_generalisatie_bijgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Garage⁩ → ⁨Bijgebouw⁩)</title>
+      <g>
+        <rect x="2844.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2846.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="56ab8544-eaad-4f83-8e43-97bbf6a6c3be">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bedrijfsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Bedrijfsgebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="310.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8be50cd5-02e7-45c7-9c2c-fa5251cced69">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fabriek_generalisatie_bedrijfsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Fabriek⁩ → ⁨Bedrijfsgebouw⁩)</title>
+      <g>
+        <rect x="310.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="545e070b-eb67-4c7e-a75f-4912191eac8f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_doelgroepengebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Doelgroepengebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="2458.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2460.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="449b4e55-b5ca-4215-9e67-a9c2fca15a69">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kazerne_generalisatie_doelgroepengebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Kazerne⁩ → ⁨Doelgroepengebouw⁩)</title>
+      <g>
+        <rect x="2458.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2460.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="de35d29c-9b01-4d30-ab72-62e0d49ce1f3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gebedsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Gebedsgebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="1163.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1165.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8e831ad2-b291-4c68-9105-8571100811e8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_tempel_generalisatie_gebedsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Tempel⁩ → ⁨Gebedsgebouw⁩)</title>
+      <g>
+        <rect x="1163.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1165.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="eb49a22d-500c-49c9-8f2c-9b179f02448e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_installatiegebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Installatiegebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="3616.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3618.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="cc562a9b-b69c-4e24-a9b3-ef2b8beb2c28">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_energiecentrale_generalisatie_installatiegebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Energiecentrale⁩ → ⁨Installatiegebouw⁩)</title>
+      <g>
+        <rect x="3616.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3618.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="5f9c2b2f-537c-4737-8640-d47eca5858be">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kantoorgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Kantoorgebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="1686.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1688.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="83c6952f-2cfb-4a88-ae60-746049ee256b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_recreatiegebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Recreatiegebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="640.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="642.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e367c2b3-fd45-42d0-a9ad-d9a7b332e6b7">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_sportgebouw_generalisatie_recreatiegebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Sportgebouw⁩ → ⁨Recreatiegebouw⁩)</title>
+      <g>
+        <rect x="640.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="642.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="279b5fc2-3305-4cef-94c6-778cc19ae731">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_toren_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Toren⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="2072.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2074.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="dcf0a957-5d84-4a4e-83b8-55615021e1ac">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_klokkentoren_generalisatie_toren">
+      <title>⁨«Generalisatie»⁩ (⁨Klokkentoren⁩ → ⁨Toren⁩)</title>
+      <g>
+        <rect x="2072.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="2074.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="d9e670f9-a5cb-4561-b700-a67c942d4256">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_vestingsgebouw_generalisatie_pand">
+      <title>⁨«Generalisatie»⁩ (⁨Vestingsgebouw⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="3230.5" y="1066" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3232.5" y="1079" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f2927e42-c568-4572-b82d-f84a616c625b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fort_generalisatie_vestingsgebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Fort⁩ → ⁨Vestingsgebouw⁩)</title>
+      <g>
+        <rect x="3230.5" y="1220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="3232.5" y="1233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="cf034e2d-2e32-44c2-9c56-fdb76d0a2cbe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="1392.5" y="730.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1394.5" y="743.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="614e10d8-7cfd-47aa-b201-16316d8ab846">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_generalisatie_gebouw">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Gebouw⁩)</title>
+      <g>
+        <rect x="1756.5" y="730.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1758.5" y="743.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="1322.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1324.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="1462.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1464.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b7f1057c-da7d-43ff-8aaf-c116b965a619">
+    <title>⁨«Generalisatie»⁩ (⁨Gebouw⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="1756.5" y="560.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1758.5" y="573.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="1252.5" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1254.5" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="1454.5" y="316.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1456.5" y="329.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="1678" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="1680" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="719e27ee-81d3-41a1-b6d5-63a8874d5ae6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bijgebouw">
+      <title>Bijgebouw</title>
+      <rect x="2746" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2746.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2747" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2849.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2840.81" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="90.38" lengthAdjust="spacingAndGlyphs">Bijgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="c11f0223-0a13-4b4c-8b29-ba9a51435834">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bedrijfsgebouw">
+      <title>Bedrijfsgebouw</title>
+      <rect x="212" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="212.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="213" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="315.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="284.33" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="135.33" lengthAdjust="spacingAndGlyphs">Bedrijfsgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="ff722bf0-77b9-49aa-b949-eb72ea8afbb9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_doelgroepengebouw">
+      <title>Doelgroepengebouw</title>
+      <rect x="2360" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2360.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2361" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2463.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2409.89" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="180.2" lengthAdjust="spacingAndGlyphs">Doelgroepengebouw</text>
+    </a>
+  </g>
+  <g data-md-element="e3c62eb1-29c1-46a0-a885-723d176365aa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gebedsgebouw">
+      <title>Gebedsgebouw</title>
+      <rect x="1065" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1065.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1066" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1168.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1136.98" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="136.03" lengthAdjust="spacingAndGlyphs">Gebedsgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="9661c3a3-3044-4fe7-b9d2-959b91f3d270">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_installatiegebouw">
+      <title>Installatiegebouw</title>
+      <rect x="3518" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3518.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3519" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3621.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3582.06" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="151.88" lengthAdjust="spacingAndGlyphs">Installatiegebouw</text>
+    </a>
+  </g>
+  <g data-md-element="98723c26-e65a-44af-9b1c-2852a2ee11b6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_recreatiegebouw">
+      <title>Recreatiegebouw</title>
+      <rect x="542" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="542.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="543" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="645.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="606.66" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="150.69" lengthAdjust="spacingAndGlyphs">Recreatiegebouw</text>
+    </a>
+  </g>
+  <g data-md-element="e2b57ffd-a071-41e3-99fe-cfc78ba46f92">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_sportgebouw">
+      <title>Sportgebouw</title>
+      <rect x="542" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="542.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="543" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="645.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="623.83" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="116.33" lengthAdjust="spacingAndGlyphs">Sportgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="3c41eb2d-dc47-49e7-ab5c-dba89c00a309">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_toren">
+      <title>Toren</title>
+      <rect x="1974" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1974.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1975" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2077.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2089.38" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="49.23" lengthAdjust="spacingAndGlyphs">Toren</text>
+    </a>
+  </g>
+  <g data-md-element="4bc52092-6afd-431f-8df5-e36365c1ac78">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_vestingsgebouw">
+      <title>Vestingsgebouw</title>
+      <rect x="3132" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3132.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3133" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3235.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3200.06" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="143.88" lengthAdjust="spacingAndGlyphs">Vestingsgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="44edc5f6-a832-45d9-8bdc-4693b58d5c42">
+    <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand">
+      <title>Pand</title>
+      <rect x="1588" y="798" width="280" height="178" rx="2" fill="#f5f7fd"/>
+      <rect x="1588.5" y="798.5" width="279" height="177" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1589" y="799" width="278" height="63.5" fill="#66718b"/>
+      <line x1="1589" y1="862" x2="1867" y2="862" stroke="#66718b" stroke-width="1"/>
+      <text x="1691.05" y="815" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1706.17" y="836" font-size="18" font-weight="500" fill="#ffffff" textLength="43.66" lengthAdjust="spacingAndGlyphs">Pand</text>
+      <text x="1678.78" y="853.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="98.44" lengthAdjust="spacingAndGlyphs">(from Gebouwen)</text>
+      <text x="1597" y="882.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="ba49d82b-2575-4a18-b496-8defd8a0b3b8">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_attribuutsoort_aard_pand">
+        <title>aardPand</title>
+        <text x="1597" y="901.5" font-size="14" font-weight="600" fill="#000000" textLength="64.33" lengthAdjust="spacingAndGlyphs">aardPand</text>
+        <text x="1661.33" y="901.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1669.8" y="901.5" font-size="14" fill="#000000" textLength="64.78" lengthAdjust="spacingAndGlyphs">AardPand</text>
+      </a>
+    </g>
+    <g data-md-element="47da8f7a-ce8d-41d1-b991-8492c608df31">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar">
+        <title>oorspronkelijkBouwjaar</title>
+        <text x="1597" y="921.5" font-size="14" font-weight="600" fill="#000000" textLength="159.66" lengthAdjust="spacingAndGlyphs">oorspronkelijkBouwjaar</text>
+        <text x="1756.66" y="921.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1765.13" y="921.5" font-size="14" fill="#000000" textLength="29.86" lengthAdjust="spacingAndGlyphs">Year</text>
+      </a>
+    </g>
+    <g data-md-element="5ba084a8-af20-4ad0-af8e-1b3fde78f31c">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="1597" y="941.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="1634.25" y="941.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1642.72" y="941.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="1751.31" y="941.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="e3537ba8-2b66-45ea-a97e-e549ca71fce0">
+      <a href="#informatiemodel_imibro_conceptueel_domein_gebouwen_objecttype_pand_attribuutsoort_indicatie_open_constructie">
+        <title>indicatieOpenConstructie</title>
+        <text x="1597" y="961.5" font-size="14" font-weight="600" fill="#000000" textLength="173.41" lengthAdjust="spacingAndGlyphs">indicatieOpenConstructie</text>
+        <text x="1770.41" y="961.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1778.88" y="961.5" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="e7452541-acc2-4cf3-8663-7e7ec3c5a050">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="1294" y="628" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="1294.5" y="628.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1295" y="629" width="278" height="62.5" fill="#66718b"/>
+      <text x="1397.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1383.92" y="666" font-size="18" font-weight="500" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="1402.34" y="683.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="b62020d5-7481-437d-b09c-656ee55e2bd9">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_gebouw">
+      <title>Gebouw</title>
+      <rect x="1641" y="628" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1641.5" y="628.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1642" y="629" width="312" height="62.5" fill="#00826b"/>
+      <text x="1761.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1762.11" y="666" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="71.78" lengthAdjust="spacingAndGlyphs">Gebouw</text>
+      <text x="1654.11" y="683.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="1224" y="385" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="1224.5" y="385.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1225" y="386" width="278" height="63.5" fill="#66718b"/>
+      <line x1="1225" y1="449" x2="1503" y2="449" stroke="#66718b" stroke-width="1"/>
+      <text x="1327.05" y="402" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1311.88" y="423" font-size="18" font-weight="500" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="1332.34" y="440.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="1233" y="469.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="1233" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="1274.95" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1283.42" y="488.5" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="1233" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="1301.98" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1310.45" y="508.5" font-size="14" fill="#000000" textLength="72.34" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+        <text x="1386.8" y="508.5" font-size="14" fill="#000000" textLength="31" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="50512610-75a0-4946-88ea-260ecf19cdd7">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="1562.5" y="421.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1563" y="422" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1563.5" y="422.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1682.55" y="438.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1669.42" y="459.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="1575.61" y="477" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="1154" y="202.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="1154.5" y="203" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1155" y="203.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="1257.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1265.72" y="240.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="1262.34" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="1484" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1484.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1485" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="1604.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1588.88" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="1497.11" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="1389" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="1389.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="1390" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="1509.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1500.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="1402.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="eee8cb25-47b9-4912-9cb1-70ff6e9495c4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_woongebouw">
+      <title>Woongebouw</title>
+      <rect x="1396" y="1535.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1396.5" y="1536" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1397" y="1536.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1499.05" y="1552.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1476.39" y="1573.5" font-size="18" font-weight="500" fill="#ffffff" textLength="119.2" lengthAdjust="spacingAndGlyphs">Woongebouw</text>
+    </a>
+  </g>
+  <g data-md-element="3db711bf-2998-4d67-bf37-ac21415c1313">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_overkapping">
+      <title>Overkapping</title>
+      <rect x="1396" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1396.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1397" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1499.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1480.66" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="110.69" lengthAdjust="spacingAndGlyphs">Overkapping</text>
+    </a>
+  </g>
+  <g data-md-element="1f995bfb-d439-46a9-9503-26dda7d45171">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_multigebouw">
+      <title>Multigebouw</title>
+      <rect x="1396" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1396.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1397" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1499.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1479.89" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="112.2" lengthAdjust="spacingAndGlyphs">Multigebouw</text>
+    </a>
+  </g>
+  <g data-md-element="da5339f0-aca4-41d2-8d0c-493298bc1b2c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kantoorgebouw">
+      <title>Kantoorgebouw</title>
+      <rect x="1396" y="1133.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1396.5" y="1134" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1397" y="1134.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1499.05" y="1150.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1467.39" y="1171.5" font-size="18" font-weight="500" fill="#ffffff" textLength="137.22" lengthAdjust="spacingAndGlyphs">Kantoorgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="d7d1fe33-2614-4607-9ade-1b317e7d8783">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kasteel">
+      <title>Kasteel</title>
+      <rect x="2940" y="1535.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2940.5" y="1536" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2941" y="1536.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3043.05" y="1552.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3048.03" y="1573.5" font-size="18" font-weight="500" fill="#ffffff" textLength="63.94" lengthAdjust="spacingAndGlyphs">Kasteel</text>
+    </a>
+  </g>
+  <g data-md-element="38cdc735-9d6c-4ae6-b784-8d95c2303c7a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fort">
+      <title>Fort</title>
+      <rect x="2940" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2940.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2941" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3043.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3062.88" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="34.23" lengthAdjust="spacingAndGlyphs">Fort</text>
+    </a>
+  </g>
+  <g data-md-element="959a54a7-e969-472c-966e-4e657072b235">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bunker">
+      <title>Bunker</title>
+      <rect x="2940" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2940.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2941" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3043.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3049.66" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="60.67" lengthAdjust="spacingAndGlyphs">Bunker</text>
+    </a>
+  </g>
+  <g data-md-element="e8233ac2-cef6-4a3c-ad8e-817843336f3a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_watertoren">
+      <title>Watertoren</title>
+      <rect x="1782" y="1783.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1782.5" y="1784" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1783" y="1784.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1885.05" y="1800.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1874.02" y="1821.5" font-size="18" font-weight="500" fill="#ffffff" textLength="95.95" lengthAdjust="spacingAndGlyphs">Watertoren</text>
+    </a>
+  </g>
+  <g data-md-element="7d07206f-3fb2-48ab-9dd2-5bd650c9703d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_vuurtoren">
+      <title>Vuurtoren</title>
+      <rect x="1782" y="1659.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1782.5" y="1660" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1783" y="1660.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1885.05" y="1676.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1878.73" y="1697.5" font-size="18" font-weight="500" fill="#ffffff" textLength="86.53" lengthAdjust="spacingAndGlyphs">Vuurtoren</text>
+    </a>
+  </g>
+  <g data-md-element="680a2e66-0518-4779-b844-9ca70a00e5fb">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_uitkijktoren">
+      <title>Uitkijktoren</title>
+      <rect x="1782" y="1535.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1782.5" y="1536" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1783" y="1536.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1885.05" y="1552.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1872.97" y="1573.5" font-size="18" font-weight="500" fill="#ffffff" textLength="98.05" lengthAdjust="spacingAndGlyphs">Uitkijktoren</text>
+    </a>
+  </g>
+  <g data-md-element="f5e3a506-3c43-4fc7-8f9d-f028e9ccd2b1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_klokkentoren">
+      <title>Klokkentoren</title>
+      <rect x="1782" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1782.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1783" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1885.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1865.13" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="113.75" lengthAdjust="spacingAndGlyphs">Klokkentoren</text>
+    </a>
+  </g>
+  <g data-md-element="f1375828-47bd-42da-8bf3-3fc46bbc068b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fabrieksschoorsteen">
+      <title>Fabrieksschoorsteen</title>
+      <rect x="1782" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1782.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1783" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1885.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1831.61" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="180.78" lengthAdjust="spacingAndGlyphs">Fabrieksschoorsteen</text>
+    </a>
+  </g>
+  <g data-md-element="be2391d0-ff0e-4bdd-952b-34998be70347">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gemaalgebouw">
+      <title>Gemaalgebouw</title>
+      <rect x="3326" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3326.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3327" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3429.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3398.75" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="134.48" lengthAdjust="spacingAndGlyphs">Gemaalgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="40b59da1-6956-45e6-8fdd-d166a93585d8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_energiecentrale">
+      <title>Energiecentrale</title>
+      <rect x="3326" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="3326.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="3327" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="3429.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="3398.36" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="135.27" lengthAdjust="spacingAndGlyphs">Energiecentrale</text>
+    </a>
+  </g>
+  <g data-md-element="24bcf7e0-98a4-4977-94a6-ee9f3cf6925c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_tempel">
+      <title>Tempel</title>
+      <rect x="873" y="1907.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1908" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1908.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1924.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="981.42" y="1945.5" font-size="18" font-weight="500" fill="#ffffff" textLength="63.14" lengthAdjust="spacingAndGlyphs">Tempel</text>
+    </a>
+  </g>
+  <g data-md-element="cb4b652f-5e40-43ea-b12f-58ccea38dbdd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_synagoge">
+      <title>Synagoge</title>
+      <rect x="873" y="1783.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1784" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1784.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1800.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="969.59" y="1821.5" font-size="18" font-weight="500" fill="#ffffff" textLength="86.8" lengthAdjust="spacingAndGlyphs">Synagoge</text>
+    </a>
+  </g>
+  <g data-md-element="7c4d1278-6dbd-4280-9f16-05a44fdbc1d9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_moskee">
+      <title>Moskee</title>
+      <rect x="873" y="1659.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1660" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1660.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1676.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="979.09" y="1697.5" font-size="18" font-weight="500" fill="#ffffff" textLength="67.81" lengthAdjust="spacingAndGlyphs">Moskee</text>
+    </a>
+  </g>
+  <g data-md-element="f911b151-9f80-4b52-beb9-884ea069146c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_klooster">
+      <title>Klooster</title>
+      <rect x="873" y="1535.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1536" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1536.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1552.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="977.08" y="1573.5" font-size="18" font-weight="500" fill="#ffffff" textLength="71.84" lengthAdjust="spacingAndGlyphs">Klooster</text>
+    </a>
+  </g>
+  <g data-md-element="ca853f08-cb45-4d4f-b0f4-aa2403a53f48">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kerkgebouw">
+      <title>Kerkgebouw</title>
+      <rect x="873" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="958.69" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="108.63" lengthAdjust="spacingAndGlyphs">Kerkgebouw</text>
+    </a>
+  </g>
+  <g data-md-element="0d0ffd6e-a18a-4098-81d6-82c20bbe438b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kapel">
+      <title>Kapel</title>
+      <rect x="873" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="873.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="874" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="976.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="988.58" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="48.84" lengthAdjust="spacingAndGlyphs">Kapel</text>
+    </a>
+  </g>
+  <g data-md-element="95d22895-17ea-4c9a-859e-ad605aa93160">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kazerne">
+      <title>Kazerne</title>
+      <rect x="2168" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2168.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2169" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2271.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2272.23" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="71.53" lengthAdjust="spacingAndGlyphs">Kazerne</text>
+    </a>
+  </g>
+  <g data-md-element="91e8b256-dea0-4973-a6cb-14cec59fcdfc">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_gevangenis">
+      <title>Gevangenis</title>
+      <rect x="2168" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2168.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2169" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2271.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2257.13" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="101.75" lengthAdjust="spacingAndGlyphs">Gevangenis</text>
+    </a>
+  </g>
+  <g data-md-element="e3b47175-a34d-45e3-b9c2-ba63b4219035">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_voertuigenstalling">
+      <title>Voertuigenstalling</title>
+      <rect x="20" y="2279.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="2280" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="2280.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="2296.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="81.86" y="2317.5" font-size="18" font-weight="500" fill="#ffffff" textLength="156.27" lengthAdjust="spacingAndGlyphs">Voertuigenstalling</text>
+    </a>
+  </g>
+  <g data-md-element="05b12f09-e507-4299-8e86-2032b8c8405c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_stal">
+      <title>Stal</title>
+      <rect x="20" y="2155.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="2156" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="2156.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="2172.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="143.69" y="2193.5" font-size="18" font-weight="500" fill="#ffffff" textLength="32.61" lengthAdjust="spacingAndGlyphs">Stal</text>
+    </a>
+  </g>
+  <g data-md-element="0796d331-2e79-4211-9183-7ca82c2d0fe9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_parkeergarage">
+      <title>Parkeergarage</title>
+      <rect x="20" y="2031.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="2032" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="2032.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="2048.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="96.72" y="2069.5" font-size="18" font-weight="500" fill="#ffffff" textLength="126.56" lengthAdjust="spacingAndGlyphs">Parkeergarage</text>
+    </a>
+  </g>
+  <g data-md-element="33283ede-012b-4093-8fe2-4f000eab3b78">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_molen">
+      <title>Molen</title>
+      <rect x="20" y="1907.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1908" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1908.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1924.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="133.38" y="1945.5" font-size="18" font-weight="500" fill="#ffffff" textLength="53.25" lengthAdjust="spacingAndGlyphs">Molen</text>
+    </a>
+  </g>
+  <g data-md-element="f8ca9ebf-e4ce-4dea-b737-32017cbd2873">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_loods">
+      <title>Loods</title>
+      <rect x="20" y="1783.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1784" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1784.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1800.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="133.63" y="1821.5" font-size="18" font-weight="500" fill="#ffffff" textLength="52.75" lengthAdjust="spacingAndGlyphs">Loods</text>
+    </a>
+  </g>
+  <g data-md-element="a488fe36-a785-40da-882c-f61cf654602a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_kas">
+      <title>Kas</title>
+      <rect x="20" y="1659.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1660" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1660.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1676.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="143.84" y="1697.5" font-size="18" font-weight="500" fill="#ffffff" textLength="32.3" lengthAdjust="spacingAndGlyphs">Kas</text>
+    </a>
+  </g>
+  <g data-md-element="bbac6dad-469c-41da-9064-5495ac6a8f04">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_hangar">
+      <title>Hangar</title>
+      <rect x="20" y="1535.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1536" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1536.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1552.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="128.59" y="1573.5" font-size="18" font-weight="500" fill="#ffffff" textLength="62.8" lengthAdjust="spacingAndGlyphs">Hangar</text>
+    </a>
+  </g>
+  <g data-md-element="54114972-6e5b-4410-b28a-4bc2d17bcef2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_fabriek">
+      <title>Fabriek</title>
+      <rect x="20" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="128.08" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="63.84" lengthAdjust="spacingAndGlyphs">Fabriek</text>
+    </a>
+  </g>
+  <g data-md-element="90bb8c53-144f-47cf-864a-8e8876102ddf">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij">
+      <title>Boerderij</title>
+      <rect x="20" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="121.11" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="77.77" lengthAdjust="spacingAndGlyphs">Boerderij</text>
+    </a>
+  </g>
+  <g data-md-element="67922af2-555d-47c9-a465-90c7451c78e5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_schuur">
+      <title>Schuur</title>
+      <rect x="2554" y="1411.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2554.5" y="1412" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2555" y="1412.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2657.05" y="1428.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2663.27" y="1449.5" font-size="18" font-weight="500" fill="#ffffff" textLength="61.47" lengthAdjust="spacingAndGlyphs">Schuur</text>
+    </a>
+  </g>
+  <g data-md-element="50475b7b-e7ab-45f7-aef5-821b6a624f2a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_garage">
+      <title>Garage</title>
+      <rect x="2554" y="1287.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="2554.5" y="1288" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="2555" y="1288.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="2657.05" y="1304.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="2662.73" y="1325.5" font-size="18" font-weight="500" fill="#ffffff" textLength="62.52" lengthAdjust="spacingAndGlyphs">Garage</text>
+    </a>
+  </g>
+</svg>

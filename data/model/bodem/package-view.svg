@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 763 697" width="763" height="697" role="group" aria-label="Package View (Bodem)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="763" height="697" fill="#ffffff"/>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M255.5 203L255.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+    <path d="M255.5 203L255.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M483.5 203L483.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+      <path d="M483.5 203L483.5 85" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="84072a30-8b64-4197-b1c7-1adb662edf57">
+    <a href="#informatiemodel_imibro_conceptueel_domein_bodem_objecttype_onbegroeide_grond_generalisatie_bodem">
+      <title>⁨«Generalisatie»⁩ (⁨OnbegroeideGrond⁩ → ⁨Bodem⁩)</title>
+      <path d="M297.5 628L297.5 486" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+      <path d="M297.5 628L297.5 486" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="61291f0f-d924-4929-9ba0-c0f905a066e0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_bodem_objecttype_onbegroeide_grond_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨OnbegroeideGrond⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M515.5 628L515.5 523" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+      <path d="M515.5 628L515.5 523" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0792cd74-de63-43b4-821c-d3629fdc61b2">
+    <title>⁨«Generalisatie»⁩ (⁨Bodem⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M177.5 421L177.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+    <path d="M177.5 421L177.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M400.5 385L400.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+      <path d="M400.5 385L400.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M602.5 385L602.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-cb216991-86ab-3daa-a0aa-5d877d597249-triangle-hollow)"/>
+      <path d="M602.5 385L602.5 268" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="214" y="135" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="216" y="148" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="441.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="443.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="84072a30-8b64-4197-b1c7-1adb662edf57">
+    <a href="#informatiemodel_imibro_conceptueel_domein_bodem_objecttype_onbegroeide_grond_generalisatie_bodem">
+      <title>⁨«Generalisatie»⁩ (⁨OnbegroeideGrond⁩ → ⁨Bodem⁩)</title>
+      <g>
+        <rect x="255.5" y="547.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="257.5" y="560.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="61291f0f-d924-4929-9ba0-c0f905a066e0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_bodem_objecttype_onbegroeide_grond_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨OnbegroeideGrond⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="474.25" y="565.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="476.25" y="578.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0792cd74-de63-43b4-821c-d3629fdc61b2">
+    <title>⁨«Generalisatie»⁩ (⁨Bodem⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="135.5" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="137.5" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="359" y="316.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="361" y="329.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="561" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="563" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="06ae4cf7-7d15-4e7f-be22-d0a11471c6ba">
+    <a href="#informatiemodel_imibro_conceptueel_domein_bodem_objecttype_onbegroeide_grond">
+      <title>OnbegroeideGrond</title>
+      <rect x="289" y="628" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="289.5" y="628.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="290" y="629" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="392.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="346.66" y="666" font-size="18" font-weight="500" fill="#ffffff" textLength="164.69" lengthAdjust="spacingAndGlyphs">OnbegroeideGrond</text>
+    </a>
+  </g>
+  <g data-md-element="d46df904-7a53-4485-80a0-4df782e5154a">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_bodem">
+      <title>Bodem</title>
+      <rect x="20" y="421.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="20.5" y="422" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="21" y="422.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="140.05" y="438.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="146.8" y="459.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="60.39" lengthAdjust="spacingAndGlyphs">Bodem</text>
+      <text x="33.11" y="477" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="392.5" y="385" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="393" y="385.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="393.5" y="386" width="278" height="63.5" fill="#66718b"/>
+      <line x1="393.5" y1="449" x2="671.5" y2="449" stroke="#66718b" stroke-width="1"/>
+      <text x="495.55" y="402" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="480.38" y="423" font-size="18" font-weight="500" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="500.84" y="440.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="401.5" y="469.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="401.5" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="443.45" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="451.92" y="488.5" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="401.5" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="470.48" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="478.95" y="508.5" font-size="14" fill="#000000" textLength="72.34" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+        <text x="555.3" y="508.5" font-size="14" fill="#000000" textLength="31" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="98.5" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="99" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="99.5" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="218.55" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="203.38" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="111.61" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="177" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="177.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="178" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="297.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="288.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="190.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="462.5" y="202.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="463" y="203" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="463.5" y="203.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="565.55" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="574.22" y="240.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="570.84" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,552 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1614 1577" width="1614" height="1577" role="group" aria-label="Package View (Water)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1614" height="1577" fill="#ffffff"/>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <path d="M554.25 202.5L554.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M554.25 202.5L554.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M790.25 202.5L790.25 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+    <path d="M790.25 202.5L790.25 85.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="c83079c6-f9d3-4247-aa5c-9d614a62d0c4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watervlakte_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Watervlakte⁩ → ⁨Oppervlaktewater⁩)</title>
+      <path d="M352.25 804.5L 352.25,732.5Q 352.25,727.5 357.25,727.5L 663.25,727.5Q 668.25,727.5 668.25,722.5L668.25 677.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M352.25 804.5L 352.25,732.5Q 352.25,727.5 357.25,727.5L 663.25,727.5Q 668.25,727.5 668.25,722.5L668.25 677.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="289b03ea-f252-4c40-b6d4-85dff5d1273d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watergang_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Watergang⁩ → ⁨Oppervlaktewater⁩)</title>
+      <path d="M738.25 804.5L738.25 677.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M738.25 804.5L738.25 677.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="bc54ca5e-6da7-4121-82cc-ee6a2398123d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_getijdengebied_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Getijdengebied⁩ → ⁨Oppervlaktewater⁩)</title>
+      <path d="M1124.25 831.5L 1124.25,732.5Q 1124.25,727.5 1119.25,727.5L 813.25,727.5Q 808.25,727.5 808.25,722.5L808.25 677.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M1124.25 831.5L 1124.25,732.5Q 1124.25,727.5 1119.25,727.5L 813.25,727.5Q 808.25,727.5 808.25,722.5L808.25 677.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e5a55b42-c115-49c4-840f-96abfd27c0f6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_greppel_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Greppel⁩ → ⁨Oppervlaktewater⁩)</title>
+      <path d="M1454.25 831.5L 1454.25,722.5Q 1454.25,717.5 1449.25,717.5L 883.25,717.5Q 878.25,717.5 878.25,712.5L878.25 677.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M1454.25 831.5L 1454.25,722.5Q 1454.25,717.5 1449.25,717.5L 883.25,717.5Q 878.25,717.5 878.25,712.5L878.25 677.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8d0d52b6-7ca9-4704-9cff-1b2dd1a0956c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_oppervlaktewater_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M641.25 628.5L641.25 523.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M641.25 628.5L641.25 523.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4d593fb9-d1e6-468a-827b-358fba86f249">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_oppervlaktewater_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨Oppervlaktewater⁩)</title>
+      <path d="M860.25 628.5L860.25 486.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M860.25 628.5L860.25 486.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="de98fdd2-454f-4f03-b6f8-89cb9c73b7ae">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_meer_generalisatie_watervlakte">
+      <title>⁨«Generalisatie»⁩ (⁨Meer⁩ → ⁨Watervlakte⁩)</title>
+      <path d="M160.25 1011.5L 160.25,991.5Q 160.25,986.5 165.25,986.5L 347.25,986.5Q 352.25,986.5 352.25,981.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M160.25 1011.5L 160.25,991.5Q 160.25,986.5 165.25,986.5L 347.25,986.5Q 352.25,986.5 352.25,981.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0e240709-285e-4fdd-8bfe-1185f2100e6d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_vijver_generalisatie_watervlakte">
+      <title>⁨Vijver⁩ → ⁨Watervlakte⁩</title>
+      <path d="M160.25 1383.5L 160.25,1363.5Q 160.25,1358.5 165.25,1358.5L 347.25,1358.5Q 352.25,1358.5 352.25,1353.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M160.25 1383.5L 160.25,1363.5Q 160.25,1358.5 165.25,1358.5L 347.25,1358.5Q 352.25,1358.5 352.25,1353.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="42cfead9-0541-4be3-8f73-8fd2d76773e2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_plas_generalisatie_watervlakte">
+      <title>⁨Plas⁩ → ⁨Watervlakte⁩</title>
+      <path d="M160.25 1135.5L 160.25,1115.5Q 160.25,1110.5 165.25,1110.5L 347.25,1110.5Q 352.25,1110.5 352.25,1105.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M160.25 1135.5L 160.25,1115.5Q 160.25,1110.5 165.25,1110.5L 347.25,1110.5Q 352.25,1110.5 352.25,1105.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="505216b9-a00c-4764-89ee-7b9868bd821f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_ven_generalisatie_watervlakte">
+      <title>⁨Ven⁩ → ⁨Watervlakte⁩</title>
+      <path d="M160.25 1259.5L 160.25,1239.5Q 160.25,1234.5 165.25,1234.5L 347.25,1234.5Q 352.25,1234.5 352.25,1229.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M160.25 1259.5L 160.25,1239.5Q 160.25,1234.5 165.25,1234.5L 347.25,1234.5Q 352.25,1234.5 352.25,1229.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5ec177f3-66b0-4cff-a610-41d08c765d89">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_zee_generalisatie_watervlakte">
+      <title>⁨Zee⁩ → ⁨Watervlakte⁩</title>
+      <path d="M160.25 1507.5L 160.25,1487.5Q 160.25,1482.5 165.25,1482.5L 347.25,1482.5Q 352.25,1482.5 352.25,1477.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M160.25 1507.5L 160.25,1487.5Q 160.25,1482.5 165.25,1482.5L 347.25,1482.5Q 352.25,1482.5 352.25,1477.5L352.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9a4a2bb7-5396-460e-b02e-b38e51242059">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_kanaal_generalisatie_watergang">
+      <title>⁨«Generalisatie»⁩ (⁨Kanaal⁩ → ⁨Watergang⁩)</title>
+      <path d="M546.25 1259.5L 546.25,1239.5Q 546.25,1234.5 551.25,1234.5L 733.25,1234.5Q 738.25,1234.5 738.25,1229.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M546.25 1259.5L 546.25,1239.5Q 546.25,1234.5 551.25,1234.5L 733.25,1234.5Q 738.25,1234.5 738.25,1229.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c26b7b09-d2f9-4952-9717-1928810c0edd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_rivier_generalisatie_watergang">
+      <title>⁨Rivier⁩ → ⁨Watergang⁩</title>
+      <path d="M546.25 1383.5L 546.25,1363.5Q 546.25,1358.5 551.25,1358.5L 733.25,1358.5Q 738.25,1358.5 738.25,1353.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M546.25 1383.5L 546.25,1363.5Q 546.25,1358.5 551.25,1358.5L 733.25,1358.5Q 738.25,1358.5 738.25,1353.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0c8a98fc-45c4-4f6f-8fd7-55d7c09853d1">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_beek_generalisatie_watergang">
+      <title>⁨Beek⁩ → ⁨Watergang⁩</title>
+      <path d="M546.25 1011.5L 546.25,991.5Q 546.25,986.5 551.25,986.5L 733.25,986.5Q 738.25,986.5 738.25,981.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M546.25 1011.5L 546.25,991.5Q 546.25,986.5 551.25,986.5L 733.25,986.5Q 738.25,986.5 738.25,981.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="266ed2d2-ee4a-4111-a93f-3d4f553ce013">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_sloot_generalisatie_watergang">
+      <title>⁨Sloot⁩ → ⁨Watergang⁩</title>
+      <path d="M546.25 1507.5L 546.25,1487.5Q 546.25,1482.5 551.25,1482.5L 733.25,1482.5Q 738.25,1482.5 738.25,1477.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M546.25 1507.5L 546.25,1487.5Q 546.25,1482.5 551.25,1482.5L 733.25,1482.5Q 738.25,1482.5 738.25,1477.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="62a82eba-475d-4c88-9368-5f562e140977">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_gracht_generalisatie_watergang">
+      <title>⁨Gracht⁩ → ⁨Watergang⁩</title>
+      <path d="M546.25 1135.5L 546.25,1115.5Q 546.25,1110.5 551.25,1110.5L 733.25,1110.5Q 738.25,1110.5 738.25,1105.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M546.25 1135.5L 546.25,1115.5Q 546.25,1110.5 551.25,1110.5L 733.25,1110.5Q 738.25,1110.5 738.25,1105.5L738.25 906.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ef76f95b-1ddd-4cf2-9454-be148dabb45d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_schor_generalisatie_getijdengebied">
+      <title>⁨«Generalisatie»⁩ (⁨Schor⁩ → ⁨Getijdengebied⁩)</title>
+      <path d="M932.25 1011.5L 932.25,991.5Q 932.25,986.5 937.25,986.5L 1119.25,986.5Q 1124.25,986.5 1124.25,981.5L1124.25 880.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M932.25 1011.5L 932.25,991.5Q 932.25,986.5 937.25,986.5L 1119.25,986.5Q 1124.25,986.5 1124.25,981.5L1124.25 880.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5bc1db0b-ca9f-481c-a12f-563141a34c2c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_slik_generalisatie_getijdengebied">
+      <title>⁨Slik⁩ → ⁨Getijdengebied⁩</title>
+      <path d="M932.25 1135.5L 932.25,1115.5Q 932.25,1110.5 937.25,1110.5L 1119.25,1110.5Q 1124.25,1110.5 1124.25,1105.5L1124.25 880.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M932.25 1135.5L 932.25,1115.5Q 932.25,1110.5 937.25,1110.5L 1119.25,1110.5Q 1124.25,1110.5 1124.25,1105.5L1124.25 880.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M451.25 385.5L451.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M451.25 385.5L451.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M653.25 385.5L653.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+      <path d="M653.25 385.5L653.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ab1f7818-d291-4a68-89cc-3fdbc458764c">
+    <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M876.25 421.5L876.25 267.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34525629-bc17-4daa-8e7e-9e81f88c8c46-triangle-hollow)"/>
+    <path d="M876.25 421.5L876.25 267.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_generalisatie_geo_object">
+      <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+      <g>
+        <rect x="512.5" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="514.5" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="748.25" y="133.75" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="750.25" y="146.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="c83079c6-f9d3-4247-aa5c-9d614a62d0c4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watervlakte_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Watervlakte⁩ → ⁨Oppervlaktewater⁩)</title>
+      <g>
+        <rect x="310.5" y="737" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="750" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="289b03ea-f252-4c40-b6d4-85dff5d1273d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watergang_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Watergang⁩ → ⁨Oppervlaktewater⁩)</title>
+      <g>
+        <rect x="696.5" y="737" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="698.5" y="750" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="bc54ca5e-6da7-4121-82cc-ee6a2398123d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_getijdengebied_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Getijdengebied⁩ → ⁨Oppervlaktewater⁩)</title>
+      <g>
+        <rect x="1082.5" y="737" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1084.5" y="750" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e5a55b42-c115-49c4-840f-96abfd27c0f6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_greppel_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Greppel⁩ → ⁨Oppervlaktewater⁩)</title>
+      <g>
+        <rect x="1412.5" y="737" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1414.5" y="750" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8d0d52b6-7ca9-4704-9cff-1b2dd1a0956c">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_oppervlaktewater_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="599.5" y="565.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="601.5" y="578.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4d593fb9-d1e6-468a-827b-358fba86f249">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_oppervlaktewater_generalisatie_oppervlaktewater">
+      <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨Oppervlaktewater⁩)</title>
+      <g>
+        <rect x="818.25" y="547.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="820.25" y="560.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="de98fdd2-454f-4f03-b6f8-89cb9c73b7ae">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_meer_generalisatie_watervlakte">
+      <title>⁨«Generalisatie»⁩ (⁨Meer⁩ → ⁨Watervlakte⁩)</title>
+      <g>
+        <rect x="310.5" y="944" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="957" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9a4a2bb7-5396-460e-b02e-b38e51242059">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_kanaal_generalisatie_watergang">
+      <title>⁨«Generalisatie»⁩ (⁨Kanaal⁩ → ⁨Watergang⁩)</title>
+      <g>
+        <rect x="696.5" y="944" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="698.5" y="957" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="ef76f95b-1ddd-4cf2-9454-be148dabb45d">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_schor_generalisatie_getijdengebied">
+      <title>⁨«Generalisatie»⁩ (⁨Schor⁩ → ⁨Getijdengebied⁩)</title>
+      <g>
+        <rect x="1082.5" y="944" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1084.5" y="957" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="409.5" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="411.5" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="611.5" y="316.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="613.5" y="329.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="ab1f7818-d291-4a68-89cc-3fdbc458764c">
+    <title>⁨«Generalisatie»⁩ (⁨Oppervlaktewater⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="835" y="317.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="837" y="330.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="e9e25b2a-aef1-498d-9ff7-6bc41ad16532">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_oppervlaktewater">
+      <title>Oppervlaktewater</title>
+      <rect x="633" y="628" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="633.5" y="628.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="634" y="629" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="736.05" y="645" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="696.02" y="666" font-size="18" font-weight="500" fill="#ffffff" textLength="153.95" lengthAdjust="spacingAndGlyphs">Oppervlaktewater</text>
+    </a>
+  </g>
+  <g data-md-element="de508ebd-8ab4-4559-83c4-017b93444f4e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watervlakte">
+      <title>Watervlakte</title>
+      <rect x="212" y="804.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="212.5" y="805" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="213" y="805.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="213" y1="852.5" x2="491" y2="852.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="315.05" y="821.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="300.56" y="842.5" font-size="18" font-weight="500" fill="#ffffff" textLength="102.86" lengthAdjust="spacingAndGlyphs">Watervlakte</text>
+      <text x="221" y="873" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="928389ad-13bc-4770-b5e9-64ceb9243336">
+      <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watervlakte_attribuutsoort_indicatie_primair">
+        <title>indicatiePrimair</title>
+        <text x="221" y="892" font-size="14" font-weight="600" fill="#000000" textLength="106.06" lengthAdjust="spacingAndGlyphs">indicatiePrimair</text>
+        <text x="327.06" y="892" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="335.53" y="892" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2ed04a33-21e3-4da8-bcbb-c7f5a4643a3f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watergang">
+      <title>Watergang</title>
+      <rect x="598" y="804.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="598.5" y="805" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="599" y="805.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="599" y1="852.5" x2="877" y2="852.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="701.05" y="821.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="691.08" y="842.5" font-size="18" font-weight="500" fill="#ffffff" textLength="93.83" lengthAdjust="spacingAndGlyphs">Watergang</text>
+      <text x="607" y="873" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="91b541a6-0cb7-4aff-857a-2d8a8ca643d6">
+      <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_watergang_attribuutsoort_indicatie_primair">
+        <title>indicatiePrimair</title>
+        <text x="607" y="892" font-size="14" font-weight="600" fill="#000000" textLength="106.06" lengthAdjust="spacingAndGlyphs">indicatiePrimair</text>
+        <text x="713.06" y="892" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="721.53" y="892" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="ce5ea523-3ee2-41ce-9371-a57a1983078e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_getijdengebied">
+      <title>Getijdengebied</title>
+      <rect x="984" y="831" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="984.5" y="831.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="985" y="832" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1087.05" y="848" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1058.58" y="869" font-size="18" font-weight="500" fill="#ffffff" textLength="130.84" lengthAdjust="spacingAndGlyphs">Getijdengebied</text>
+    </a>
+  </g>
+  <g data-md-element="30823113-ae6c-4470-abcf-8ab698686fcd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_greppel">
+      <title>Greppel</title>
+      <rect x="1314" y="831" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1314.5" y="831.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1315" y="832" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1417.05" y="848" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1419.98" y="869" font-size="18" font-weight="500" fill="#ffffff" textLength="68.02" lengthAdjust="spacingAndGlyphs">Greppel</text>
+    </a>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="381" y="385" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="381.5" y="385.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="382" y="386" width="278" height="63.5" fill="#66718b"/>
+      <line x1="382" y1="449" x2="660" y2="449" stroke="#66718b" stroke-width="1"/>
+      <text x="484.05" y="402" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="468.88" y="423" font-size="18" font-weight="500" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="489.34" y="440.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="390" y="469.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="390" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="431.95" y="488.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="440.42" y="488.5" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_reeel_object_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="390" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="458.98" y="508.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="467.45" y="508.5" font-size="14" fill="#000000" textLength="72.34" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+        <text x="543.8" y="508.5" font-size="14" fill="#000000" textLength="31" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="011f032f-bc22-4fad-9fc9-ae861370e303">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_oppervlaktewater">
+      <title>Oppervlaktewater</title>
+      <rect x="719.5" y="421.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="720" y="422" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="720.5" y="422.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="839.55" y="438.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="799.52" y="459.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="153.95" lengthAdjust="spacingAndGlyphs">Oppervlaktewater</text>
+      <text x="732.61" y="477" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="311" y="202.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="311.5" y="203" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="312" y="203.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="414.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="422.72" y="240.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="419.34" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="641" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="641.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="642" y="203.5" width="312" height="62.5" fill="#00826b"/>
+      <text x="761.05" y="219.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="745.88" y="240.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="654.11" y="258" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <a href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+      <title>GeoObject</title>
+      <rect x="546" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+      <rect x="546.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+      <rect x="547" y="21" width="312" height="62.5" fill="#00826b"/>
+      <text x="666.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="657.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="559.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+    </a>
+  </g>
+  <g data-md-element="ddf405a2-615f-429d-ab35-71322bac9a4f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_slik">
+      <title>Slik</title>
+      <rect x="792" y="1135.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="792.5" y="1136" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="793" y="1136.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="895.05" y="1152.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="916.61" y="1173.5" font-size="18" font-weight="500" fill="#ffffff" textLength="30.77" lengthAdjust="spacingAndGlyphs">Slik</text>
+    </a>
+  </g>
+  <g data-md-element="410536b1-2074-4050-a525-b5a00aadb0a9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_schor">
+      <title>Schor</title>
+      <rect x="792" y="1011.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="792.5" y="1012" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="793" y="1012.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="895.05" y="1028.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="906.66" y="1049.5" font-size="18" font-weight="500" fill="#ffffff" textLength="50.69" lengthAdjust="spacingAndGlyphs">Schor</text>
+    </a>
+  </g>
+  <g data-md-element="ef38635a-3ace-4cc2-a336-52c1ae41e4e9">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_sloot">
+      <title>Sloot</title>
+      <rect x="406" y="1507.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="406.5" y="1508" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="407" y="1508.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="509.05" y="1524.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="523.97" y="1545.5" font-size="18" font-weight="500" fill="#ffffff" textLength="44.05" lengthAdjust="spacingAndGlyphs">Sloot</text>
+    </a>
+  </g>
+  <g data-md-element="bcd4068f-f810-44af-a78f-542cb3d4211a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_rivier">
+      <title>Rivier</title>
+      <rect x="406" y="1383.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="406.5" y="1384" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="407" y="1384.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="509.05" y="1400.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="521.69" y="1421.5" font-size="18" font-weight="500" fill="#ffffff" textLength="48.63" lengthAdjust="spacingAndGlyphs">Rivier</text>
+    </a>
+  </g>
+  <g data-md-element="11e5276a-d9f5-4e32-859d-a701d940658f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_kanaal">
+      <title>Kanaal</title>
+      <rect x="406" y="1259.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="406.5" y="1260" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="407" y="1260.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="509.05" y="1276.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="516.8" y="1297.5" font-size="18" font-weight="500" fill="#ffffff" textLength="58.41" lengthAdjust="spacingAndGlyphs">Kanaal</text>
+    </a>
+  </g>
+  <g data-md-element="62d27fb1-a090-4715-a37b-65c15124e014">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_gracht">
+      <title>Gracht</title>
+      <rect x="406" y="1135.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="406.5" y="1136" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="407" y="1136.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="509.05" y="1152.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="517.05" y="1173.5" font-size="18" font-weight="500" fill="#ffffff" textLength="57.91" lengthAdjust="spacingAndGlyphs">Gracht</text>
+    </a>
+  </g>
+  <g data-md-element="5423f1b5-037a-466f-a82a-c5bd9c05ad82">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_beek">
+      <title>Beek</title>
+      <rect x="406" y="1011.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="406.5" y="1012" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="407" y="1012.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="509.05" y="1028.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="524.48" y="1049.5" font-size="18" font-weight="500" fill="#ffffff" textLength="43.03" lengthAdjust="spacingAndGlyphs">Beek</text>
+    </a>
+  </g>
+  <g data-md-element="8666b7e5-ff1f-4c82-a6f3-5fb90cd5181f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_zee">
+      <title>Zee</title>
+      <rect x="20" y="1507.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1508" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1508.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1524.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="143.66" y="1545.5" font-size="18" font-weight="500" fill="#ffffff" textLength="32.69" lengthAdjust="spacingAndGlyphs">Zee</text>
+    </a>
+  </g>
+  <g data-md-element="c2153b5a-4856-40dd-b912-01d2331a6be5">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_vijver">
+      <title>Vijver</title>
+      <rect x="20" y="1383.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1384" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1384.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1400.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="135.31" y="1421.5" font-size="18" font-weight="500" fill="#ffffff" textLength="49.38" lengthAdjust="spacingAndGlyphs">Vijver</text>
+    </a>
+  </g>
+  <g data-md-element="e2ff72b4-a1bb-4f70-a378-ef7c3e09e2fe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_ven">
+      <title>Ven</title>
+      <rect x="20" y="1259.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1260" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1260.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1276.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="143.39" y="1297.5" font-size="18" font-weight="500" fill="#ffffff" textLength="33.2" lengthAdjust="spacingAndGlyphs">Ven</text>
+    </a>
+  </g>
+  <g data-md-element="941dde73-b81e-4c35-8c5e-73f8d71bb930">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_plas">
+      <title>Plas</title>
+      <rect x="20" y="1135.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1136" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1136.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1152.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="142" y="1173.5" font-size="18" font-weight="500" fill="#ffffff" textLength="36" lengthAdjust="spacingAndGlyphs">Plas</text>
+    </a>
+  </g>
+  <g data-md-element="28dd6f85-3f86-4d8e-be5e-5e7bdfd5f642">
+    <a href="#informatiemodel_imibro_conceptueel_domein_water_objecttype_meer">
+      <title>Meer</title>
+      <rect x="20" y="1011.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1012" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1012.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="1028.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="137.72" y="1049.5" font-size="18" font-weight="500" fill="#ffffff" textLength="44.55" lengthAdjust="spacingAndGlyphs">Meer</text>
+    </a>
+  </g>
+</svg>

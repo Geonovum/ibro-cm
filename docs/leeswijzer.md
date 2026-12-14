@@ -4,7 +4,7 @@ Het hoofdstuk [[[#toepassingsgebied]]] beschrijft de aanleiding en doelstelling 
 
 In het hoofdstuk [[[#overzicht]]] krijg je een globale introductie op de informatiedomeinen en hun onderlinge samenhang. Dit is een goed startpunt om de structuur van het model te begrijpen.
 
-Voor de gedetailleerde beschrijving van het informatiemodel, ga je naar het hoofdstuk [[[#informatiemodel-conceptueel-model-ibro]]]. Daar vind je alle objecttypen, attributen en relaties, inclusief de MIM-metagegevens.
+Voor de gedetailleerde beschrijving van het informatiemodel, ga je naar het hoofdstuk [[[#informatiemodel_imibro_conceptueel]]]. Daar vind je alle objecttypen, attributen en relaties, inclusief de MIM-metagegevens.
 
 In dit hoofdstuk staan ook de gedetailleerde UML-diagrammen. Je kunt op alle diagrammen klikken om in te zoomen en details van de modellen te bekijken.
 

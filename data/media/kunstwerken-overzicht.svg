@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1310 1158" width="1310" height="1158" role="group" aria-label="Overzicht - Kunstwerken" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1310" height="1158" fill="#ffffff"/>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M1148 615.5L1148 510.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M1053 190.5L1053 85.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="dff8a2e3-9aee-46f0-b213-dc014c2b2745">
+    <title>⁨«Generalisatie»⁩ (⁨Ondertunneling⁩ → ⁨Kunstwerk⁩)</title>
+    <path d="M820 1062.5L820 900.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="fca66cc8-c574-4eab-8d25-71666539bf9d">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerkdeel⁩ → ⁨Constructie⁩)</title>
+    <path d="M1228 1062.5L 1228,740.5Q 1228,735.5 1223,735.5L 1153,735.5Q 1148,735.5 1148,730.5L1148 680.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="0770e147-4513-44dd-96b9-c6683568e836">
+    <title>⁨«Generalisatie»⁩ (⁨Overbrugging⁩ → ⁨Kunstwerk⁩)</title>
+    <path d="M160 1035.5L 160,945.5Q 160,940.5 165,940.5L 681,940.5Q 686,940.5 686,935.5L686 900.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="bf726545-d51a-4921-bc6b-857f77407a76">
+    <title>⁨«Generalisatie»⁩ (⁨WaterstaatkundigKunstwerk⁩ → ⁨Kunstwerk⁩)</title>
+    <path d="M490 1062.5L 490,955.5Q 490,950.5 495,950.5L 748,950.5Q 753,950.5 753,945.5L753 900.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="868930f4-1e1c-4e18-bbd7-65532147f0fa">
+    <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Kunstwerkdeel⁩ → ⁨Kunstwerk⁩)</title>
+    <desc>⁨Kunstwerkdeel⁩: ⁨0..*⁩; ⁨Kunstwerk⁩: ⁨1 «Relatierol doel»⁩</desc>
+    <path d="M1072 1062.5L 1072,947.5Q 1072,942.5 1067,942.5L 906,942.5Q 901,942.5 901,937.5L901 900.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-filled)"/>
+  </g>
+  <g data-md-element="2b599ebd-f210-445d-9e80-d16c0601a90a">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Kunstwerk⁩)</title>
+    <path d="M723 798.5L723 680.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="00db5ad5-6512-499e-97fc-5ef119597335">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <path d="M864 798.5L 864,725.5Q 864,720.5 869,720.5L 1003,720.5Q 1008,720.5 1008,715.5L1008 680.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="2571f995-1351-4796-a65b-189af45b8898">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <path d="M723 615.5L723 474.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+    <path d="M946 615.5L946 474.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M904 409.5L904 255.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M1140 372.5L1140 255.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-6c609c9a-f786-4cff-9ea0-2a63edf2841e-triangle-hollow)"/>
+  </g>
+  <g data-md-element="851a0bdd-da6b-46e7-939d-9fd8833c7acf">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="1106.62" y="548" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="1108.62" y="562.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="1011.62" y="122.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="1013.62" y="136.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="dff8a2e3-9aee-46f0-b213-dc014c2b2745">
+    <title>⁨«Generalisatie»⁩ (⁨Ondertunneling⁩ → ⁨Kunstwerk⁩)</title>
+    <g>
+      <rect x="778.5" y="960" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="780.5" y="974.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="fca66cc8-c574-4eab-8d25-71666539bf9d">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerkdeel⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="1186.25" y="834" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="1188.25" y="848.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="0770e147-4513-44dd-96b9-c6683568e836">
+    <title>⁨«Generalisatie»⁩ (⁨Overbrugging⁩ → ⁨Kunstwerk⁩)</title>
+    <g>
+      <rect x="118.5" y="960" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="120.5" y="974.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="bf726545-d51a-4921-bc6b-857f77407a76">
+    <title>⁨«Generalisatie»⁩ (⁨WaterstaatkundigKunstwerk⁩ → ⁨Kunstwerk⁩)</title>
+    <g>
+      <rect x="448.5" y="960" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="450.5" y="974.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="868930f4-1e1c-4e18-bbd7-65532147f0fa">
+    <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Kunstwerkdeel⁩ → ⁨Kunstwerk⁩)</title>
+    <g>
+      <rect x="1029.75" y="952" width="84.93" height="36.4" fill="#ffffff"/>
+      <text x="1035.6" y="966.1" font-size="10.8" fill="#000000" textLength="73.23" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="1031.75" y="982.3" font-size="10.8" fill="#000000" textLength="80.93" lengthAdjust="spacingAndGlyphs">isOnderdeelVan</text>
+    </g>
+    <g>
+      <text x="911.25" y="913.1" font-size="10.8" fill="#000000" textLength="84.83" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="1082.25" y="1057.1" font-size="10.8" fill="#000000" textLength="18.18" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+    <g>
+      <text x="887.25" y="913.1" font-size="10.8" fill="#000000" textLength="4.4" lengthAdjust="spacingAndGlyphs">1</text>
+    </g>
+  </g>
+  <g data-md-element="2b599ebd-f210-445d-9e80-d16c0601a90a">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Kunstwerk⁩)</title>
+    <g>
+      <rect x="681.12" y="730.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="683.12" y="744.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="00db5ad5-6512-499e-97fc-5ef119597335">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="822.62" y="730.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="824.62" y="744.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2571f995-1351-4796-a65b-189af45b8898">
+    <title>⁨«Generalisatie»⁩ (⁨Kunstwerk⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="681.12" y="548" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="683.12" y="562.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="902342be-2551-456e-818a-0a6ce9033f06">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨Constructie⁩)</title>
+    <g>
+      <rect x="904.62" y="534.75" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="906.62" y="548.85" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="4bea83b1-4eda-4c33-bdc2-176eb05e4d4c">
+    <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="862.62" y="322" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="864.62" y="336.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="1098.37" y="303.75" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="1100.37" y="317.85" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="e7452541-acc2-4cf3-8663-7e7ec3c5a050">
+    <title>Constructie</title>
+    <rect x="938.13" y="615.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+    <rect x="938.63" y="616" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="939.13" y="616.5" width="278" height="62.5" fill="#66718b"/>
+    <text x="1041.18" y="633" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="1028.05" y="654.25" font-size="18" font-weight="500" fill="#ffffff" textLength="100.15" lengthAdjust="spacingAndGlyphs">Constructie</text>
+    <text x="1046.47" y="671.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+  </g>
+  <g data-md-element="7442771b-125c-4d3e-81ae-459a6e93cb51">
+    <title>Kunstwerk</title>
+    <rect x="653.38" y="798" width="280" height="102" rx="2" fill="#f5f7fd"/>
+    <rect x="653.88" y="798.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="654.38" y="799" width="278" height="47.5" fill="#4f73cc"/>
+    <line x1="654.38" y1="846" x2="932.38" y2="846" stroke="#4f73cc" stroke-width="1"/>
+    <text x="756.43" y="815.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="747.35" y="836.75" font-size="18" font-weight="500" fill="#ffffff" textLength="92.07" lengthAdjust="spacingAndGlyphs">Kunstwerk</text>
+    <text x="662.38" y="867" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="21e292a6-64ae-4ccd-9d7c-1d3d5d731a56">
+      <title>naam</title>
+      <text x="662.38" y="885.5" font-size="14" font-weight="600" fill="#000000" textLength="37.23" lengthAdjust="spacingAndGlyphs">naam</text>
+      <text x="699.62" y="885.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="708.09" y="885.5" font-size="14" fill="#000000" textLength="104.6" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      <text x="816.68" y="885.5" font-size="14" fill="#000000" textLength="31.23" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+    </g>
+  </g>
+  <g data-md-element="a6d1a33c-b02c-42e7-8757-583505638ac0">
+    <title>Overbrugging</title>
+    <rect x="20" y="1035.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="1036" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="21" y="1036.5" width="278" height="47.5" fill="#4f73cc"/>
+    <line x1="21" y1="1083.5" x2="299" y2="1083.5" stroke="#4f73cc" stroke-width="1"/>
+    <text x="123.05" y="1053" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="100.32" y="1074.25" font-size="18" font-weight="500" fill="#ffffff" textLength="119.37" lengthAdjust="spacingAndGlyphs">Overbrugging</text>
+    <text x="29" y="1104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="2c0bee95-4076-461a-8edb-5c459128d5da">
+      <title>indicatieBeweegbaar</title>
+      <text x="29" y="1123" font-size="14" font-weight="600" fill="#000000" textLength="142.5" lengthAdjust="spacingAndGlyphs">indicatieBeweegbaar</text>
+      <text x="171.5" y="1123" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="179.97" y="1123" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+    </g>
+  </g>
+  <g data-md-element="6c1b7680-c060-4647-a19c-eac503e2a6b0">
+    <title>Kunstwerkdeel</title>
+    <rect x="1010" y="1062" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="1010.5" y="1062.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="1011" y="1063" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="1113.05" y="1079.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="1085.77" y="1100.75" font-size="18" font-weight="500" fill="#ffffff" textLength="128.47" lengthAdjust="spacingAndGlyphs">Kunstwerkdeel</text>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <title>ReeelObject</title>
+    <rect x="896.13" y="190" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="896.63" y="190.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="897.13" y="191" width="312" height="62.5" fill="#00826b"/>
+    <text x="1016.18" y="207.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="1001.03" y="228.75" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="909.2" y="246" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <title>GeoObject</title>
+    <rect x="896.13" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="896.63" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="897.13" y="21" width="312" height="62.5" fill="#00826b"/>
+    <text x="1016.18" y="37.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="1007.41" y="58.75" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.43" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+    <text x="909.2" y="76" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="f060a810-7d0d-482e-b0ee-567f32d87418">
+    <title>Kunstwerk</title>
+    <rect x="565.63" y="615.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="566.13" y="616" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="566.63" y="616.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="685.68" y="633" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="676.6" y="654.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="92.07" lengthAdjust="spacingAndGlyphs">Kunstwerk</text>
+    <text x="578.7" y="671.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="50512610-75a0-4946-88ea-260ecf19cdd7">
+    <title>Constructie</title>
+    <rect x="644.13" y="409" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="644.63" y="409.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="645.13" y="410" width="312" height="62.5" fill="#00826b"/>
+    <text x="764.18" y="426.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="751.05" y="447.75" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.15" lengthAdjust="spacingAndGlyphs">Constructie</text>
+    <text x="657.2" y="465" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <title>ReeelObject</title>
+    <rect x="1008.13" y="372.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
+    <rect x="1008.63" y="373" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="1009.13" y="373.5" width="278" height="63.5" fill="#66718b"/>
+    <line x1="1009.13" y1="436.5" x2="1287.13" y2="436.5" stroke="#66718b" stroke-width="1"/>
+    <text x="1111.18" y="390" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="1096.03" y="411.25" font-size="18" font-weight="500" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="1116.47" y="428.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    <text x="1017.13" y="457.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <title>status</title>
+      <text x="1017.13" y="476" font-size="14" font-weight="600" fill="#000000" textLength="41.93" lengthAdjust="spacingAndGlyphs">status</text>
+      <text x="1059.07" y="476" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="1067.53" y="476" font-size="14" fill="#000000" textLength="121.83" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <title>geometrie</title>
+      <text x="1017.13" y="496" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="1086.12" y="496" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="1094.59" y="496" font-size="14" fill="#000000" textLength="72.33" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+      <text x="1170.91" y="496" font-size="14" fill="#000000" textLength="30.98" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+    </g>
+  </g>
+  <g data-md-element="9fa6d180-d8d9-447e-8107-4d070c26d5a1">
+    <title>Ondertunneling</title>
+    <rect x="680" y="1062" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="680.5" y="1062.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="681" y="1063" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="783.05" y="1079.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="753.07" y="1100.75" font-size="18" font-weight="500" fill="#ffffff" textLength="133.85" lengthAdjust="spacingAndGlyphs">Ondertunneling</text>
+  </g>
+  <g data-md-element="b91edd8f-4f0c-4405-8c4e-84e5eb573a5a">
+    <title>WaterstaatkundigKunstwerk</title>
+    <rect x="350" y="1062" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="350.5" y="1062.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="351" y="1063" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="453.05" y="1079.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="368.03" y="1100.75" font-size="18" font-weight="500" fill="#ffffff" textLength="243.92" lengthAdjust="spacingAndGlyphs">WaterstaatkundigKunstwerk</text>
+  </g>
+</svg>

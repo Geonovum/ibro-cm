@@ -1,0 +1,607 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2236 1038" width="2236" height="1038" role="group" aria-label="Package View (Netwerk)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="2236" height="1038" fill="#ffffff"/>
+  <g data-md-element="9ae2f948-5f8a-49e1-b655-4403be412788">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte_generalisatie_decimal">
+      <title>⁨«Generalisatie»⁩ (⁨Lengte⁩ → ⁨Decimal⁩)</title>
+      <path d="M264 923L264 740" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M264 923L264 740" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="71ea4d30-d0d8-4a3a-85a2-572acb87420b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpeleLineaireVerwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <path d="M1104 876L1104 759" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M1104 876L1104 759" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3e6d8c3d-d6d6-4388-a514-382b350cd7fa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_generalisatie_netwerkelement">
+      <title>⁨«Generalisatie»⁩ (⁨Verbinding⁩ → ⁨Netwerkelement⁩)</title>
+      <path d="M641 399L 641,379Q 641,374 636,374L 483,374Q 478,374 478,369L478 247" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M641 399L 641,379Q 641,374 636,374L 483,374Q 478,374 478,369L478 247" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="74ab5fe6-5ce8-4d61-9b6a-68f0e7df8b1a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_generalisatie_link">
+      <title>⁨«Generalisatie»⁩ (⁨Verbinding⁩ → ⁨Link⁩)</title>
+      <path d="M801 399L801 255" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M801 399L801 255" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="94f8f1ac-42bd-4002-8fa4-af0c49a092b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkelement_relatiesoort_in_netwerk">
+      <title>⁨«Relatiesoort» inNetwerk⁩ (⁨Netwerkelement⁩ → ⁨Netwerk⁩)</title>
+      <desc>⁨Netwerkelement⁩: ⁨0..*⁩; ⁨Netwerk⁩: ⁨0..*⁩</desc>
+      <path d="M490 198L490 69" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M490 198L490 69" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7a392d1d-6d60-41bb-997a-36a72afc28ae">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_generalisatie_netwerkelement">
+      <title>⁨«Generalisatie»⁩ (⁨Knoop⁩ → ⁨Netwerkelement⁩)</title>
+      <path d="M504 657L 504,627Q 504,622 499,622L 397,622Q 392,622 392,617L392 247" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M504 657L 504,627Q 504,622 499,622L 397,622Q 392,622 392,617L392 247" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e2dd0831-d144-4a1b-8c0e-61dd06ee8ee2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_puntverwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpelePuntverwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <path d="M868 886L868 759" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M868 886L868 759" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2feb7b28-344b-4572-b619-3e289092dc31">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_generalisatie_node">
+      <title>⁨«Generalisatie»⁩ (⁨Knoop⁩ → ⁨Node⁩)</title>
+      <path d="M470 657L 470,637Q 470,632 465,632L 165,632Q 160,632 160,627L160 482" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M470 657L 470,637Q 470,632 465,632L 165,632Q 160,632 160,627L160 482" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="563fb378-87c8-4b4a-ab56-cd07134b9cfe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» uitgaandeVerbinding⁩ (⁨Knoop⁩ → ⁨Verbinding⁩)</title>
+      <desc>⁨Knoop⁩: ⁨0..1⁩; ⁨Verbinding⁩: ⁨0..*⁩</desc>
+      <path d="M538 657L 538,617Q 538,612 533,612L 471,612Q 466,612 466,607L 466,546Q 466,541 471,541L 583,541Q 588,541 588,536L588 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M538 657L 538,617Q 538,612 533,612L 471,612Q 466,612 466,607L 466,546Q 466,541 471,541L 583,541Q 588,541 588,536L588 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f0f793e5-256e-4847-95e9-655b5504ae64">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» inkomendeVerbinding⁩ (⁨Knoop⁩ → ⁨Verbinding⁩)</title>
+      <desc>⁨Knoop⁩: ⁨0..1⁩; ⁨Verbinding⁩: ⁨0..*⁩</desc>
+      <path d="M598 657L 598,546Q 598,541 603,541L 646,541Q 651,541 651,536L651 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M598 657L 598,546Q 598,541 603,541L 646,541Q 651,541 651,536L651 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ca4ad0b6-f165-4ec9-84ed-9c48cceadc21">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Verbinding⁩ → ⁨Knoop⁩)</title>
+      <desc>⁨Verbinding⁩: ⁨0..*⁩; ⁨Knoop⁩: ⁨0..1⁩</desc>
+      <path d="M714 501L 714,602Q 714,607 709,607L 663,607Q 658,607 658,612L658 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M714 501L 714,602Q 714,607 709,607L 663,607Q 658,607 658,612L658 657" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59b2154a-7772-4257-afa6-e3c7c42258ad">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Verbinding⁩ → ⁨Knoop⁩)</title>
+      <desc>⁨Verbinding⁩: ⁨0..*⁩; ⁨Knoop⁩: ⁨0..1⁩</desc>
+      <path d="M777 501L 777,536Q 777,541 782,541L 806,541Q 811,541 811,546L 811,612Q 811,617 806,617L 723,617Q 718,617 718,622L718 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M777 501L 777,536Q 777,541 782,541L 806,541Q 811,541 811,546L 811,612Q 811,617 806,617L 723,617Q 718,617 718,622L718 657" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b106450e-1428-4ff4-a8cf-36d7dd69e5c2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing_relatiesoort_verbinding">
+      <title>⁨«Relatiesoort» verbinding⁩ (⁨Verbindingsverwijzing⁩ → ⁨Verbinding⁩)</title>
+      <desc>⁨Verbindingsverwijzing⁩: ⁨0..*⁩; ⁨Verbinding⁩: ⁨1..1⁩</desc>
+      <path d="M908 657L 908,546Q 908,541 903,541L 841,541Q 836,541 836,536L836 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M908 657L 908,546Q 908,541 903,541L 841,541Q 836,541 836,536L836 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2ab8634b-1c2f-4665-987e-f6c95429b2f0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing_generalisatie_netwerkverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨Verbindingsverwijzing⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <path d="M1064 657L 1064,546Q 1064,541 1069,541L 1208,541Q 1213,541 1213,536L1213 474" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-hollow)"/>
+      <path d="M1064 657L 1064,546Q 1064,541 1069,541L 1208,541Q 1213,541 1213,536L1213 474" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2a662005-8bf6-4532-9987-9ff78242aa56">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkeigenschap_relatiesoort_netwerkverwijzing">
+      <title>⁨«Relatiesoort» netwerkverwijzing⁩ (⁨Netwerkeigenschap⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <desc>⁨Netwerkeigenschap⁩: ⁨0..1⁩; ⁨Netwerkverwijzing⁩: ⁨1..*⁩</desc>
+      <path d="M1316 683L1316 474" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M1316 683L1316 474" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0d01c46b-8b1a-42c9-b8ff-f499c8b441e6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_relatiesoort_heeft_netwerkverwijzing">
+      <title>⁨«Relatiesoort» heeftNetwerkverwijzing⁩ (⁨Object⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <desc>⁨Object⁩: ⁨1⁩; ⁨Netwerkverwijzing⁩: ⁨0..* «Relatierol doel»⁩</desc>
+      <path d="M1646 675L 1646,546Q 1646,541 1641,541L 1425,541Q 1420,541 1420,536L1420 474" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M1646 675L 1646,546Q 1646,541 1641,541L 1425,541Q 1420,541 1420,536L1420 474" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cfd15c0f-1484-4861-9fe4-3ef1bf905a55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkverwijzing_relatiesoort_netwerkelement">
+      <title>⁨«Relatiesoort» netwerkelement⁩ (⁨Netwerkverwijzing⁩ → ⁨Netwerkelement⁩)</title>
+      <desc>⁨Netwerkverwijzing⁩: ⁨0..*⁩; ⁨Netwerkelement⁩: ⁨1..1⁩</desc>
+      <path d="M1317 425L 1317,310Q 1317,305 1312,305L 593,305Q 588,305 588,300L588 247" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-faecabd3-298a-35e3-90bd-b7d8d01b03d8-triangle-filled)"/>
+      <path d="M1317 425L 1317,310Q 1317,305 1312,305L 593,305Q 588,305 588,300L588 247" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="9ae2f948-5f8a-49e1-b655-4403be412788">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte_generalisatie_decimal">
+      <title>⁨«Generalisatie»⁩ (⁨Lengte⁩ → ⁨Decimal⁩)</title>
+      <g>
+        <rect x="222.41" y="808.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="224.41" y="821.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="71ea4d30-d0d8-4a3a-85a2-572acb87420b">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpeleLineaireVerwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <g>
+        <rect x="1062.13" y="807.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1064.13" y="820.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="3e6d8c3d-d6d6-4388-a514-382b350cd7fa">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_generalisatie_netwerkelement">
+      <title>⁨«Generalisatie»⁩ (⁨Verbinding⁩ → ⁨Netwerkelement⁩)</title>
+      <g>
+        <rect x="436.33" y="323" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="438.33" y="336" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="74ab5fe6-5ce8-4d61-9b6a-68f0e7df8b1a">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_generalisatie_link">
+      <title>⁨«Generalisatie»⁩ (⁨Verbinding⁩ → ⁨Link⁩)</title>
+      <g>
+        <rect x="759.78" y="316.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="761.78" y="329.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="94f8f1ac-42bd-4002-8fa4-af0c49a092b8">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkelement_relatiesoort_in_netwerk">
+      <title>⁨«Relatiesoort» inNetwerk⁩ (⁨Netwerkelement⁩ → ⁨Netwerk⁩)</title>
+      <g>
+        <rect x="451.33" y="106.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="453.33" y="119.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="463.81" y="135.69" font-size="10.8" fill="#000000" textLength="52.22" lengthAdjust="spacingAndGlyphs">inNetwerk</text>
+      </g>
+      <g>
+        <text x="499.83" y="192" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="461.83" y="81" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="7a392d1d-6d60-41bb-997a-36a72afc28ae">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_generalisatie_netwerkelement">
+      <title>⁨«Generalisatie»⁩ (⁨Knoop⁩ → ⁨Netwerkelement⁩)</title>
+      <g>
+        <rect x="350" y="434.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="352" y="447.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e2dd0831-d144-4a1b-8c0e-61dd06ee8ee2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_puntverwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpelePuntverwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <g>
+        <rect x="826.38" y="812.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="828.38" y="825.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2feb7b28-344b-4572-b619-3e289092dc31">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_generalisatie_node">
+      <title>⁨«Generalisatie»⁩ (⁨Knoop⁩ → ⁨Node⁩)</title>
+      <g>
+        <rect x="118.5" y="558.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="571.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="563fb378-87c8-4b4a-ab56-cd07134b9cfe">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» uitgaandeVerbinding⁩ (⁨Knoop⁩ → ⁨Verbinding⁩)</title>
+      <g>
+        <rect x="411.5" y="550.5" width="109.17" height="36.38" fill="#ffffff"/>
+        <text x="429.48" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="413.5" y="579.69" font-size="10.8" fill="#000000" textLength="105.17" lengthAdjust="spacingAndGlyphs">uitgaandeVerbinding</text>
+      </g>
+      <g>
+        <text x="547.83" y="650.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="560" y="512.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f0f793e5-256e-4847-95e9-655b5504ae64">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» inkomendeVerbinding⁩ (⁨Knoop⁩ → ⁨Verbinding⁩)</title>
+      <g>
+        <rect x="540.5" y="550.5" width="114.91" height="36.38" fill="#ffffff"/>
+        <text x="561.34" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="542.5" y="579.69" font-size="10.8" fill="#000000" textLength="110.91" lengthAdjust="spacingAndGlyphs">inkomendeVerbinding</text>
+      </g>
+      <g>
+        <text x="608" y="650.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="623" y="512.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="ca4ad0b6-f165-4ec9-84ed-9c48cceadc21">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Verbinding⁩ → ⁨Knoop⁩)</title>
+      <g>
+        <rect x="675.5" y="550.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="677.5" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="686.61" y="579.69" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
+      </g>
+      <g>
+        <text x="686" y="512.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="668.16" y="650.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59b2154a-7772-4257-afa6-e3c7c42258ad">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Verbinding⁩ → ⁨Knoop⁩)</title>
+      <g>
+        <rect x="772.5" y="550.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="774.5" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="784.22" y="579.69" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
+      </g>
+      <g>
+        <text x="749" y="512.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="728.33" y="650.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b106450e-1428-4ff4-a8cf-36d7dd69e5c2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing_relatiesoort_verbinding">
+      <title>⁨«Relatiesoort» verbinding⁩ (⁨Verbindingsverwijzing⁩ → ⁨Verbinding⁩)</title>
+      <g>
+        <rect x="869.5" y="550.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="871.5" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="880.98" y="579.69" font-size="10.8" fill="#000000" textLength="54.22" lengthAdjust="spacingAndGlyphs">verbinding</text>
+      </g>
+      <g>
+        <text x="918" y="650.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="812" y="512.5" font-size="10.8" fill="#000000" textLength="14.08" lengthAdjust="spacingAndGlyphs">1..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2ab8634b-1c2f-4665-987e-f6c95429b2f0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing_generalisatie_netwerkverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨Verbindingsverwijzing⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <g>
+        <rect x="1022" y="558.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1024" y="571.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2a662005-8bf6-4532-9987-9ff78242aa56">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkeigenschap_relatiesoort_netwerkverwijzing">
+      <title>⁨«Relatiesoort» netwerkverwijzing⁩ (⁨Netwerkeigenschap⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <g>
+        <rect x="1267.25" y="550.5" width="97.42" height="36.38" fill="#ffffff"/>
+        <text x="1279.36" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="1269.25" y="579.69" font-size="10.8" fill="#000000" textLength="93.42" lengthAdjust="spacingAndGlyphs">netwerkverwijzing</text>
+      </g>
+      <g>
+        <text x="1325.75" y="677" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="1289.75" y="486" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0d01c46b-8b1a-42c9-b8ff-f499c8b441e6">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object_relatiesoort_heeft_netwerkverwijzing">
+      <title>⁨«Relatiesoort» heeftNetwerkverwijzing⁩ (⁨Object⁩ → ⁨Netwerkverwijzing⁩)</title>
+      <g>
+        <rect x="1583.25" y="550.5" width="125.3" height="36.38" fill="#ffffff"/>
+        <text x="1609.3" y="563.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="1585.25" y="579.69" font-size="10.8" fill="#000000" textLength="121.3" lengthAdjust="spacingAndGlyphs">heeftNetwerkverwijzing</text>
+      </g>
+      <g>
+        <text x="1430.08" y="486" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="1655.75" y="669" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+      <g>
+        <text x="1392.08" y="486" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="cfd15c0f-1484-4861-9fe4-3ef1bf905a55">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkverwijzing_relatiesoort_netwerkelement">
+      <title>⁨«Relatiesoort» netwerkelement⁩ (⁨Netwerkverwijzing⁩ → ⁨Netwerkelement⁩)</title>
+      <g>
+        <rect x="1273.75" y="315" width="86.09" height="36.38" fill="#ffffff"/>
+        <text x="1280.19" y="328" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="1275.75" y="344.19" font-size="10.8" fill="#000000" textLength="82.09" lengthAdjust="spacingAndGlyphs">netwerkelement</text>
+      </g>
+      <g>
+        <text x="1326.75" y="419" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="564.16" y="259" font-size="10.8" fill="#000000" textLength="14.08" lengthAdjust="spacingAndGlyphs">1..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="df349d91-82c0-494e-97ed-eb78b8532476">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerk">
+      <title>Netwerk</title>
+      <rect x="349.83" y="20" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.33" y="20.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="350.83" y="21" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="452.88" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="453.27" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="73.13" lengthAdjust="spacingAndGlyphs">Netwerk</text>
+    </a>
+  </g>
+  <g data-md-element="4afa6324-a113-439d-8421-c23aa19eae00">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkelement">
+      <title>Netwerkelement</title>
+      <rect x="349.83" y="198" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.33" y="198.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="350.83" y="199" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="452.88" y="215" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="418.88" y="236" font-size="18" font-weight="500" fill="#ffffff" textLength="141.91" lengthAdjust="spacingAndGlyphs">Netwerkelement</text>
+    </a>
+  </g>
+  <g data-md-element="f3a6c8a3-cdfd-46e4-89e5-2d86b44e1a42">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop">
+      <title>Knoop</title>
+      <rect x="453.91" y="656.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="454.41" y="657" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="454.91" y="657.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="454.91" y1="704.5" x2="732.91" y2="704.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="556.95" y="673.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="565.86" y="694.5" font-size="18" font-weight="500" fill="#ffffff" textLength="56.08" lengthAdjust="spacingAndGlyphs">Knoop</text>
+      <text x="462.91" y="725" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="5e2821f7-54c4-4deb-bc7c-97c187b3444d">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_knoop_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="462.91" y="744" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="531.89" y="744" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="540.36" y="744" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="04e8069a-2dfb-4a07-8fd0-e7f98be065f2">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding">
+      <title>Verbinding</title>
+      <rect x="572" y="398.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="572.5" y="399" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="573" y="399.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="573" y1="446.5" x2="851" y2="446.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="675.05" y="415.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="665.13" y="436.5" font-size="18" font-weight="500" fill="#ffffff" textLength="93.75" lengthAdjust="spacingAndGlyphs">Verbinding</text>
+      <text x="581" y="467" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="deb34808-d311-4b39-9d81-0fe13f27f93b">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbinding_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="581" y="486" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="649.98" y="486" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="658.45" y="486" font-size="14" fill="#000000" textLength="68.69" lengthAdjust="spacingAndGlyphs">GM_Curve</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="640d5103-5f29-4c2f-8c45-5fc330523dde">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkverwijzing">
+      <title>Netwerkverwijzing</title>
+      <rect x="1176.75" y="425" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1177.25" y="425.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1177.75" y="426" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1279.8" y="442" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1236.03" y="463" font-size="18" font-weight="500" fill="#ffffff" textLength="161.42" lengthAdjust="spacingAndGlyphs">Netwerkverwijzing</text>
+    </a>
+  </g>
+  <g data-md-element="b4482ff5-8317-4374-a41d-af8d6e5e8acd">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_netwerkeigenschap">
+      <title>Netwerkeigenschap</title>
+      <rect x="1175.75" y="683" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1176.25" y="683.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1176.75" y="684" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1278.8" y="700" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1229.42" y="721" font-size="18" font-weight="500" fill="#ffffff" textLength="172.64" lengthAdjust="spacingAndGlyphs">Netwerkeigenschap</text>
+    </a>
+  </g>
+  <g data-md-element="c76594d9-dfee-450c-895e-0896d01ad854">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_puntverwijzing">
+      <title>SimpelePuntverwijzing</title>
+      <rect x="680.75" y="886" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="681.25" y="886.5" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="681.75" y="887" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="681.75" y1="934" x2="959.75" y2="934" stroke="#4f73cc" stroke-width="1"/>
+      <text x="783.8" y="903" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="722.28" y="924" font-size="18" font-weight="500" fill="#ffffff" textLength="196.92" lengthAdjust="spacingAndGlyphs">SimpelePuntverwijzing</text>
+      <text x="689.75" y="954.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="7cced716-b368-45b2-8c92-45d137cf181c">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_puntverwijzing_attribuutsoort_op_positie">
+        <title>opPositie</title>
+        <text x="689.75" y="973.5" font-size="14" font-weight="600" fill="#000000" textLength="62.95" lengthAdjust="spacingAndGlyphs">opPositie</text>
+        <text x="752.7" y="973.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="761.17" y="973.5" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="6b1c44ef-4259-4815-a812-bbb8bf1037a9">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_puntverwijzing_attribuutsoort_offset">
+        <title>offset</title>
+        <text x="689.75" y="993.5" font-size="14" font-weight="600" fill="#000000" textLength="39.48" lengthAdjust="spacingAndGlyphs">offset</text>
+        <text x="729.23" y="993.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="737.7" y="993.5" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+        <text x="787.25" y="993.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="f94a32c6-024d-4515-b392-1129c91298d0">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing">
+      <title>Verbindingsverwijzing</title>
+      <rect x="845.75" y="656.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="846.25" y="657" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="846.75" y="657.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="846.75" y1="704.5" x2="1124.75" y2="704.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="948.8" y="673.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="889.89" y="694.5" font-size="18" font-weight="500" fill="#ffffff" textLength="191.7" lengthAdjust="spacingAndGlyphs">Verbindingsverwijzing</text>
+      <text x="854.75" y="725" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="a0437ac8-ac19-4144-af15-ec93ff6f4ed7">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_verbindingsverwijzing_attribuutsoort_betreft_richting">
+        <title>betreftRichting</title>
+        <text x="854.75" y="744" font-size="14" font-weight="600" fill="#000000" textLength="100.83" lengthAdjust="spacingAndGlyphs">betreftRichting</text>
+        <text x="955.58" y="744" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="964.05" y="744" font-size="14" fill="#000000" textLength="128.95" lengthAdjust="spacingAndGlyphs">Verbindingsrichting</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="d20043a0-0496-44d0-a64c-5fd0cca11592">
+    <a href="#extern_inspire_generic_network_model_objecttype_node">
+      <title>Node</title>
+      <rect x="20" y="417" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="417.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="21" y="418" width="278" height="62.5" fill="#66718b"/>
+      <text x="123.05" y="434" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="136.91" y="455" font-size="18" font-weight="500" fill="#ffffff" textLength="46.19" lengthAdjust="spacingAndGlyphs">Node</text>
+      <text x="46.09" y="472.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="227.81" lengthAdjust="spacingAndGlyphs">(from INSPIRE - Generic Network Model)</text>
+    </a>
+  </g>
+  <g data-md-element="443c40be-6e06-4b72-9ba5-f170c232cfdc">
+    <a href="#extern_inspire_generic_network_model_objecttype_link">
+      <title>Link</title>
+      <rect x="679.83" y="190" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="680.33" y="190.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="680.83" y="191" width="278" height="62.5" fill="#66718b"/>
+      <text x="782.88" y="207" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="802.02" y="228" font-size="18" font-weight="500" fill="#ffffff" textLength="35.61" lengthAdjust="spacingAndGlyphs">Link</text>
+      <text x="705.92" y="245.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="227.81" lengthAdjust="spacingAndGlyphs">(from INSPIRE - Generic Network Model)</text>
+    </a>
+  </g>
+  <g data-md-element="be058b50-95f9-476b-b9ab-0908ef9fd5b7">
+    <title>Decimal</title>
+    <rect x="123.91" y="675" width="280" height="65" rx="2" fill="#f5f7fd"/>
+    <rect x="124.41" y="675.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="124.91" y="676" width="278" height="62.5" fill="#66718b"/>
+    <text x="208.69" y="692" font-size="12" font-weight="300" fill="#ffffff" textLength="110.44" lengthAdjust="spacingAndGlyphs">«Primitief datatype»</text>
+    <text x="229.28" y="713" font-size="18" font-weight="500" fill="#ffffff" textLength="69.23" lengthAdjust="spacingAndGlyphs">Decimal</text>
+    <text x="188.28" y="730.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="151.25" lengthAdjust="spacingAndGlyphs">(from Primitieve datatypen)</text>
+  </g>
+  <g data-md-element="73107044-dc9e-46d5-94c8-45001c290f7f">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte">
+      <title>Lengte</title>
+      <rect x="123.91" y="922.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="124.41" y="923" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="124.91" y="923.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="208.69" y="939.5" font-size="12" font-weight="300" fill="#ffffff" textLength="110.44" lengthAdjust="spacingAndGlyphs">«Primitief datatype»</text>
+      <text x="234.27" y="960.5" font-size="18" font-weight="500" fill="#ffffff" textLength="59.27" lengthAdjust="spacingAndGlyphs">Lengte</text>
+    </a>
+  </g>
+  <g data-md-element="25c00ebc-8d0b-4c06-ba1e-12eb7ff15a7e">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing">
+      <title>SimpeleLineaireVerwijzing</title>
+      <rect x="1010.75" y="876" width="280" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="1011.25" y="876.5" width="279" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1011.75" y="877" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1011.75" y1="924" x2="1289.75" y2="924" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1113.8" y="893" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1037.61" y="914" font-size="18" font-weight="500" fill="#ffffff" textLength="226.27" lengthAdjust="spacingAndGlyphs">SimpeleLineaireVerwijzing</text>
+      <text x="1019.75" y="944.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="a67adcc2-b53e-4fa5-b303-bc0adce08855">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_vanaf_positie">
+        <title>vanafPositie</title>
+        <text x="1019.75" y="963.5" font-size="14" font-weight="600" fill="#000000" textLength="83.89" lengthAdjust="spacingAndGlyphs">vanafPositie</text>
+        <text x="1103.64" y="963.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1112.11" y="963.5" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="8f6d0269-f2fb-4733-9576-d565a28f2bb6">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_tot_positie">
+        <title>totPositie</title>
+        <text x="1019.75" y="983.5" font-size="14" font-weight="600" fill="#000000" textLength="64" lengthAdjust="spacingAndGlyphs">totPositie</text>
+        <text x="1083.75" y="983.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1092.22" y="983.5" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="5946552d-91a1-4429-9889-5543c281b9f5">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_offset">
+        <title>offset</title>
+        <text x="1019.75" y="1003.5" font-size="14" font-weight="600" fill="#000000" textLength="39.48" lengthAdjust="spacingAndGlyphs">offset</text>
+        <text x="1059.23" y="1003.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1067.7" y="1003.5" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+        <text x="1117.25" y="1003.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <a href="#informatiemodel_imibro_conceptueel_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="1505.75" y="675" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="1506.25" y="675.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1506.75" y="676" width="278" height="62.5" fill="#66718b"/>
+      <text x="1608.8" y="692" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1617.47" y="713" font-size="18" font-weight="500" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="1614.09" y="730.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    </a>
+  </g>
+  <g data-md-element="89b69e72-353a-4fa6-812e-1655a5d64450">
+    <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_enumeratie_verbindingsrichting">
+      <title>Verbindingsrichting</title>
+      <rect x="1935.75" y="20" width="280" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1936.25" y="20.5" width="279" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1936.75" y="21" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1936.75" y1="68" x2="2214.75" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="2037.86" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1991.28" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="168.94" lengthAdjust="spacingAndGlyphs">Verbindingsrichting</text>
+    </a>
+    <g data-md-element="1b21b8c7-58b6-4d2d-8224-23c39200699c">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_enumeratie_verbindingsrichting_enumeratiewaarde_beide_richtingen">
+        <title>BeideRichtingen</title>
+        <text x="1944.75" y="91.5" font-size="14" font-weight="600" fill="#000000" textLength="110.48" lengthAdjust="spacingAndGlyphs">BeideRichtingen</text>
+      </a>
+    </g>
+    <g data-md-element="9826bc59-60ac-4d3e-89b9-ce5a5efbcc53">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_enumeratie_verbindingsrichting_enumeratiewaarde_in_richting">
+        <title>InRichting</title>
+        <text x="1944.75" y="111.5" font-size="14" font-weight="600" fill="#000000" textLength="67.91" lengthAdjust="spacingAndGlyphs">InRichting</text>
+      </a>
+    </g>
+    <g data-md-element="63cf94f4-bc84-49c1-a7e2-d19eae09057c">
+      <a href="#informatiemodel_imibro_conceptueel_domein_netwerk_enumeratie_verbindingsrichting_enumeratiewaarde_in_tegenovergestelde_richting">
+        <title>InTegenovergesteldeRichting</title>
+        <text x="1944.75" y="131.5" font-size="14" font-weight="600" fill="#000000" textLength="197.19" lengthAdjust="spacingAndGlyphs">InTegenovergesteldeRichting</text>
+      </a>
+    </g>
+  </g>
+</svg>

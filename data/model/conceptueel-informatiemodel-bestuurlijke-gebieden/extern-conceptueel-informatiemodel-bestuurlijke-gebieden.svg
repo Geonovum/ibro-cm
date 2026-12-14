@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1134 1032" width="1134" height="1032" role="group" aria-label="Extern Conceptueel Informatiemodel Bestuurlijke Gebieden" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1134" height="1032" fill="#ffffff"/>
+  <g data-md-element="5c6181a3-2965-4b0e-9e33-7c1e3250df1c">
+    <title>⁨«Relatiesoort» ligtInLandgebied⁩ (⁨Provinciegebied⁩ → ⁨Landgebied⁩)</title>
+    <desc>⁨Provinciegebied⁩: ⁨0..*⁩; ⁨Landgebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+    <path d="M239.5 761L239.5 640" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-filled)"/>
+    <path d="M239.5 761L239.5 640" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="95ec0da7-02ed-4b2a-ad5f-e6abd9487439">
+    <title>⁨«Generalisatie»⁩ (⁨BestuurlijkGebied⁩ → ⁨RegistratieveRuimte⁩)</title>
+    <path d="M508.5 243L508.5 138" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow)"/>
+    <path d="M508.5 243L508.5 138" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="acc0988e-2ac6-4010-988c-363da662c081">
+    <title>⁨«Generalisatie»⁩ (⁨Gemeentegebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <path d="M625.5 947L625.5 401" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow)"/>
+    <path d="M625.5 947L625.5 401" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="3e96bbc7-0118-4a6f-a5a9-17e2a025b53c">
+    <title>⁨«Generalisatie»⁩ (⁨Veiligheidsregiogebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <path d="M894.5 761L 894.5,518Q 894.5,513 889.5,513L 699.5,513Q 694.5,513 694.5,508L694.5 401" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow)"/>
+    <path d="M894.5 761L 894.5,518Q 894.5,513 889.5,513L 699.5,513Q 694.5,513 694.5,508L694.5 401" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="40227bf8-562b-4ef8-b2c6-9536e65bb626">
+    <title>⁨«Generalisatie»⁩ (⁨Provinciegebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <path d="M473.5 761L 473.5,741Q 473.5,736 478.5,736L 544.5,736Q 549.5,736 549.5,731L 549.5,516.5Q 549.5,513 553,513L 553,513Q 556.5,513 556.5,509.5L556.5 401" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow)"/>
+    <path d="M473.5 761L 473.5,741Q 473.5,736 478.5,736L 544.5,736Q 549.5,736 549.5,731L 549.5,516.5Q 549.5,513 553,513L 553,513Q 556.5,513 556.5,509.5L556.5 401" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="b45d80ee-2768-46a8-9e84-fce8e7d2d3c2">
+    <title>⁨«Relatiesoort» ligtInProvinciegebied⁩ (⁨Gemeentegebied⁩ → ⁨Provinciegebied⁩)</title>
+    <desc>⁨Gemeentegebied⁩: ⁨1..*⁩; ⁨Provinciegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+    <path d="M408.5 947L408.5 826" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-filled)"/>
+    <path d="M408.5 947L408.5 826" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="dc694a48-023d-420f-a523-6e077f437052">
+    <title>⁨«Relatiesoort» ligtInVeiligheidsregiogebied⁩ (⁨Gemeentegebied⁩ → ⁨Veiligheidsregiogebied⁩)</title>
+    <desc>⁨Gemeentegebied⁩: ⁨1..*⁩; ⁨Veiligheidsregiogebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+    <path d="M823.5 947L823.5 826" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-filled)"/>
+    <path d="M823.5 947L823.5 826" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="7fa4fa5e-544d-4dc7-9d04-77e29e54174a">
+    <title>⁨«Generalisatie»⁩ (⁨Landgebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <path d="M239.5 575L 239.5,503Q 239.5,498 244.5,498L 481.5,498Q 486.5,498 486.5,493L486.5 401" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-hollow)"/>
+    <path d="M239.5 575L 239.5,503Q 239.5,498 244.5,498L 481.5,498Q 486.5,498 486.5,493L486.5 401" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="39900540-57b6-4daa-88fc-25896f3817a4">
+    <title>⁨«Relatiesoort» /ligtInBestuurlijkGebied⁩ (⁨BestuurlijkGebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <desc>⁨BestuurlijkGebied⁩: ⁨«Relatierol bron» 0..*⁩; ⁨BestuurlijkGebied⁩: ⁨0..* «Relatierol doel»⁩</desc>
+    <path d="M289.5 322L 185.5,322Q 180.5,322 180.5,327L 180.5,465Q 180.5,470 185.5,470L 317.5,470Q 322.5,470 322.5,465L322.5 401" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-be967e63-4890-4ed8-9055-b81994b48e3b-triangle-filled)"/>
+    <path d="M289.5 322L 185.5,322Q 180.5,322 180.5,327L 180.5,465Q 180.5,470 185.5,470L 317.5,470Q 322.5,470 322.5,465L322.5 401" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  </g>
+  <g data-md-element="5c6181a3-2965-4b0e-9e33-7c1e3250df1c">
+    <title>⁨«Relatiesoort» ligtInLandgebied⁩ (⁨Provinciegebied⁩ → ⁨Landgebied⁩)</title>
+    <g>
+      <rect x="194.5" y="677.5" width="88.88" height="36.38" fill="#ffffff"/>
+      <text x="202.33" y="690.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="196.5" y="706.69" font-size="10.8" fill="#000000" textLength="84.88" lengthAdjust="spacingAndGlyphs">ligtInLandgebied</text>
+    </g>
+    <g>
+      <text x="249" y="652" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="249" y="755" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+    <g>
+      <text x="225" y="652" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+    </g>
+  </g>
+  <g data-md-element="95ec0da7-02ed-4b2a-ad5f-e6abd9487439">
+    <title>⁨«Generalisatie»⁩ (⁨BestuurlijkGebied⁩ → ⁨RegistratieveRuimte⁩)</title>
+    <g>
+      <rect x="467.05" y="175.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="469.05" y="188.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="acc0988e-2ac6-4010-988c-363da662c081">
+    <title>⁨«Generalisatie»⁩ (⁨Gemeentegebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <g>
+      <rect x="583.75" y="685.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="585.75" y="698.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="3e96bbc7-0118-4a6f-a5a9-17e2a025b53c">
+    <title>⁨«Generalisatie»⁩ (⁨Veiligheidsregiogebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <g>
+      <rect x="852.75" y="592.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="854.75" y="605.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="40227bf8-562b-4ef8-b2c6-9536e65bb626">
+    <title>⁨«Generalisatie»⁩ (⁨Provinciegebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <g>
+      <rect x="508" y="592.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="510" y="605.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b45d80ee-2768-46a8-9e84-fce8e7d2d3c2">
+    <title>⁨«Relatiesoort» ligtInProvinciegebied⁩ (⁨Gemeentegebied⁩ → ⁨Provinciegebied⁩)</title>
+    <g>
+      <rect x="353.08" y="868.5" width="110.91" height="36.38" fill="#ffffff"/>
+      <text x="371.92" y="881.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="355.08" y="897.69" font-size="10.8" fill="#000000" textLength="106.91" lengthAdjust="spacingAndGlyphs">ligtInProvinciegebied</text>
+    </g>
+    <g>
+      <text x="418.58" y="838" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="418.58" y="941" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+    </g>
+    <g>
+      <text x="394.58" y="838" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+    </g>
+  </g>
+  <g data-md-element="dc694a48-023d-420f-a523-6e077f437052">
+    <title>⁨«Relatiesoort» ligtInVeiligheidsregiogebied⁩ (⁨Gemeentegebied⁩ → ⁨Veiligheidsregiogebied⁩)</title>
+    <g>
+      <rect x="751.25" y="868.5" width="144.33" height="36.38" fill="#ffffff"/>
+      <text x="786.81" y="881.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="753.25" y="897.69" font-size="10.8" fill="#000000" textLength="140.33" lengthAdjust="spacingAndGlyphs">ligtInVeiligheidsregiogebied</text>
+    </g>
+    <g>
+      <text x="833.25" y="838" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="833.25" y="941" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+    </g>
+    <g>
+      <text x="809.25" y="838" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+    </g>
+  </g>
+  <g data-md-element="7fa4fa5e-544d-4dc7-9d04-77e29e54174a">
+    <title>⁨«Generalisatie»⁩ (⁨Landgebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <g>
+      <rect x="197.5" y="507.5" width="83.17" height="20.19" fill="#ffffff"/>
+      <text x="199.5" y="520.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="39900540-57b6-4daa-88fc-25896f3817a4">
+    <title>⁨«Relatiesoort» /ligtInBestuurlijkGebied⁩ (⁨BestuurlijkGebied⁩ → ⁨BestuurlijkGebied⁩)</title>
+    <g>
+      <rect x="190.14" y="451.5" width="122.41" height="36.38" fill="#ffffff"/>
+      <text x="214.73" y="464.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="192.14" y="480.69" font-size="10.8" fill="#000000" textLength="118.41" lengthAdjust="spacingAndGlyphs">/ligtInBestuurlijkGebied</text>
+    </g>
+    <g>
+      <text x="202.55" y="343" font-size="10.8" fill="#000000" textLength="86.16" lengthAdjust="spacingAndGlyphs">«Relatierol bron»</text>
+    </g>
+    <g>
+      <text x="332.64" y="413" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="270.55" y="307" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+    <g>
+      <text x="294.64" y="413" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+  </g>
+  <g data-md-element="dafddbaf-9e2a-4eda-88f7-9fae3a47362f">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_gemeentegebied">
+      <title>Gemeentegebied</title>
+      <rect x="393.25" y="947" width="438.48" height="65" rx="2" fill="#fbf8f2"/>
+      <rect x="393.75" y="947.5" width="437.48" height="64" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="394.25" y="948" width="436.48" height="62.5" fill="#8e6800"/>
+      <text x="575.53" y="964" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="538.69" y="985" font-size="18" font-weight="500" fill="#ffffff" textLength="147.61" lengthAdjust="spacingAndGlyphs">Gemeentegebied</text>
+      <text x="406.25" y="1002.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+    </a>
+  </g>
+  <g data-md-element="648f403a-38a4-48c4-aed6-5d5fea93af3a">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_provinciegebied">
+      <title>Provinciegebied</title>
+      <rect x="137.25" y="761" width="438.48" height="65" rx="2" fill="#fbf8f2"/>
+      <rect x="137.75" y="761.5" width="437.48" height="64" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="138.25" y="762" width="436.48" height="62.5" fill="#8e6800"/>
+      <text x="319.53" y="778" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="286.98" y="799" font-size="18" font-weight="500" fill="#ffffff" textLength="139" lengthAdjust="spacingAndGlyphs">Provinciegebied</text>
+      <text x="150.25" y="816.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+    </a>
+  </g>
+  <g data-md-element="2c12a6fd-133a-41cc-a258-e3bf4f9be41b">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_veiligheidsregiogebied">
+      <title>Veiligheidsregiogebied</title>
+      <rect x="675.25" y="761" width="438.48" height="65" rx="2" fill="#fbf8f2"/>
+      <rect x="675.75" y="761.5" width="437.48" height="64" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="676.25" y="762" width="436.48" height="62.5" fill="#8e6800"/>
+      <text x="857.53" y="778" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="796.13" y="799" font-size="18" font-weight="500" fill="#ffffff" textLength="196.72" lengthAdjust="spacingAndGlyphs">Veiligheidsregiogebied</text>
+      <text x="688.25" y="816.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+    </a>
+  </g>
+  <g data-md-element="823525ae-a440-407c-85b0-9cd63ca965e3">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_landgebied">
+      <title>Landgebied</title>
+      <rect x="20" y="575" width="438.48" height="65" rx="2" fill="#fbf8f2"/>
+      <rect x="20.5" y="575.5" width="437.48" height="64" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="21" y="576" width="436.48" height="62.5" fill="#8e6800"/>
+      <text x="202.28" y="592" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="188.52" y="613" font-size="18" font-weight="500" fill="#ffffff" textLength="101.45" lengthAdjust="spacingAndGlyphs">Landgebied</text>
+      <text x="33" y="630.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+    </a>
+  </g>
+  <g data-md-element="17390db1-034f-4011-8524-88c71f4e8dcb">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_bestuurlijk_gebied">
+      <title>BestuurlijkGebied</title>
+      <rect x="289.55" y="243" width="438.48" height="158" rx="2" fill="#fbf8f2"/>
+      <rect x="290.05" y="243.5" width="437.48" height="157" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="290.55" y="244" width="436.48" height="63.5" fill="#8e6800"/>
+      <line x1="290.55" y1="307" x2="727.03" y2="307" stroke="#8e6800" stroke-width="1"/>
+      <text x="471.83" y="260" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="432.69" y="281" font-size="18" font-weight="500" fill="#ffffff" textLength="152.19" lengthAdjust="spacingAndGlyphs">BestuurlijkGebied</text>
+      <text x="302.55" y="298.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+      <text x="298.55" y="327.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="0cf52825-7570-41a1-9cbd-2dc3cc8f7f53">
+      <title>naam</title>
+      <text x="298.55" y="346.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+      <text x="335.8" y="346.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="344.27" y="346.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      <text x="452.86" y="346.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+    </g>
+    <g data-md-element="39ad58c3-48a8-4397-a759-869602c87dff">
+      <title>geometrie</title>
+      <text x="298.55" y="366.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="367.53" y="366.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="376" y="366.5" font-size="14" fill="#000000" textLength="103.86" lengthAdjust="spacingAndGlyphs">VlakOfMultivlak</text>
+    </g>
+    <g data-md-element="0f004c17-e9a0-48a3-a4a5-2dcc1b359534">
+      <title>/type</title>
+      <text x="298.55" y="386.5" font-size="14" font-weight="600" fill="#000000" textLength="35.81" lengthAdjust="spacingAndGlyphs">/type</text>
+      <text x="334.36" y="386.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="342.83" y="386.5" font-size="14" fill="#000000" textLength="149.27" lengthAdjust="spacingAndGlyphs">TypeBestuurlijkGebied</text>
+    </g>
+  </g>
+  <g data-md-element="f5607e0e-e726-4a9d-9a99-86907ebe253b">
+    <a href="#informatiemodel_cim_bg_domein_bestuurlijk_gebied_objecttype_registratieve_ruimte">
+      <title>RegistratieveRuimte</title>
+      <rect x="289.55" y="20" width="438.48" height="118" rx="2" fill="#fbf8f2"/>
+      <rect x="290.05" y="20.5" width="437.48" height="117" rx="1.5" fill="none" stroke="#8e6800" stroke-width="1"/>
+      <rect x="290.55" y="21" width="436.48" height="63.5" fill="#8e6800"/>
+      <line x1="290.55" y1="84" x2="727.03" y2="84" stroke="#8e6800" stroke-width="1"/>
+      <text x="471.83" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="422.98" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="171.61" lengthAdjust="spacingAndGlyphs">RegistratieveRuimte</text>
+      <text x="302.55" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="412.48" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Samenhangende Objecten - Bestuurlijke gebieden)</text>
+      <text x="298.55" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="aab29c7f-f6b5-4d4b-b0b7-f554ef89e8cd">
+      <title>status</title>
+      <text x="298.55" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+      <text x="340.5" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="348.97" y="123.5" font-size="14" fill="#000000" textLength="172.95" lengthAdjust="spacingAndGlyphs">StatusRegistratieveRuimte</text>
+    </g>
+  </g>
+</svg>

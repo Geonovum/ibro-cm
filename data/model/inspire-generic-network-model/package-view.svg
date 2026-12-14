@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 178" width="320" height="178" role="group" aria-label="Package View (INSPIRE - Generic Network Model)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="320" height="178" fill="#ffffff"/>
+  <g data-md-element="443c40be-6e06-4b72-9ba5-f170c232cfdc">
+    <a href="#extern_inspire_generic_network_model_objecttype_link">
+      <title>Link</title>
+      <rect x="20" y="20" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="20.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="21" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="142.19" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="35.61" lengthAdjust="spacingAndGlyphs">Link</text>
+    </a>
+  </g>
+  <g data-md-element="d20043a0-0496-44d0-a64c-5fd0cca11592">
+    <a href="#extern_inspire_generic_network_model_objecttype_node">
+      <title>Node</title>
+      <rect x="20" y="109" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="109.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="110" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="126" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="136.91" y="147" font-size="18" font-weight="500" fill="#ffffff" textLength="46.19" lengthAdjust="spacingAndGlyphs">Node</text>
+    </a>
+  </g>
+</svg>

@@ -104,7 +104,7 @@ In plaats van de status `Afgevoerd` is in IMIBRO de status `Niet gerealiseerd` o
 ### Wijziging aan bestaande objecttypen {#wijzigingen-overige-constructies-objecttypen}
 | Objecttype | Wijziziging | Reden |
 | ---------- | ---------- | ------------- |
-| [Installatie](https://docs.geostandaarden.nl/disgeo/emso/#installatie) | Waardetype van relatiesoort `hoortBij` aangepast van `Pand` naar [Constructie](#informatiemodel_imibro_conceptueel_domein_algemeen_objecttype_constructie). | De relatie is gegeneraliseerd omdat een installatie bij verschillende soorten constructie kan horen. |
+| [Installatie](https://docs.geostandaarden.nl/disgeo/emso/#installatie) | Waardetype van relatiesoort `hoortBij` aangepast van `Pand` naar [Constructie](#informatiemodel_imibro_conceptueel_domein_kern_objecttype_constructie). | De relatie is gegeneraliseerd omdat een installatie bij verschillende soorten constructie kan horen. |
 | [Installatie](https://docs.geostandaarden.nl/disgeo/emso/#installatie) | Nieuwe domeinwaarde `Transformator`, behorende bij attribuutsoort `Type installatie`. | Ten behoeve van opnemen trafo's in de BGT. |
 | [Straatmeubilair](https://docs.geostandaarden.nl/disgeo/emso/#straatmeubilair) | Domeinwaarde `Bank` vervangend door `Zitelement`. | Sluit aan op IMBOR en verbreedt de mogelijk op te nemen objecten. |
 

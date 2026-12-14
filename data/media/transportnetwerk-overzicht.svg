@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1189 1106" width="1189" height="1106" role="group" aria-label="Overzicht - Transportnetwerk" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1189" height="1106" fill="#ffffff"/>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <path d="M871.5 373L871.5 268" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <path d="M871.5 203L 871.5,130Q 871.5,125 866.5,125L 633.5,125Q 628.5,125 628.5,120L628.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+    <path d="M524.5 373L524.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <path d="M177.5 373L 177.5,145Q 177.5,140 182.5,140L 414.5,140Q 419.5,140 419.5,135L419.5 85" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="1fba021d-0a59-4903-b9fd-9abafa4f6068">
+    <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Verbinding⁩)</title>
+    <path d="M268.5 1037L268.5 932" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="fb26a5b6-2d1b-41c9-82c2-15d2f390935f">
+    <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+    <path d="M468.5 1037L468.5 897" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="63c4d872-78a1-4609-9ed7-1a9989eefe76">
+    <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+    <path d="M669.5 1037L669.5 897" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="e77b6018-d99d-44dc-bac7-f6cdf42de490">
+    <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Knoop⁩)</title>
+    <path d="M869.5 1037L869.5 932" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="568d4707-0544-4726-bfed-1196bbb5bff8">
+    <title>⁨«Relatiesoort» ligtOp⁩ (⁨Transportruimte⁩ → ⁨ReeelObject⁩)</title>
+    <desc>⁨Transportruimte⁩: ⁨0..*⁩; ⁨ReeelObject⁩: ⁨1..* «Relatierol doel»⁩</desc>
+    <path d="M485.5 848L 485.5,809Q 485.5,804 480.5,804L 252.5,804Q 247.5,804 247.5,799L247.5 693" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-filled)"/>
+  </g>
+  <g data-md-element="e7bebbb1-2c23-4e6c-9a30-065a98784265">
+    <title>⁨«Relatiesoort» hyperverbinding⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <desc>⁨Transportruimte⁩: ⁨0..*⁩; ⁨FunctioneleRuimte⁩: ⁨0..* «Relatierol doel»⁩</desc>
+    <path d="M570.5 848L570.5 683" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-filled)"/>
+  </g>
+  <g data-md-element="2efb4322-9fc6-400b-9eea-7bebc98c42e7">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <path d="M655.5 848L 655.5,799Q 655.5,794 660.5,794L 754.5,794Q 759.5,794 759.5,789L759.5 683" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="09e2a22d-372f-4362-998d-4d0756943e01">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨Transportruimte⁩)</title>
+    <path d="M711.5 848L 711.5,809Q 711.5,804 716.5,804L 1006.5,804Q 1011.5,804 1011.5,799L1011.5 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <path d="M177.5 555L177.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+    <path d="M318.5 555L 318.5,483Q 318.5,478 323.5,478L 449.5,478Q 454.5,478 454.5,473L454.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+    <path d="M594.5 565L594.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <path d="M764.5 565L764.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="bb992e4d-bca9-4cb5-9610-9d48b142061b">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <path d="M980.5 592L980.5 438" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a3a6641b-74a8-42aa-a7a5-e6131fe0c24b-triangle-hollow)"/>
+  </g>
+  <g data-md-element="07f7f362-0a53-43ae-8a5f-d8b3d6d83bef">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨VirtueleRuimte⁩)</title>
+    <g>
+      <rect x="829.5" y="305" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="831.5" y="319.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="b6e5bd1e-a5f3-46fe-a378-e1a98506e640">
+    <title>⁨«Generalisatie»⁩ (⁨VirtueleRuimte⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="829.5" y="135" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="831.5" y="149.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="09e6d3d2-fb9c-4987-8908-543038f0ea55">
+    <title>⁨«Generalisatie»⁩ (⁨Object⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="482.5" y="220" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="484.5" y="234.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="25c3bba0-841d-43bf-a892-5c21ad3c77b4">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨GeoObject⁩)</title>
+    <g>
+      <rect x="135.5" y="220" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="137.5" y="234.1" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="1fba021d-0a59-4903-b9fd-9abafa4f6068">
+    <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Verbinding⁩)</title>
+    <g>
+      <rect x="227.12" y="969.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="229.12" y="983.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="fb26a5b6-2d1b-41c9-82c2-15d2f390935f">
+    <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+    <g>
+      <rect x="426.75" y="957.25" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="428.75" y="971.35" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="63c4d872-78a1-4609-9ed7-1a9989eefe76">
+    <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+    <g>
+      <rect x="627.87" y="969.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="629.87" y="983.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="e77b6018-d99d-44dc-bac7-f6cdf42de490">
+    <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Knoop⁩)</title>
+    <g>
+      <rect x="827.5" y="974.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="829.5" y="988.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="568d4707-0544-4726-bfed-1196bbb5bff8">
+    <title>⁨«Relatiesoort» ligtOp⁩ (⁨Transportruimte⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="209.25" y="730.5" width="77.23" height="36.4" fill="#ffffff"/>
+      <text x="211.25" y="744.6" font-size="10.8" fill="#000000" textLength="73.23" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="232.73" y="760.8" font-size="10.8" fill="#000000" textLength="30.25" lengthAdjust="spacingAndGlyphs">ligtOp</text>
+    </g>
+    <g>
+      <text x="257.75" y="706.1" font-size="10.8" fill="#000000" textLength="84.83" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="495.5" y="843.6" font-size="10.8" fill="#000000" textLength="18.18" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+    <g>
+      <text x="221.75" y="706.1" font-size="10.8" fill="#000000" textLength="16.05" lengthAdjust="spacingAndGlyphs">1..*</text>
+    </g>
+  </g>
+  <g data-md-element="e7bebbb1-2c23-4e6c-9a30-065a98784265">
+    <title>⁨«Relatiesoort» hyperverbinding⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <g>
+      <rect x="526.25" y="730.5" width="87.7" height="36.4" fill="#ffffff"/>
+      <text x="533.48" y="744.6" font-size="10.8" fill="#000000" textLength="73.23" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+      <text x="528.25" y="760.8" font-size="10.8" fill="#000000" textLength="83.7" lengthAdjust="spacingAndGlyphs">hyperverbinding</text>
+    </g>
+    <g>
+      <text x="580.25" y="696.1" font-size="10.8" fill="#000000" textLength="84.83" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+    </g>
+    <g>
+      <text x="580.25" y="843.6" font-size="10.8" fill="#000000" textLength="18.18" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+    <g>
+      <text x="542.25" y="696.1" font-size="10.8" fill="#000000" textLength="18.18" lengthAdjust="spacingAndGlyphs">0..*</text>
+    </g>
+  </g>
+  <g data-md-element="2efb4322-9fc6-400b-9eea-7bebc98c42e7">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <g>
+      <rect x="717.75" y="738.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="719.75" y="752.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="09e2a22d-372f-4362-998d-4d0756943e01">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨Transportruimte⁩)</title>
+    <g>
+      <rect x="970.25" y="738.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="972.25" y="752.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="313b35bc-e015-4fb6-87bb-c7537233d6b3">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨ReeelObject⁩)</title>
+    <g>
+      <rect x="135.5" y="487.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="137.5" y="501.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="2581f5f2-9bba-4a38-bf06-a27230b22798">
+    <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+    <g>
+      <rect x="277" y="487.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="279" y="501.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="59e44453-d6ca-471a-be06-4b8f1ffb3061">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+    <g>
+      <rect x="552.5" y="487.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="554.5" y="501.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="0308de67-2aff-43bd-b193-dc31b3a903f8">
+    <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <g>
+      <rect x="722.5" y="491.25" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="724.5" y="505.35" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="bb992e4d-bca9-4cb5-9610-9d48b142061b">
+    <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+    <g>
+      <rect x="939.12" y="504.5" width="83.18" height="20.2" fill="#ffffff"/>
+      <text x="941.12" y="518.6" font-size="10.8" fill="#000000" textLength="79.18" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+    </g>
+  </g>
+  <g data-md-element="480789d2-5079-47d0-bd1d-4e8e24e214a4">
+    <title>Object</title>
+    <rect x="384" y="372.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+    <rect x="384.5" y="373" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="385" y="373.5" width="278" height="62.5" fill="#66718b"/>
+    <text x="487.05" y="390" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="495.72" y="411.25" font-size="18" font-weight="500" fill="#ffffff" textLength="56.55" lengthAdjust="spacingAndGlyphs">Object</text>
+    <text x="492.34" y="428.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+  </g>
+  <g data-md-element="eb4e8b35-9c7d-47ed-80b7-526f428d64b8">
+    <title>ReeelObject</title>
+    <rect x="107.75" y="555" width="280" height="138" rx="2" fill="#f5f7fd"/>
+    <rect x="108.25" y="555.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="108.75" y="556" width="278" height="63.5" fill="#66718b"/>
+    <line x1="108.75" y1="619" x2="386.75" y2="619" stroke="#66718b" stroke-width="1"/>
+    <text x="210.8" y="572.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="195.65" y="593.75" font-size="18" font-weight="500" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="216.09" y="611" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    <text x="116.75" y="640" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="bd576182-4b1b-46e7-ab1e-0855511c2b2d">
+      <title>status</title>
+      <text x="116.75" y="658.5" font-size="14" font-weight="600" fill="#000000" textLength="41.93" lengthAdjust="spacingAndGlyphs">status</text>
+      <text x="158.68" y="658.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="167.15" y="658.5" font-size="14" fill="#000000" textLength="121.83" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+    </g>
+    <g data-md-element="480c8331-dcdb-43ad-8d58-a836eb6142b3">
+      <title>geometrie</title>
+      <text x="116.75" y="678.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="185.73" y="678.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="194.2" y="678.5" font-size="14" fill="#000000" textLength="72.33" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+      <text x="270.53" y="678.5" font-size="14" fill="#000000" textLength="30.98" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+    </g>
+  </g>
+  <g data-md-element="ce0b2b12-0d4b-42d7-9301-26d771e0620d">
+    <title>FunctioneleRuimte</title>
+    <rect x="524.75" y="565" width="280" height="118" rx="2" fill="#f5f7fd"/>
+    <rect x="525.25" y="565.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="525.75" y="566" width="278" height="63.5" fill="#66718b"/>
+    <line x1="525.75" y1="629" x2="803.75" y2="629" stroke="#66718b" stroke-width="1"/>
+    <text x="627.8" y="582.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="584.93" y="603.75" font-size="18" font-weight="500" fill="#ffffff" textLength="159.62" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+    <text x="633.09" y="621" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.32" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+    <text x="533.75" y="650" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="77940a35-8917-41b3-97e8-b0b9a8420406">
+      <title>status</title>
+      <text x="533.75" y="668.5" font-size="14" font-weight="600" fill="#000000" textLength="41.93" lengthAdjust="spacingAndGlyphs">status</text>
+      <text x="575.68" y="668.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="584.15" y="668.5" font-size="14" fill="#000000" textLength="164.02" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+    </g>
+  </g>
+  <g data-md-element="f3a6c8a3-cdfd-46e4-89e5-2d86b44e1a42">
+    <title>Knoop</title>
+    <rect x="788.63" y="814" width="280" height="118" rx="2" fill="#f5f7fd"/>
+    <rect x="789.13" y="814.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="789.63" y="815" width="278" height="63.5" fill="#66718b"/>
+    <line x1="789.63" y1="878" x2="1067.63" y2="878" stroke="#66718b" stroke-width="1"/>
+    <text x="891.68" y="831.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="900.59" y="852.75" font-size="18" font-weight="500" fill="#ffffff" textLength="56.08" lengthAdjust="spacingAndGlyphs">Knoop</text>
+    <text x="886.25" y="870" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="84.75" lengthAdjust="spacingAndGlyphs">(from Netwerk)</text>
+    <text x="797.63" y="899" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="5e2821f7-54c4-4deb-bc7c-97c187b3444d">
+      <title>geometrie</title>
+      <text x="797.63" y="917.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="866.62" y="917.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="875.09" y="917.5" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+    </g>
+  </g>
+  <g data-md-element="04e8069a-2dfb-4a07-8fd0-e7f98be065f2">
+    <title>Verbinding</title>
+    <rect x="128.63" y="814" width="280" height="118" rx="2" fill="#f5f7fd"/>
+    <rect x="129.13" y="814.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="129.63" y="815" width="278" height="63.5" fill="#66718b"/>
+    <line x1="129.63" y1="878" x2="407.63" y2="878" stroke="#66718b" stroke-width="1"/>
+    <text x="231.68" y="831.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="221.75" y="852.75" font-size="18" font-weight="500" fill="#ffffff" textLength="93.75" lengthAdjust="spacingAndGlyphs">Verbinding</text>
+    <text x="226.25" y="870" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="84.75" lengthAdjust="spacingAndGlyphs">(from Netwerk)</text>
+    <text x="137.63" y="899" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    <g data-md-element="deb34808-d311-4b39-9d81-0fe13f27f93b">
+      <title>geometrie</title>
+      <text x="137.63" y="917.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+      <text x="206.62" y="917.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+      <text x="215.09" y="917.5" font-size="14" fill="#000000" textLength="68.7" lengthAdjust="spacingAndGlyphs">GM_Curve</text>
+    </g>
+  </g>
+  <g data-md-element="f6bcbdce-b71a-4c7e-9da6-c1ff5e63e401">
+    <title>Transportverbinding</title>
+    <rect x="198.63" y="1037" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="199.13" y="1037.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="199.63" y="1038" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="301.68" y="1054.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="250.59" y="1075.75" font-size="18" font-weight="500" fill="#ffffff" textLength="176.1" lengthAdjust="spacingAndGlyphs">Transportverbinding</text>
+  </g>
+  <g data-md-element="0c364a0c-75cb-435d-a7df-75ba2546dc65">
+    <title>Transportknoop</title>
+    <rect x="599.38" y="1037" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="599.88" y="1037.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="600.38" y="1038" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="702.43" y="1054.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="670.6" y="1075.75" font-size="18" font-weight="500" fill="#ffffff" textLength="137.55" lengthAdjust="spacingAndGlyphs">Transportknoop</text>
+  </g>
+  <g data-md-element="c1208086-ac46-4585-871c-47e01e66160f">
+    <title>Transportruimte</title>
+    <rect x="458.63" y="848.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+    <rect x="459.13" y="849" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+    <rect x="459.63" y="849.5" width="278" height="46.5" fill="#4f73cc"/>
+    <text x="561.68" y="866" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="529.34" y="887.25" font-size="18" font-weight="500" fill="#ffffff" textLength="138.6" lengthAdjust="spacingAndGlyphs">Transportruimte</text>
+  </g>
+  <g data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54">
+    <title>ReeelObject</title>
+    <rect x="20" y="372.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="20.5" y="373" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="21" y="373.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="140.05" y="390" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="124.9" y="411.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.2" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+    <text x="33.07" y="428.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="2f345df0-6fd2-4c27-98fe-0f2ef1973f86">
+    <title>FunctioneleRuimte</title>
+    <rect x="714" y="372.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="714.5" y="373" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="715" y="373.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="834.05" y="390" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="791.18" y="411.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.62" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+    <text x="727.07" y="428.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee">
+    <title>GeoObject</title>
+    <rect x="367" y="20" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="367.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="368" y="21" width="312" height="62.5" fill="#00826b"/>
+    <text x="487.05" y="37.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="478.28" y="58.75" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.43" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+    <text x="380.07" y="76" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="597b9d59-add3-499d-85e5-1d79424acf4b">
+    <title>Transportruimte</title>
+    <rect x="854.75" y="591.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="855.25" y="592" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="855.75" y="592.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="974.8" y="609" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="942.45" y="630.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="138.6" lengthAdjust="spacingAndGlyphs">Transportruimte</text>
+    <text x="867.82" y="647.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+  <g data-md-element="97538a53-b06e-4855-800d-f8995d40af17">
+    <title>VirtueleRuimte</title>
+    <rect x="714" y="202.5" width="314" height="65" rx="2" fill="#f3faf8"/>
+    <rect x="714.5" y="203" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
+    <rect x="715" y="203.5" width="312" height="62.5" fill="#00826b"/>
+    <text x="834.05" y="220" font-size="12" font-weight="300" fill="#ffffff" textLength="73.88" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+    <text x="807.63" y="241.25" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="126.73" lengthAdjust="spacingAndGlyphs">VirtueleRuimte</text>
+    <text x="727.07" y="258.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.87" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
+  </g>
+</svg>

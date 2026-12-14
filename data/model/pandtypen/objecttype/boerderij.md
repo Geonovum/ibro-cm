@@ -1,0 +1,96 @@
+<section id="informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij" data-md-element="90bb8c53-144f-47cf-864a-8e8876102ddf" data-md-kind="Objecttype">
+<h2>Boerderij</h2>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Boerderij</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Boerderij</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Pand dat zodanig constructief is vormgegeven dat daarbinnen een combinatie van agrarische bedrijfsvoering en bewoning door de bedrijfsvoerder kan plaatsvinden.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/boerderij">https://definities.geostandaarden.nl/ibro/id/begrip/boerderij</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-06-30</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Boerderij</h5>
+<table id="informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij_generalisatie_bedrijfsgebouw" data-md-element="016c148f-41be-486c-bfa6-13b8c62524d0" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Boerderij.generalisatie-Bedrijfsgebouw</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij" data-md-ref="90bb8c53-144f-47cf-864a-8e8876102ddf">Boerderij</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bedrijfsgebouw" data-md-ref="c11f0223-0a13-4b4c-8b29-ba9a51435834">Bedrijfsgebouw</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-06-30</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Boerderij</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Boerderij <a class="link" href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_boerderij_generalisatie_bedrijfsgebouw" data-md-ref="016c148f-41be-486c-bfa6-13b8c62524d0">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_pandtypen_objecttype_bedrijfsgebouw" data-md-ref="c11f0223-0a13-4b4c-8b29-ba9a51435834">Bedrijfsgebouw</a>
+</td>
+<td>
+Pand waarvan de constructie zodanig is vormgegeven dat het geschikt is voor het daarbinnen uitoefenen van specifieke bedrijfsmatige activiteiten.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+</section>
