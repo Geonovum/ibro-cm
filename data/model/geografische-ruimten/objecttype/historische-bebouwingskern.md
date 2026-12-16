@@ -31,7 +31,7 @@
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/ibro/id/begrip/deelkern">https://definities.geostandaarden.nl/ibro/id/begrip/deelkern</a></td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/historische_bebouwingskern">https://definities.geostandaarden.nl/ibro/id/begrip/historische_bebouwingskern</a></td>
 </tr>
 <tr data-md-field="datumOpname" data-md-detail>
 <th>Datum opname</th>

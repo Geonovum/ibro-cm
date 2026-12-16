@@ -212,6 +212,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -269,6 +275,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -317,6 +329,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_kern_keuze_datatype__vlak_of_multivlak" data-md-ref="526d67b6-eab8-4cbc-9272-e7a10be4512d">VlakOfMultivlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -543,7 +561,7 @@ Geografische ruimte die gekenmerkt wordt door een concentratie van gebouwen en d
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/ibro/id/begrip/deelkern">https://definities.geostandaarden.nl/ibro/id/begrip/deelkern</a></td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/historische_bebouwingskern">https://definities.geostandaarden.nl/ibro/id/begrip/historische_bebouwingskern</a></td>
 </tr>
 <tr data-md-field="datumOpname" data-md-detail>
 <th>Datum opname</th>
@@ -1297,6 +1315,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1354,6 +1378,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -1402,6 +1432,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2576,6 +2612,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -2632,6 +2674,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2810,6 +2858,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2991,6 +3045,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -3171,6 +3231,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -3350,6 +3416,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3535,6 +3607,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -3715,6 +3793,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_LineString"> GM_LineString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -3894,6 +3978,12 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4112,6 +4202,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -4169,6 +4265,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -4217,6 +4319,12 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>

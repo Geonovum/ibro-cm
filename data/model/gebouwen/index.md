@@ -292,6 +292,12 @@ Een Pand bestaat uit minimaal 1 Panddeel (Type: Basisconstructie).</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_gebouwen_enumeratie_aard_pand" data-md-ref="cb95130b-93c3-4150-99a3-6da8ce06571b">AardPand</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -349,6 +355,12 @@ Een Pand bestaat uit minimaal 1 Panddeel (Type: Basisconstructie).</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -402,6 +414,12 @@ Een Pand bestaat uit minimaal 1 Panddeel (Type: Basisconstructie).</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -454,6 +472,12 @@ Een Pand bestaat uit minimaal 1 Panddeel (Type: Basisconstructie).</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -730,6 +754,12 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1053,6 +1083,12 @@ Overdekte en geheel of gedeeltelijk met wanden omsloten constructie bedoeld voor
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1342,6 +1378,12 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1394,6 +1436,12 @@ Ruimte met een specifieke functie.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1679,6 +1727,12 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_MultiSurface"> GM_MultiSurface</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1727,6 +1781,12 @@ Ruimte met een specifieke functie.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2018,6 +2078,12 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -2067,6 +2133,12 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_gebouwen_enumeratie_toegangssoort" data-md-ref="f4d75246-a699-4e2f-89c1-de7a43c3a20e">Toegangssoort</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -2115,6 +2187,12 @@ Ruimte met een specifieke functie.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt" data-md-ref="4561bfa4-f59a-4811-8b13-d0b9c7157cc5">GebruiksaardToegangpunt</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2403,6 +2481,12 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -2451,6 +2535,12 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Object"> GM_Object</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>

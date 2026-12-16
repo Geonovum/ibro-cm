@@ -403,6 +403,12 @@ Represents a significant position in the network that always occurs at the begin
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -788,6 +794,12 @@ Curvilinear network element that connects two positions and represents a homogen
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1260,6 +1272,12 @@ Een verwijzing naar een netwerkelement.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_enumeratie_verbindingsrichting" data-md-ref="89b69e72-353a-4fa6-812e-1655a5d64450">Verbindingsrichting</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1527,6 +1545,12 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte" data-md-ref="73107044-dc9e-46d5-94c8-45001c290f7f">Lengte</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1575,6 +1599,12 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte" data-md-ref="73107044-dc9e-46d5-94c8-45001c290f7f">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1784,6 +1814,12 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte" data-md-ref="73107044-dc9e-46d5-94c8-45001c290f7f">Lengte</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1837,6 +1873,12 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte" data-md-ref="73107044-dc9e-46d5-94c8-45001c290f7f">Lengte</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -1885,6 +1927,12 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_conceptueel_domein_netwerk_primitief_datatype_lengte" data-md-ref="73107044-dc9e-46d5-94c8-45001c290f7f">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
