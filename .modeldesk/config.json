@@ -1,5 +1,11 @@
 {
     "model": "e1bd3f38-b89c-484e-b21e-ba622cbd13f5",
     "stack": "respec",
-    "template": "conceptueel-toc"
+    "template": "conceptueel-toc",
+    "leaveOut": [
+        "heeftTijdlijnGeldigheid",
+        "heeftTijdlijnRegistratie",
+        "indicatieMaterieleHistorie",
+        "indicatieFormeleHistorie"
+    ]
 }
